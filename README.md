@@ -9,11 +9,11 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
   an @role ping, "Ends today", and a link to the guide.
 - **Every 3 hours** it reads new posts from the official forum (patch notes, notices, events) and picks up
   Guild War seasons, Guild Boss Battle rounds and Guild Training Ground rounds automatically.
-- Anything it isn't sure about goes to a **private leadership channel** for an officer to approve or reject.
-  It never guesses, and it doesn't treat a season's end date as a round deadline.
+- Anything it isn't sure about is held for an officer to approve or reject (see *Without an officer
+  channel* below). It never guesses, and it doesn't treat a season's end date as a round deadline.
 - Any time it mentions, such as in officer posts or Nexon's "(Server Time)" periods, is converted to
   **Pacific and Eastern time** (`show_times_in` in `config.yaml`).
-- It warns leadership when a published schedule is about to run out, for example the last of the 12
+- It warns officers when a published schedule is about to run out, for example the last of the 12
   announced Guild War seasons.
 
 | Content | Where the dates come from |
@@ -27,13 +27,10 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 ## Setup (about 10 minutes)
 
 1. **Create a GitHub repo** from this folder and push it. Private is fine.
-2. **Create two Discord webhooks:**
-   - In the guild's reminder channel: *Edit Channel → Integrations → Webhooks → New Webhook*.
-     Name it "Molly Bot" and copy the URL.
-   - Do the same in a private officer channel.
-3. **Add them as repo secrets** (*Settings → Secrets and variables → Actions → New repository secret*):
-   - `DISCORD_WEBHOOK_URL`: the guild channel webhook
-   - `DISCORD_LEADERSHIP_WEBHOOK_URL`: the officer channel webhook
+2. **Create a Discord webhook** in the guild's reminder channel: *Edit Channel → Integrations → Webhooks →
+   New Webhook*. Name it "Molly Bot" and copy the URL.
+3. **Add it as a repo secret** named `DISCORD_WEBHOOK_URL` (*Settings → Secrets and variables → Actions*).
+   Optional: `DISCORD_LEADERSHIP_WEBHOOK_URL` for a private officer channel.
 4. **Edit `config.yaml`:**
    - `ping_role_id`: the role to @mention. Turn on Developer Mode in Discord, then right-click the role
      and choose *Copy Role ID*.
@@ -54,12 +51,25 @@ commands until there's a real Discord app.
 | `upcoming` | | Posts the next 7 days of deadlines to the guild channel |
 | `remind-now` | `guild_conquest` | Posts a reminder right away |
 | `skip` | `guild_bounties` or `guild_bounties 2026-12-12` | Skips the next reminder (or the one on that date) |
-| `approve` | `e9d93937` or `e9d93937 guild_war` | Accepts dates flagged in the leadership channel |
+| `approve` | `e9d93937` or `e9d93937 guild_war` | Accepts flagged dates (ids are listed by `check`) |
 | `reject` | `e9d93937` | Dismisses a flagged item |
 | `check` | | Validates `config.yaml` and lists the next 2 weeks |
 
 To **change a date** or **add a one-off deadline**, add it under `extra_events` in `config.yaml`. An
 entry for the same content and date replaces the detected one. Permanent skips go under `skip`.
+
+## Without an officer channel
+
+The officer channel is optional. Without `DISCORD_LEADERSHIP_WEBHOOK_URL`, the bot still:
+
+- adds dates it reads with confidence from patch notes, and sends reminders for them
+- holds anything uncertain, such as a new guild event, and sends no reminders for it until an officer
+  approves it
+
+To see what it's holding, run **Manage Molly Bot → check**. The run log lists flagged items with their ids,
+and `approve` / `reject` handle them. Officer notes (schedule updates, "schedule running out" warnings) also
+appear in the log of each *Check Nexon announcements* run. To get them in Discord later, add the secret;
+nothing else changes.
 
 ## How it works
 

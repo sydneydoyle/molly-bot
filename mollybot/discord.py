@@ -109,7 +109,8 @@ def post(cfg: Config, channel: str, payload: dict, dry_run: bool = False) -> Non
     env = {"announcements": "DISCORD_WEBHOOK_URL", "leadership": "DISCORD_LEADERSHIP_WEBHOOK_URL"}[channel]
     url = os.environ.get(env, "").strip()
     payload = {"username": cfg.bot["name"], **({"avatar_url": cfg.bot["avatar_url"]} if cfg.bot.get("avatar_url") else {}), **payload}
-    if not url and not dry_run and os.environ.get("GITHUB_ACTIONS") == "true":
+    # The leadership channel is optional: without it, officer notes only appear in the Actions run log.
+    if not url and not dry_run and channel == "announcements" and os.environ.get("GITHUB_ACTIONS") == "true":
         # Fail the run so nothing is marked as sent and state isn't saved; it retries once the secret exists.
         raise SystemExit(f"{env} secret is not set: add it under Settings → Secrets and variables → Actions.")
     if dry_run or not url:

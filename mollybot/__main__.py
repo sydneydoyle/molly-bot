@@ -56,6 +56,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "check":
         print(f"config.yaml OK: {len(cfg.contents)} contents, server time {cfg.tz.key}")
         jobs.upcoming(cfg, st, now, 14, post=False)
+        print(f"\nFlagged for review: {len(st['pending']) or 'none'}")
+        for rid, item in st["pending"].items():
+            dates = ", ".join(e["end"][:10] for e in item["events"])
+            print(f"  {rid}  {item['heading']}  (last days: {dates})\n          {item['reason']} · {item['source']}")
         return 0
     if args.cmd == "remind":
         print(f"Sent {jobs.remind(cfg, st, now, args.dry_run)} reminder(s).")
