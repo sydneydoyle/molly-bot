@@ -1,0 +1,175 @@
+{
+  "events": {
+    "guild_training_ground:2026-12-09": {
+      "content": "guild_training_ground",
+      "end": "2026-12-09T21:59:00-08:00",
+      "id": "guild_training_ground:2026-12-09",
+      "label": "Round 2",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-04T12:00:00-08:00"
+    },
+    "guild_training_ground:2026-12-16": {
+      "content": "guild_training_ground",
+      "end": "2026-12-16T21:59:00-08:00",
+      "id": "guild_training_ground:2026-12-16",
+      "label": "Round 3",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-11T12:00:00-08:00"
+    },
+    "guild_war:2026-12-07": {
+      "content": "guild_war",
+      "end": "2026-12-07T21:59:00-08:00",
+      "id": "guild_war:2026-12-07",
+      "label": "Season 54",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-03T12:00:00-08:00"
+    },
+    "guild_war:2026-12-14": {
+      "content": "guild_war",
+      "end": "2026-12-14T21:59:00-08:00",
+      "id": "guild_war:2026-12-14",
+      "label": "Season 55",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-10T12:00:00-08:00"
+    },
+    "guild_war:2026-12-21": {
+      "content": "guild_war",
+      "end": "2026-12-21T21:59:00-08:00",
+      "id": "guild_war:2026-12-21",
+      "label": "Season 56",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-17T12:00:00-08:00"
+    },
+    "guild_war:2026-12-28": {
+      "content": "guild_war",
+      "end": "2026-12-28T21:59:00-08:00",
+      "id": "guild_war:2026-12-28",
+      "label": "Season 57",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-24T12:00:00-08:00"
+    },
+    "guild_war:2027-01-04": {
+      "content": "guild_war",
+      "end": "2027-01-04T21:59:00-08:00",
+      "id": "guild_war:2027-01-04",
+      "label": "Season 58",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2026-12-31T12:00:00-08:00"
+    },
+    "guild_war:2027-01-11": {
+      "content": "guild_war",
+      "end": "2027-01-11T21:59:00-08:00",
+      "id": "guild_war:2027-01-11",
+      "label": "Season 59",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2027-01-07T12:00:00-08:00"
+    },
+    "guild_war:2027-01-18": {
+      "content": "guild_war",
+      "end": "2027-01-18T21:59:00-08:00",
+      "id": "guild_war:2027-01-18",
+      "label": "Season 60",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2027-01-14T12:00:00-08:00"
+    },
+    "guild_war:2027-01-25": {
+      "content": "guild_war",
+      "end": "2027-01-25T21:59:00-08:00",
+      "id": "guild_war:2027-01-25",
+      "label": "Season 61",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2027-01-21T12:00:00-08:00"
+    },
+    "guild_war:2027-02-01": {
+      "content": "guild_war",
+      "end": "2027-02-01T21:59:00-08:00",
+      "id": "guild_war:2027-02-01",
+      "label": "Season 62",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2027-01-28T12:00:00-08:00"
+    },
+    "guild_war:2027-02-08": {
+      "content": "guild_war",
+      "end": "2027-02-08T21:59:00-08:00",
+      "id": "guild_war:2027-02-08",
+      "label": "Season 63",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2027-02-04T12:00:00-08:00"
+    },
+    "guild_war:2027-02-15": {
+      "content": "guild_war",
+      "end": "2027-02-15T21:59:00-08:00",
+      "id": "guild_war:2027-02-15",
+      "label": "Season 64",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+      "start": "2027-02-11T12:00:00-08:00"
+    }
+  },
+  "pending": {
+    "e9d93937": {
+      "events": [
+        {
+          "content": "unknown",
+          "end": "2026-12-16T23:59:00-08:00",
+          "id": "unknown:2026-12-16",
+          "label": "",
+          "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
+          "start": "2026-11-27T00:00:00-08:00"
+        }
+      ],
+      "heading": "🔸1st Anniversary Guild Co-op Mission Event",
+      "reason": "Guild schedule for content Molly Bot doesn't know yet",
+      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>"
+    }
+  },
+  "seen_threads": [
+    "3490508",
+    "3501940",
+    "3506975",
+    "3518035",
+    "3522342",
+    "3533674",
+    "3537355",
+    "3545267",
+    "3550175",
+    "3560167",
+    "3563772",
+    "3572662",
+    "3575991",
+    "3583674",
+    "3588304",
+    "3564301",
+    "3564557",
+    "3572659",
+    "3575491",
+    "3575622",
+    "3576396",
+    "3576873",
+    "3577118",
+    "3577119",
+    "3587002",
+    "3588092",
+    "3587699",
+    "3588306",
+    "3588719",
+    "3592577",
+    "3575762",
+    "3575764",
+    "3575766",
+    "3575768",
+    "3576591",
+    "3576872",
+    "3576877",
+    "3579987",
+    "3582743",
+    "3587694",
+    "3587696",
+    "3587697",
+    "3587701",
+    "3587703",
+    "3587706"
+  ],
+  "sent": {},
+  "skips": [],
+  "warned": {}
+}

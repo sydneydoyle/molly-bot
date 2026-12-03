@@ -1,0 +1,53 @@
+name: Manage Molly Bot
+
+# Officers: Actions tab → "Manage Molly Bot" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      command:
+        description: What to do
+        type: choice
+        options:
+          - upcoming        # post the next 7 days of deadlines to the guild channel
+          - remind-now      # argument: content, e.g. guild_conquest
+          - skip            # argument: content [YYYY-MM-DD]; default is the next deadline
+          - approve         # argument: review id [content], from the leadership channel
+          - reject          # argument: review id
+          - check           # validate config.yaml and list the next 2 weeks
+      argument:
+        description: Argument (see the comment next to each command)
+        required: false
+        default: ""
+
+concurrency:
+  group: mollybot-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  manage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run command
+        env:
+          COMMAND: ${{ inputs.command }}
+          ARGUMENT: ${{ inputs.argument }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_LEADERSHIP_WEBHOOK_URL: ${{ secrets.DISCORD_LEADERSHIP_WEBHOOK_URL }}
+        run: |
+          set -f                       # no filename globbing of the argument
+          read -r -a args <<< "$ARGUMENT"
+          extra=()
+          [ "$COMMAND" = "upcoming" ] && extra=(--post)
+          python -m mollybot "$COMMAND" "${extra[@]}" "${args[@]}"
+      - uses: ./.github/actions/save-state
+        with:
+          message: "Molly Bot: ${{ inputs.command }}"

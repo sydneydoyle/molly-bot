@@ -1,0 +1,1636 @@
+
+Here are the MapleStory : Idle RPG patch notes for November 5.
+ 
+🔸New Jobs “Dawn Warrior” and “Blaze Wizard” Added
+
+Two new Cygnus Knights jobs, “Dawn Warrior” and “Blaze Wizard,” have been added.
+ 
+◼ Dawn Warrior
+ A warrior who channels the power of the cosmos through Lux, the spirit of light.
+ Swings a blade infused with solar energy to slash enemies ahead, and combines the power of the sun and moon to deal powerful damage.
+ Main stat is STR.
+
+▪️ Skill Guide
+ 1st Job Skills
+      Type   Skill Name   Description  
+     Active
+   Solar Slash
+   [Basic Attack Effect] Swings a sword as if cutting the sun. Deals 26% damage to 3 targets ahead 2 times.
+  
+     Active
+   Elemental Harmony
+   Increases Attack Speed by 15% and Speed by 10% for 15 sec.
+  
+     Active
+   Soul Elemental
+   Increases Attack by 15% for 12 sec
+  
+     Passive
+   Soul of the Guardian
+   Increases Max HP by 10% and Defense by 15%
+  
+  2nd Job Skills
+      Type   Skill Name   Description  
+     Active
+   Celestial Vision
+   [Basic Attack Effect] Swings a blade infused with the energy of the sun to deal 40% damage to 5 targets ahead 3 times.
+  
+     Active
+   Equinox Cycle
+   Increases Attack by 3% for 15 sec. Using Basic Attack Skills additionally triggers Luna Divide.
+
+     [Luna Divide]
+     [Basic Attack Effect] Deals 20% additional damage to 5 nearby targets 2 times.
+  
+     Active
+   Cosmic Matter
+   Fires condensed dark matter to deal 100% damage to 1 target 2 times, then explodes to deal 130% damage to 6 nearby targets 3 times.
+  
+     Passive
+   Soul Speed
+   Increases Attack Speed by 5%
+  
+     Passive
+   Physical Training
+   Increases Basic Attack Damage by 10%
+  
+     Passive
+   Sword Mastery
+   Increases Min Damage Multiplier by 15%
+  
+     Passive
+   Soul Blessing
+   Increases the Attack Boost effect of Soul Elemental by 5%p.
+  
+     Passive
+   Divine Hand
+   Increases Attack by 8%
+  
+  3rd Job Skills
+      Type   Skill Name   Description  
+     Active
+   Celestial Vision II
+   [Basic Attack Effect] Splits the energy of the sun into two to deal 80% damage to 6 targets ahead 5 times.
+  
+     Active
+   Cosmic Shower
+   Summons a meteor shower for 15 sec to deal 280% additional damage to 1 random target(s) within range every 0.3 sec. Decreases damage dealt by the meteor shower up to 80% every time you strike the same target.
+     (When struck within 5 sec, damage decreases by 20% up to 4 time(s). All reduction effects are removed immediately when striking a different target.)
+  
+     Active
+   Sol Rush
+   Charges forward to deal 300% damage to 7 target(s) 2 time(s) and Stun them for 1 sec.
+     Enhanced for the duration of Equinox Cycle, dealing 430% damage to 8 targets 2 times and Stun them for 1.5 sec.
+  
+     Active
+   True Sight
+   Pierces the weaknesses of 15 nearby targets with the eye of the soul to deal 780% damage, and increases their damage taken by 10% for 15 sec.
+  
+     Passive
+   Will of Steel
+   Decreases damage taken by 5% and recovers HP by 1% every 4 sec.
+  
+     Passive
+   Soul Blessing II
+   Increases Critical Rate by 8% and Critical Damage by 18% for the duration of Soul Elemental.
+  
+     Passive
+   Equinox Mastery
+   Increases max targets for Luna Divide by 2 and changes its damage to 70%. Increases Basic Attack Damage by 10% for the duration of Equinox Cycle.
+  
+     Passive
+   Inner Shout
+   Increases Final Damage by 15%
+  
+  4th Job Skills
+      Type   Skill Name   Description  
+     Active
+   Celestial Vision III
+   [Basic Attack Effect] Swings a massive blade containing the power of the sun to deal 290% damage to 6 targets ahead 5 times.
+  
+     Active
+   Cosmic Burst
+   Explodes a massive cosmic vortex to deal 1500% damage to 12 nearby targets 4 times.
+  
+     Active
+   Equinox Slash
+   Combines the power of the sun and moon to Rush forward to deal 2200% damage to 7 targets 2 times. This skill can only be used for the duration of Equinox Cycle. If used manually, cancels the current skill and activates immediately.
+  
+     Active
+   Impaling Rays
+   Rains down spirit-forged swords like falling stars to deal 1600% damage to 14 nearby targets 3 times and stuns them for 1.5 sec. Stun Immune enemies are pierced by the swords, taking 1300% additional damage 3 times after 5 sec.
+  
+     Passive
+   Master of the Sword
+   Increases max targets for Luna Divide by 1 and Final Damage by 190%. Increases Equinox Cycle's Increased Attack effect by 12%p.
+  
+     Passive
+   Soul Blessing III
+   Increases Final Damage by 20% for the duration of Soul Elemental.
+  
+     Passive
+   Soul Pledge
+   Increases Attack by 12% and Critical Damage by 15%
+  
+     Passive
+   Unpredictable
+   Increases Basic Attack Damage by 8% and Final Damage by 5%
+  
+     Passive
+   Student of the Blade
+   Increases Skill Damage by 15% and Max Damage Multiplier by 20%.
+  
+     Passive
+   Call of Cygnus
+   Increases Final Damage for the following skills:
+     Cosmic Matter 80%
+     Cosmic Shower 25%
+     Sol Rush 30%
+  
+  
+◼ Blaze Wizard
+ A mage who channels the power of flames through the Elemental Flame spirit.
+ Attacks enemies by launching flames, dealing greater damage depending on the flame incarnation summoned.
+ Main stat is INT.
+
+▪️ Skill Guide
+ 1st Job Skills
+      Type   Skill Name   Description  
+     Active
+   Orbital Flame
+   [Basic Attack Effect] Throws fireballs to deal 26% damage to 3 targets ahead for 2 times.
+  
+     Active
+   Elemental Harmony
+   Increases Attack Speed by 15% and Speed by 10% for 15 sec.
+  
+     Active
+   Flame Elemental
+   Increases Attack by 15% for 12 sec
+  
+     Passive
+   Fire Repulsion
+   Increases Attack by 3% and Defense by 15%
+  
+  2nd Job Skills
+      Type   Skill Name   Description  
+     Active
+   Greater Orbital Flame
+   [Basic Attack Effect] Throws fireballs to deal 40% damage to 5 targets ahead for 3 times.
+  
+     Active
+   Flame Vortex
+   Slashes a swirling fire to deal 260% damage to 7 target(s) ahead 2 times.
+  
+     Active
+   Flashfire
+   Creates a mark of fire for 30 sec. While the mark lasts, increases Attack by 12%. Using this skill again will move you to the mark's location, and the mark will disappear.
+  
+     Passive
+   Word of Fire
+   Increases Attack Speed by 5%
+  
+     Passive
+   Controlled Burn
+   Recovers MP by 1.5% with a 50% chance during attacks.
+  
+     Passive
+   Greater Flame Elemental
+   Increases damage by 20% for the duration of Flame Elemental.
+  
+     Passive
+   Spell Control
+   Increases Min Damage Multiplier by 15%
+  
+     Passive
+   Orbital Explosion
+   At the start of battle, calls upon fire energy for 15 sec. When using the Basic Attack for the duration of fire energy, it explodes with a 60% chance to deal 50% additional damage to 5 nearby targets 2 times. Additional damage has a cooldown of 1sec. Activates every 30 sec.
+  
+  3rd Job Skills
+      Type   Skill Name   Description  
+     Active
+   Grand Orbital Flame
+   [Basic Attack Effect] Throws fireballs to deal 80% damage to 6 targets ahead for 5 times.
+  
+     Active
+   Flame Tempest
+   Swings a great whip of fire to deal 300% damage to 8 nearby targets 2 times.
+  
+     Active
+   Cinder Maelstrom
+   Ignites the flames of the phoenix to deal 270% damage to 6 nearby targets 3 times and stun them for 1.5 sec.
+  
+     Active
+   Fires of Creation
+   Swaps the flame incarnate. The following effects apply based on the summoned flame incarnate:
+     Fire Lion: Increases Normal Monster Damage by 20%.
+     Flame Fox: Increases Boss Monster Damage by 20%.
+
+     [While Fires of Creation is equipped] Final Damage increases by 3%. Upon equipping the skill or starting battle, summons Flame Fox if there is a boss monster and Fire Lion if there isn't.
+  
+     Passive
+   Brilliant Enlightenment
+   Increases Min Damage Multiplier by 10% and Max Damage Multiplier by 20%.
+  
+     Passive
+   Burning Focus
+   Increases Critical Rate by 8% and Critical Damage by 16%.
+  
+     Passive
+   Grand Flame Elemental
+   Increases Basic Attack Damage by 15% for the duration of Flame Elemental
+  
+     Passive
+   Liberated Magic
+   If current MP is 35% or higher, increases MP cost by 10% and Final Damage by 15%.
+  
+  4th Job Skills
+      Type   Skill Name   Description  
+     Active
+   Final Orbital Flame
+   [Basic Attack Effect] Throws fireballs to deal 290% damage to 6 targets ahead for 5 times.
+  
+     Active
+   Blazing Extinction
+   [Requires Fires of Creation Skill]
+     Summons a fire orb. The following effects apply based on the summoned flame incarnate:
+     Fire Lion: The fire orb moves forward for 3 sec to deal 1200% damage to 9 nearby targets every 0.5 sec.
+     Flame Fox: The fire orb stays in front for 5 sec to deal 1600% damage to 3 targets ahead every 0.7 sec.
+  
+     Active
+   Burning Conduit
+   Increases allied players’ damage by 35%, their Basic Attack Damage by 10%, and your Final Damage by 5% for 20 sec.
+  
+     Active
+   Towering Inferno
+   [Requires Fires of Creation Skill]
+     Massive pillars of fire erupt from the ground. The following effects apply based on the summoned flame incarnate:
+     Fire Lion: Deals 1350% damage to 12 nearby targets 5 times.
+     Flame Fox: Deals 2400% damage to 4 nearby targets 2 times. If the target is a boss, launches fire 3 times in a row to deal 550% additional damage 2 time(s) for each.
+  
+     Passive
+   Final Flame Elemental
+   Increases Defense Penetration by 3% and Critical Damage by 28% for the duration of Flame Elemental.
+  
+     Passive
+   Wild Blaze
+   Increases buff duration by 6% and Final Damage by 12%.
+  
+     Passive
+   Phoenix Run
+   Increases Final Damage by 10%. When HP falls below 1%, the Final Damage increase effect disappears, and becomes immune to damage for 2 sec. This activates only once during battle and can prevent death upon activation.
+  
+     Passive
+   Flame Barrier
+   Increases Attack by 5%. When the player is inflicted with status effects, creates a barrier that lasts for 5 sec to block damage up to 6% of Max HP.
+  
+     Passive
+   Pure Magic
+   Increases Skill Damage by 15% and increases Max Damage Multiplier by 20%.
+  
+     Passive
+   Call of Cygnus
+   Increases Final Damage of the following Skills:
+     Flame Vortex 60%
+     Flame Tempest 35%
+     Cinder Maelstrom 30%
+     Orbital Explosion 70%
+  
+  
+◼ Job Change Expansion
+ Night Walker, Wind Archer, Dawn Warrior, and Blaze Wizard have been added to the job change menu.      Starting from this update, all jobs are available for job change.
+  
+
+※ For more details on job changes, please refer to the Job Change FAQ.
+🔸New Companions “Dawn Warrior” and “Blaze Wizard” Added
+
+ Both Companions can be obtained through Companion Summons and New Companion Rate-Up.
+ Equip effects at level 1 are as follows.
+      Grade   Equip Effect – Dawn Warrior   Equip Effect – Blaze Wizard  
+     Epic
+   Basic Attack Damage +2%
+   Skill Damage +2%
+  
+     Unique
+   Basic Attack Damage +4%
+   Skill Damage +4%
+  
+     Legendary
+   Basic Attack Damage +8%
+   Skill Damage +8%
+  
+ ◼ Companion Skill Guide
+Companion – Dawn Warrior
+      Skill Type   Companion Lv.   Skill Description  
+     Summoning Effect
+   1
+   Increases the Attack of the player and the Companion themselves by 15% and Critical Damage by 15%. Applies to the player for 10 sec, and to the Companion for the summoning duration.
+  
+     Active
+   1
+   Swings a massive blade containing the power of the sun to deal 290% damage to 6 targets ahead 5 times.
+  
+     Active
+   1
+   Fires condensed dark matter to deal 710% damage to 1 target 2 times, then explodes to deal 1120% damage to 6 nearby targets 3 times.
+  
+     Active
+   1
+   Summons a meteor shower for 10 sec to deal 230% additional damage to 1 random target within range every 0.3 sec. If the target's HP is below 50%, damage is multiplied by 3.
+  
+     Active
+   4
+   Deals 1800% damage to 10 nearby targets 3 times and stuns them for 1.5 sec. If the target's HP is below 50%, deals 5000% additional damage after 5 sec and increases its Damage Taken by 10% for 10 sec.
+  
+     Passive
+   1
+   Increases the Skill Damage of the player and the Companion themselves by 20%.
+  
+     Passive
+   1
+   When using Basic Attack Skills, there is a 50% chance to deal 220% additional damage to 6 nearby targets 2 times.
+  
+     Passive
+   2
+   Increases the Final Damage of the player and the Companion themselves by 5%.
+  
+     Passive
+   3
+   Increases the Defense Penetration of the Companion themselves by 15%. When attacking a boss monster with less than 50% HP, this is doubled for 10 sec.
+  
+     Passive
+   5
+   Increases the Final Damage of the Companion themselves by 25%.
+  
+     Passive
+   8
+   Increases the Final Damage of the Companion themselves by 25%.
+  
+     Passive
+   10
+   Increases the Final Damage of the Companion themselves by 25%.
+  
+ Companion – Blaze Wizard
+      Skill Type   Companion Lv.   Skill Description  
+     Summoning Effect
+   1
+   For 30 sec, increases damage taken by non-boss enemies among 12 target(s) near the Companion by 10%. [Chapter Breakthrough] This effect is applied x3 in battle.
+  
+     Active
+   1
+   Throws fireballs to deal 290% damage to 6 targets ahead 5 times.
+  
+     Active
+   1
+   Massive pillars of fire erupt from the ground to deal 920% damage to 7 nearby targets 5 times. During [Chapter Breakthrough] battles, the max target count is multiplied by 2.
+  
+     Active
+   1
+   Ignites the flames of the phoenix to deal 1170% damage to 12 nearby targets 3 times and stun them for 1.5 sec. [Chapter Breakthrough] Stun duration is multiplied by 3 in battle.
+  
+     Active
+   4
+   Summons a fire orb that moves forward for 5 sec to deal 430% damage to 12 nearby target(s) every 0.5 sec. The damage is doubled in [Chapter Breakthrough] battles.
+  
+     Passive
+   1
+   Increases the Attack of the player by 12%, and increases the Attack of the Companion themselves by 20%.
+  
+     Passive
+   1
+   Upon using Basic Attacks, the fire energy explodes with a 50% chance to deal 300% additional damage to 8 nearby targets 2 times. During [Chapter Breakthrough] battles, a Cooldown of 0.5 sec is applied.
+  
+     Passive
+   2
+   Increases the Normal Monster Damage of the player and the Companion themselves by 8%. If a boss monster is present, further increases the Companion and the player's Normal Monster Damage by 8% and Boss Monster Damage by 8%.
+  
+     Passive
+   3
+   Increases the Skill Damage of the Companion themselves by 25%. [Chapter Breakthrough] Increases the player's Skill Damage in battle by 25%.
+  
+     Passive
+   5
+   Increases the Final Damage of the Companion themselves by 25%.
+  
+     Passive
+   8
+   Increases the Final Damage of the Companion themselves by 25%.
+  
+     Passive
+   10
+   Increases the Final Damage of the Companion themselves by 25%.
+  
+  
+◼ New Companion Rate-Up
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, January 6, 2027, 11:59 PM (Server Time)
+ Path: In-game Summon menu → [New Companion Rate-Up]
+ Dawn Warrior and Blaze Wizard Companions of Unique and Legendary grade can be summoned at a higher rate than other Companions.      When summoning Unique or Legendary grade Companions, the pickup Companion's rate is 60%.
+   Detailed rates can be found in [Rate Info] in the game.
+  
+ Can be used with Red Diamonds or Companion Summoning Tickets; the Companion Summoning Lv. is shared with regular Companion Summons.
+ Available upon reaching Companion Summoning Lv. 9.
+ The guaranteed summon gauge for New Companion Rate-Up is managed separately from regular Companion Summons, and gauges accumulated from previous New Companion Rate-Up carry over.
+ 3 types of New Companion Rate-Up Summoning Passes will run simultaneously.      ※ The New Companion Rate-Up Summoning Pass runs until Wednesday, January 6, 2027, 11:59 PM. Rewards cannot be claimed after this period ends.
+  
+※ Notes
+ Companion Summoning Lv. gauge: Shared for both regular Companion Summons and New Companion Rate-Up.
+ Companion Summoning Pass: Only reflected for regular Companion Summons.
+ New Companion Rate-Up Summoning Pass: Only reflected for New Companion Rate-Up.
+ 
+◼ New Companion Special Passive Skill
+ During the event period, a [Final Damage Increase] passive skill will be added to 3rd and 4th (Unique and Legendary) Dawn Warrior and Blaze Wizard Companions.      Effect: Increases the companion's final damage by 25%.
+  
+ Application Period: After maintenance on Thursday, November 5, 2026 ~ Before maintenance on Thursday, December 17, 2026      The passive skill will be removed through the December 17 (Thu) maintenance.
+  
+◼ Other
+ The maximum level of Legendary grade Companions has increased from 16 → 18.
+ 
+🔸Character Switch Feature Added
+   
+    
+  Multiple characters can be created on one server, and you can switch to a different character without restarting the game.      In [Settings → Account], select [Switch Character] under “Current Server” to choose a server and character.
+   You can switch directly to a character on another server, and can create a new character on a server where you have none.
+   New characters start from the tutorial, and creating one saves the current character and ends the session.
+  
+ Character switching is only available during chapter hunt.      Cannot switch while in a party or matching, or while a summoned Elite Monster remains.
+     
+
+◼ Character Slots
+ Up to 10 characters can be held per account across all servers by default.
+ Using 1 Character Slot Expansion Coupon expands slots by 1, up to a maximum of 30.      Character Slot Expansion Coupons can be purchased on the Switch Character screen.
+  
+ Up to 2 characters can be created per day, resetting every day at midnight.      If the account has no characters, characters can be created regardless of the count.
+  
+ 
+◼ Character Deletion
+ Characters that are not currently logged in can be deleted from the [Switch Character] screen.
+ When deletion is requested, the character is permanently deleted after 24 hours; the request can be withdrawn before then.      Characters created at least 3 days ago that are level 30 or below and have no payment history are deleted immediately upon request, and the deletion request cannot be withdrawn.
+   Upon final deletion, character data and paid currency are permanently lost.
+  
+ The following characters cannot be deleted:      Characters created less than 3 days ago
+   Characters at level 100 or above
+   Characters currently participating in a Growth Challenge
+  
+ The remaining time until deletion and the ability to withdraw deletion requests can also be accessed from the server selection screen at the title screen.
+ 
+◼ Weekly Offline Reward Time Limit
+ The total offline reward time claimable per week across the entire account is capped at 300 hours.      Each time you log in to a character and claim offline rewards, the remaining weekly time decreases by the amount claimed.
+   If more offline rewards have accumulated than the remaining weekly time, only the remaining time's worth can be claimed; the excess does not carry over.
+   If the remaining time is under 5 minutes, offline rewards cannot be claimed.
+   The weekly offline reward time limit resets every Monday at midnight.
+  
+ Characters with an active Maple Premium Membership are not subject to the weekly limit, and remaining time does not decrease when claiming offline rewards.
+ 
+🔸1st Anniversary Salon
+
+The “1st Anniversary Salon,” bringing together events celebrating MapleStory : Idle RPG's 1st anniversary, is now open.
+ 
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ Access from the 1st Anniversary Salon banner on the main screen or “1st Anniversary Salon Special Invitation” in the event list.
+ The following events can be accessed directly from the 1st Anniversary Salon:      1000% Special Power Hour
+   1st Anniversary Salon Special Mission
+   1st Anniversary Salon Point Rewards
+   Salon Ring Workshop
+   1st Anniversary Salon Special Shop
+   One more location (Coming Soon) will be announced later.
+  
+ ※ Once events end, 1st Anniversary Salon Special Mission and Point Rewards cannot be claimed. Please collect them within the period.
+ 
+⭐ 1000% Special Power Hour
+
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ Receive 1 “1000% Special Power Hour Booster” for free each day via [Claim for Free].      Applied immediately upon receipt; increases EXP gain by 1000% for 1 hour.
+   The free booster resets every day at midnight.
+  
+ After claiming the day's free booster, 1 “1000% Special Power Hour Booster Ticket” can be used to receive an additional booster.      Booster Tickets can be obtained from 1st Anniversary Salon Point Rewards and 1st Anniversary Salon Special Mission cumulative rewards.
+   Booster Tickets cannot be used after the event ends.
+  
+ The 1000% Special Power Hour Booster effect does not apply to special monsters appearing as Burning Field Boosters.
+ 
+⭐ 1st Anniversary Salon Special Mission
+
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ Complete daily, achievement, and repeat missions to earn “1st Anniversary Points” and “1st Anniversary Pocket Watches.”      Daily missions reset every day at midnight; achievement mission rewards can only be claimed once.
+  
+ Additional cumulative rewards can be earned based on the number of times mission rewards have been claimed.      Cumulative rewards are available at 10, 35, 60, 80, 100, 120, and 150 claims. You can receive “1st Anniversary Special Coin” each at 80 and 150 claims.
+   Repeat mission rewards do not count toward the cumulative total.
+     
+
+⭐ 1st Anniversary Salon Point Rewards
+
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ Earn 20 stages of rewards based on the cumulative “1st Anniversary Points” collected from the 1st Anniversary Salon Special Mission.      One of two rewards can be chosen at each stage.
+   1st Anniversary Special Coins can be earned at stage 9 (12,000 points) and stage 20 (35,000 points).
+     
+
+🔸Salon Ring Workshop
+
+The “Salon Ring Workshop,” where you can craft your own “Chaos Ring” using materials from event missions, is now open.
+ 
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ Complete Ring Workshop missions to earn “Chaos Ring Enhancers” and “1st Anniversary Special Coins.”      Daily missions (Defeat Monsters, Clear Growth Dungeon: EXP, Proceed with Quick Hunt) and achievement missions for reaching grades, Sub Option rerolls, and Companion Summons are available.
+   Reaching 300 Sub Option rerolls earns 1 “1st Anniversary Special Coin.”
+     
+
+◼ Equipment Grade Enhancement
+ Using 2 Chaos Ring Enhancers, the ring's grade can be enhanced: Normal → Rare → Epic → Unique → Legendary.
+ The grade will not decrease upon failure; failures accumulate and success is guaranteed upon reaching a set number.      Upon successful enhancement, the accumulated failure count resets.
+  
+ Enhancing the grade preserves the main and sub option types as well as the sub option value stages. Option values automatically increase to match the grade.
+      Enhancement Stage   Success Rate   Guaranteed Success Attempt  
+     Normal → Rare
+   15%
+   17th attempt
+  
+     Rare → Epic
+   10%
+   25th attempt
+  
+     Epic → Unique
+   5%
+   50th attempt
+  
+     Unique → Legendary
+   2%
+   125th attempt
+  
+  
+◼ Reconfigure Sub Option
+ Using 1 Chaos Ring Enhancer in the Reconfigure Sub Option tab, the ring's Sub Options can be newly rerolled.      After checking the result, choose to apply the new option or keep the existing one.
+   The Auto Reroll feature allows repeated rerolls until the desired option appears.
+  
+ Detailed rates can be found in [Rate Info] in the game.
+ 
+◼ Take Ring
+ Chaos Rings enhanced to Legendary grade can be claimed via [Take Ring].      The first claim is free; afterward, a new ring with reset grade and sub options can be crafted and claimed once more using 1 “Chaos Ring Exchange Ticket.”
+   After 2 claims, grade enhancement and sub option rerolls within the event will end.
+  
+ The Chaos Ring can be equipped in ring slot 1.
+ The ring you obtain can be used permanently even after the event period ends.
+ Once the event ends, ring claiming, grade enhancement, and sub option rerolls will be unavailable, and remaining Chaos Ring Enhancers cannot be used.      Please claim your Chaos Ring by Wednesday, December 16, 2026, 11:59 PM.
+  
+ The Chaos Ring grows with the character's level up to level 100, both before and after claiming.
+ Chaos Rings cannot have Sub Options reconfigured via [Equipment Enchantment].
+ During the event period, the Chaos Ring's main options (Attack, Max HP, Main Stat) are applied at double values.      The double effect applies until before the December 17 (Thu) maintenance, after which values return to normal.
+     
+
+🔸1st Anniversary Salon Special Shop and 1st Anniversary Shop
+
+
+📌 Operation Period: After maintenance on Thursday, November 5, 2026 ~ Friday, December 18, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ The shop remains open until Friday, December 18, 2026, 11:59 PM, even after the 1st Anniversary Salon event ends.      1st Anniversary Special Coins and 1st Anniversary Pocket Watches cannot be used after the shop operation period ends.
+     
+
+◼ 1st Anniversary Salon Special Shop
+ Use “1st Anniversary Special Coins” to exchange for the following items, 1 time each.
+      Item   Required Coins   Exchange Requirement  
+     Legendary Companion Summoning Ticket
+   1st Anniversary Special Coin x1
+   Reach Companion Summoning Lv. 10
+  
+     Star Force 17-Star Enhancement Ticket
+   1st Anniversary Special Coin x2
+   Reach Star Force Stage 12
+  
+     1st Anniversary Legendary Artifact Selection Ticket
+   1st Anniversary Special Coin x2
+   Artifact unlocked
+  
+  1st Anniversary Special Coins can be obtained from 5 locations, 1 each for a total of 5.      1st Anniversary Salon Point Rewards stage 9 and stage 20
+   1st Anniversary Salon Special Mission cumulative rewards at 80 and 150 times
+   Reconfigure Sub Option 300 times in the Salon Ring Workshop
+  
+ The 1st Anniversary Legendary Artifact Selection Ticket is delivered via mail; select 1 of 23 Legendary Artifact types from the mailbox.      Once selected, the reward cannot be changed.
+   Legendary Artifacts are based on those available at the time of update; the list will not be updated when new Artifacts are added.
+  
+ The Legendary Companion Summoning Ticket obtains one of the Legendary Companions.      Detailed rates can be found in [Rate Info] in the game.
+     
+
+◼ 1st Anniversary Shop
+ Use “1st Anniversary Pocket Watches” from the 1st Anniversary Salon Special Mission to exchange for various growth materials.
+ Some items have purchase limits.
+ 
+🔸Monster Park Extreme Added
+
+
+The limited-time content “Monster Park Extreme,” where you complete missions with party members and defeat the “Extreme Bigfoot” to earn a large amount of EXP, has been added.
+ 
+📌 Operation Period: After maintenance on Thursday, November 5, 2026 ~ Sunday, January 3, 2027, 11:59 PM (Server Time)
+ How to Enter: “Monster Park Extreme” entry icon on the left side of the game main screen
+ Available upon clearing the Chapter 17 boss, with 10 stages unlocked based on chapter progress.
+ Use [Create Party] to form a party or [Auto Match] to challenge with up to 4 players; Companions do not participate in combat.
+ Clearing the Extreme Bigfoot within the 30-minute time limit counts as a clear; EXP is earned based on the cleared stage.      Higher stages yield more EXP.
+   If the equipment preset in use at reward claim time has achieved the recommended Star Force for the selected stage, EXP gained increases by 30%.
+  
+ The combat formula in Monster Park Extreme includes a square root formula that reduces damage dealt.
+      Stage   Unlock Requirement   Recommended Star Force  
+     Stage 1
+   Clear Chapter 17 Boss
+   110
+  
+     Stage 2
+   Clear Chapter 20 Boss
+   135
+  
+     Stage 3
+   Clear Chapter 23 Boss
+   165
+  
+     Stage 4
+   Clear Chapter 26 Boss
+   195
+  
+     Stage 5
+   Clear Chapter 29 Boss
+   225
+  
+     Stage 6
+   Clear Chapter 32 Boss
+   245
+  
+     Stage 7
+   Clear Chapter 35 Boss
+   275
+  
+     Stage 8
+   Clear Chapter 38 Boss
+   300
+  
+     Stage 9
+   Clear Chapter 41 Boss
+   320
+  
+     Stage 10
+   Clear Chapter 44 Boss
+   355
+  
+  
+◼ Entry Tickets
+ “Monster Park Extreme Entry Tickets” recharge 2 tickets every Monday at midnight, up to a maximum of 2.      Tickets will not recharge beyond the maximum.
+  
+ Entry tickets are only consumed when claiming clear rewards; not deducted if the stage is not cleared.
+ In Challenge Mode, entry tickets are not consumed and rewards are not earned.
+ 
+◼ Missions and Extreme Bigfoot
+ Missions are shared by all party members; monsters defeated by party members are reflected in real time.
+ Upon completing all 4 missions, the Extreme Bigfoot appears. If not defeated within the time limit, it escapes.      Upon escaping, missions reset; completing missions again causes the Extreme Bigfoot to reappear with the remaining HP it had before escaping.
+   From the 5th appearance onward, the Extreme Bigfoot no longer escapes.
+  
+ During combat, a “Myst. Jackalope” appears with a low probability; defeating it increases all mission counts by 10.
+ Each time a monster is defeated, a beneficial effect is gained.
+ 
+🔸Guild System Overhaul
+
+
+ 
+◼ Guild Search & Join
+ The Guild join screen has been changed to [Recommended Guilds] / [All Guilds] / [Invite List].
+ In [Recommended Guilds], use [Guild Search Filters] to set Guild Level, join method (All / Open / Approval Required), Guild size (1–10 / 11–20 / 21–30), and join requirements (None / CP / Level / Ranking).
+ Guilds can be searched by entering part of the Guild name.
+ In [All Guilds], all Guilds can be viewed sorted by CP or Conquest ranking.
+ In another Guild's info window, the Guild's Conquest ranking, CP ranking, and 3 top-CP representative Guild Members can be checked.
+ If no eligible Guild is found, guidance to create your own Guild will be shown.
+ 
+◼ Join Requirements Settings
+
+ Join requirements can be set when creating or editing Guild information.      CP: Only Maplers with the set CP or above can join.
+   Level: Only Maplers at the set level or above can join.
+   Ranking: Only Maplers within the set CP ranking can join.
+     
+
+◼ Guild Invitations
+ Guild Masters and Vice-Masters can directly invite Maplers to the Guild and can check or cancel sent invitations in [Guild Invitation Management].
+ Received invitations can be accepted or declined in [Invite List].      Guild invitations automatically expire after 48 hours.
+   If declined or canceled, that Guild cannot re-invite the Mapler for 24 hours.
+  
+ Turning off “Guild Invite” in [Settings → Gameplay] under [Invite Settings] prevents receiving Guild invites.
+ 
+◼ Guild Screen
+ Guild Member characters are shown walking around or sitting in equipped chairs on the Guild screen.
+ Recent Guild chat can be checked directly on the Guild screen; tapping it opens the Guild chat window.
+ In [Help Request List], use [Help All at Once] to assist all Guild Member help requests at once; check received help in [Received Help History].
+ Enabling [Hide Guild System Messages] in Guild chat hides Guild system messages.
+ “Upgrade Guild Building” has been added to daily missions. (Available after joining a Guild)
+ 
+◼ Guild Member Info
+ In [Guild Member Info], records for each Guild Member in Conquest, War, Training Ground, Boss Battle, and Bounties can be checked.      Changes compared to the previous season are shown; the list can be sorted by tapping a category name.
+   Content not participated in shows as “Not Participated”; Guild Members who joined mid-season show as “Joined Mid-Season.”
+  
+ Guild Masters and Vice-Masters can send [Content Participation Requests] to Guild Members from [Guild Member Info].      Requests can be sent to the same Guild Member every 2 hours.
+  
+ Guild contribution no longer resets weekly and now accumulates; cumulative contribution can be checked in [Guild Member Info].      Guild contribution resets upon leaving or being expelled from a Guild.
+     
+
+◼ Guild Name Change
+
+ Guild Masters can use a Guild Name Change Ticket to change the Guild name.      You can check whether a guild name is available via duplicate check before making a change; guild names with a prior usage history cannot be used.
+   Even if a guild name is currently not in use due to guild dissolution, a guild name change, or similar reasons, the name still cannot be used.
+     
+
+◼ Guild Skills
+ New skills have been added to Guild Member Skills and Guild Mastery.      Some skills can be researched upon meeting conditions such as the Guild Bounties personal best clear stage or Guild hunting performance.
+  
+      Guild Member Skill   Effect (Max Level)   Research Requirement  
+     Normal Monster Damage
+   Normal Monster Damage +5% (Lv. 3)
+   Guild Level 2
+  
+     Boss Monster Damage
+   Boss Monster Damage +5% (Lv. 3)
+   Guild Level 4
+  
+     Maximum Damage Multiplier
+   Maximum Damage Multiplier +10% (Lv. 3)
+   Guild Level 6
+  
+     Minimum Damage Multiplier
+   Minimum Damage Multiplier +10% (Lv. 3)
+   Guild Level 8
+  
+     Guild Bounties Damage
+   [Guild Bounties] Combat Damage +20% (Lv. 3)
+   Clear Guild Bounties Stage 5
+  
+     Guild Bounties Maximum Damage Multiplier
+   [Guild Bounties] Combat Max Damage Multiplier +10% (Lv. 3)
+   Clear Guild Bounties Stage 10
+  
+     Guild Bounties Minimum Damage Multiplier
+   [Guild Bounties] Combat Min Damage Multiplier +10% (Lv. 3)
+   Clear Guild Bounties Stage 20
+  
+     Damage Taken Reduction
+   Damage Taken Reduced by 5% (Lv. 3)
+   Clear Guild Bounties Stage 30
+  
+     Maximum Damage Multiplier
+   Maximum Damage Multiplier +10% (Lv. 3)
+   Clear Guild Bounties Stage 50
+  
+     Minimum Damage Multiplier
+   Minimum Damage Multiplier +10% (Lv. 3)
+   Clear Guild Bounties Stage 70
+  
+     Critical Damage
+   Critical Damage +10% (Lv. 3)
+   Clear Guild Bounties Stage 90
+  
+     Final Damage
+   Final Damage +5% (Lv. 3)
+   Clear Guild Bounties Stage 100
+  
+     Damage
+   Damage +50% (Lv. 100, +0.5% per level)
+   Lv. 1–5 upon clearing Guild Bounties Stage 5; research level increases by 5 for every 5 additional stages cleared
+  
+       Guild Mastery   Effect (Max Level)   Research Requirement  
+     Max HP
+   Max HP +10% (Lv. 3)
+   Guild Level 3
+  
+     Guild Bounties Damage
+   [Guild Bounties] Combat Damage +20% (Lv. 3)
+   Guild Level 5
+  
+     Normal Monster Damage
+   Normal Monster Damage +10% (Lv. 3)
+   Guild Level 7
+  
+     Boss Monster Damage
+   Boss Monster Damage +10% (Lv. 3)
+   Guild Level 9
+  
+     Defense
+   Defense +10% (Lv. 3)
+   Guild Hunting Performance 500+
+  
+     Guild Bounties Movement Speed
+   [Guild Bounties] Combat Movement Speed +10% (Lv. 3)
+   Guild Hunting Performance 3,750+
+  
+     Damage
+   Damage +10% (Lv. 3)
+   Guild Hunting Performance 5,500+
+  
+     Guild Bounties Defense Penetration
+   [Guild Bounties] Combat Defense Penetration +10% (Lv. 3)
+   Guild Hunting Performance 7,500+
+  
+     Normal Monster Damage
+   Normal Monster Damage +10% (Lv. 3)
+   Guild Hunting Performance 12,500+
+  
+     Boss Monster Damage
+   Boss Monster Damage +10% (Lv. 3)
+   Guild Hunting Performance 17,500+
+  
+     Guild Bounties Companion Summon Duration
+   [Guild Bounties] Combat Companion Summon Duration +10% (Lv. 3)
+   Guild Hunting Performance 22,500+
+  
+     Damage Amplification
+   Damage Amplification +5% (Lv. 3)
+   Guild Hunting Performance 37,500+
+  
+     Guild Bounties Final Damage
+   [Guild Bounties] Combat Final Damage +100% (Lv. 100, +1% per level)
+   Lv. 1–5 at Guild Hunting Performance 2,500+; research level increases by 5 per performance tier (Lv. 96–100: 1,650,000+)
+  
+  Noblesse Skill effects by Conquest Guild Tier have been buffed, and “Normal Monster Damage” has been added starting from Master 5.
+      Conquest Guild Tier   Before   After  
+     Silver
+   Damage +4%
+   Damage +6%
+  
+     Gold
+   Damage +6%
+   Damage +10%
+     Meso Drop +2%
+  
+     Platinum
+   Damage +8%
+   Damage +10%
+     Meso Drop +6%
+  
+     Diamond
+   Damage +10%
+   Damage +10%
+     Meso Drop +10%
+  
+     Master 5
+   Damage +10%
+     Meso Drop +2%
+   Damage +10%
+     Meso Drop +10%
+     Normal Monster Damage +2%
+  
+     Master 4
+   Damage +10%
+     Meso Drop +4%
+   Damage +10%
+     Meso Drop +10%
+     Normal Monster Damage +4%
+  
+     Master 3
+   Damage +10%
+     Meso Drop +6%
+   Damage +10%
+     Meso Drop +10%
+     Normal Monster Damage +6%
+  
+     Master 2
+   Damage +10%
+     Meso Drop +8%
+   Damage +10%
+     Meso Drop +10%
+     Normal Monster Damage +8%
+  
+     Master 1
+   Damage +10%
+     Meso Drop +10%
+   Damage +10%
+     Meso Drop +10%
+     Normal Monster Damage +10%
+  
+     Grandmaster 5 ~ Champion 1
+   Existing effects
+   Existing effects
+     Normal Monster Damage +10%
+  
+ ※ Damage and Normal Monster Damage increase effects do not apply in Guild content.
+ 
+◼ Guild Warehouse & Guild Shop
+ Weekly supply items per Guild Warehouse level have increased.
+      Guild Warehouse Level   Before (Guild Coins)   After  
+     Lv. 2
+   Guild Coin x3,300
+   Guild Coin x3,400
+  
+     Lv. 3
+   Guild Coin x3,600
+   Guild Coin x3,800
+  
+     Lv. 4
+   Guild Coin x3,900
+   Guild Coin x4,200
+  
+     Lv. 5
+   Guild Coin x4,200
+   Guild Coin x4,600
+  
+     Lv. 6
+   Guild Coin x4,500
+   Guild Coin x5,000
+  
+     Lv. 7
+   Guild Coin x4,800
+   Guild Coin x5,500
+  
+     Lv. 8
+   Guild Coin x5,100
+   Guild Coin x6,000
+     Time Acceleration Ticket (1 min) x300
+  
+     Lv. 9
+   Guild Coin x5,400
+   Guild Coin x6,500
+     Time Acceleration Ticket (1 min) x350
+  
+     Lv. 10
+   Guild Coin x5,700
+   Guild Coin x7,000
+     Time Acceleration Ticket (1 min) x400
+  
+     Lv. 11
+   Guild Coin x6,000
+   Guild Coin x7,500
+     Time Acceleration Ticket (1 min) x450
+  
+     Lv. 12
+   Guild Coin x6,300
+   Guild Coin x8,000
+     Time Acceleration Ticket (1 min) x500
+  
+  Purchase quantities for some Guild Shop items have increased; some items are available at a lower Guild Warehouse level.
+      Item   Before   After  
+     Weapon Enhancer
+   x30,000
+   x60,000
+  
+     Elite Monster Summoning Points
+   x300
+   x500 (Weekly purchase limit 1 → 2)
+  
+     Spell Trace
+   x500
+   x1,000 (Weekly purchase limit 1 → 2)
+  
+     Medal of Honor
+   x2,000 (Guild Warehouse Lv. 8)
+   x4,000 (Guild Warehouse Lv. 7)
+  
+     EXP Booster (50%) x10
+   Guild Warehouse Lv. 9
+   Guild Warehouse Lv. 8
+  
+     Star Force Scroll x5
+   Guild Warehouse Lv. 10
+   Guild Warehouse Lv. 9
+  
+     Regular Potential Cube x3
+   Guild Warehouse Lv. 11
+   Guild Warehouse Lv. 10
+  
+     Memorial Scroll x6
+   Guild Warehouse Lv. 12
+   Guild Warehouse Lv. 11
+  
+  New items have been added to the Guild Shop; Guild Bounties-related items can be purchased in the [Bounties Shop] tab.
+      Item   Price   Purchase Limit   Purchase Requirement  
+     Equipment Sub Option Reconfigurator x200
+   Guild Coin x2,000
+   1 per week
+   Guild Warehouse Lv. 12
+  
+     Equipment Sub Option Reconfigurator x200
+   Inferno Wolf Coin x4,000
+   10 per character
+   Clear Guild Bounties Stage 20
+  
+     Equipment Sub Option Reconfigurator x200
+   Inferno Wolf Coin x2,000
+   1 per week
+   -
+  
+     T4 Enchantment Pouch
+   Inferno Wolf Coin x200
+   5 per week
+   Clear Guild Bounties Stage 10
+  
+     T3 Enchantment Pouch
+   Inferno Wolf Coin x400
+   5 per week
+   Clear Guild Bounties Stage 20
+  
+     T2 Enchantment Pouch
+   Inferno Wolf Coin x600
+   5 per week
+   Clear Guild Bounties Stage 30
+  
+     T1 Enchantment Pouch
+   Inferno Wolf Coin x1,000
+   5 per week
+   Clear Guild Bounties Stage 40
+  
+     T4/T3/T2/T1 Enchantment Pouch
+   1 same-grade Enchantment Pouch Coupon
+   -
+   Shown when holding the corresponding coupon
+  
+     Time Acceleration Ticket (1 min) x100
+   Inferno Wolf Coin x1,000
+   -
+   -
+  
+     Burning Field Booster x1
+   Inferno Wolf Coin x2,000
+   -
+   -
+  
+  The [Guild Bounties Shop] can be opened directly from the Guild Bounties screen to purchase related items.      Same items as in the Guild Shop; purchase counts are shared with the Guild Shop.
+  
+ Using an Enchantment Pouch provides an Enchantment Scroll based on set probabilities.
+ Detailed rates can be found in [Rate Info] in the game.
+ 
+◼ Guild Boss Battle Season Added
+ A new season of Guild Boss Battle has been added.
+      Round   Period  
+     Round 1
+   November 6, 2026 (Fri) 12:00 PM ~ November 11, 2026 (Wed) 9:59 PM (Server Time)
+  
+     Round 2
+   November 13, 2026 (Fri) 12:00 PM ~ November 18, 2026 (Wed) 9:59 PM (Server Time)
+  
+     Round 3
+   November 20, 2026 (Fri) 12:00 PM ~ November 25, 2026 (Wed) 9:59 PM (Server Time)
+  
+  For Guild War, Guild Training Ground, and Guild Boss Battle season settlements, Guild Members with no participation record will no longer receive Guild ranking rewards.
+ 
+🔸New Guild Content “Guild Bounties” Added
+
+
+ The new Guild content “Guild Bounties,” where Guild Members individually hunt the bounty target “Inferno Wolf” at their preferred time and compete in Guild rankings by combining hunting performance, has been added.
+ Maplers who have cleared the Chapter 14 boss and joined a Guild can participate in Guild Bounties.
+ 
+◼ Combat System
+ Guild Bounties consist of 100 stages; the stage after the highest cleared stage can be challenged without limits.
+ Defeating the Inferno Wolf within the 2-minute time limit clears that stage.
+ 1 main Companion and 2 sub Companions placed from the left (up to 3 total) are summoned in placement order.
+ During combat, only one of two appearing orbs can be collected.      Stun Orb: Stuns the Inferno Wolf and increases damage received while stunned. The earlier the orb appears, the stronger the effect.
+   Companion Boost Orb: Increases damage dealt by subsequently summoned Companions. Collecting multiple times stacks the effect.
+     
+
+◼ Hunting Performance and Clear Rewards
+ Upon clearing a stage for the first time, stage-based hunting performance (Stage 1: 100 ~ Stage 100: 7,700) and first clear rewards are earned.
+ Personal best clear stage and hunting performance are retained after weekly settlement and are used as conditions for Guild Member Skills, Guild Mastery, and Guild Shop items.
+ Inferno Wolf Coins can be used in [Bounties Shop] in the Guild Shop.
+ Enchantment Pouch Coupons can be exchanged for same-grade Enchantment Pouches in the Guild Shop.
+ 
+◼ Guild Ranking and Weekly Settlement
+ Guild rankings are determined by the total Guild hunting performance, calculated by combining all Guild Members’ hunting performance. Settlement takes place every Sunday at midnight.
+ Hunting performance of Guild Members who left mid-season is excluded from the total.
+ Upon settlement, weekly rewards are delivered via mail based on the current server ranking, and time-limited effects are granted based on the overall server ranking.      If the total Guild hunting performance falls below the minimum for the ranking tier, rewards for the lower qualifying tier are granted instead.
+   Maplers who left the Guild mid-season or whose personal hunting performance is 0 cannot receive that week's ranking rewards.
+  
+      Current Server Ranking   Min. Guild Hunting Performance   Weekly Rewards  
+     1st
+   20,000
+   Inferno Wolf Coin x14,000
+     T1 Enchantment Pouch x10, Equipment Sub Option Reconfigurator x300
+  
+     2nd
+   15,000
+   Inferno Wolf Coin x13,000
+     T2 Enchantment Pouch x10, Equipment Sub Option Reconfigurator x200
+  
+     3rd
+   10,000
+   Inferno Wolf Coin x12,000
+     T2 Enchantment Pouch x9, Equipment Sub Option Reconfigurator x100
+  
+     4th–5th
+   5,000
+   Inferno Wolf Coin x11,000
+     T2 Enchantment Pouch x8
+  
+     6th–10th
+   4,000
+   Inferno Wolf Coin x10,000
+     T2 Enchantment Pouch x7
+  
+     11th–20th
+   3,000
+   Inferno Wolf Coin x9,500
+     T2 Enchantment Pouch x6
+  
+     21st–30th
+   2,000
+   Inferno Wolf Coin x9,000
+     T2 Enchantment Pouch x5
+  
+     31st–50th
+   1,500
+   Inferno Wolf Coin x8,500
+     T3 Enchantment Pouch x5
+  
+     51st–70th
+   1,000
+   Inferno Wolf Coin x8,000
+     T3 Enchantment Pouch x4
+  
+     71st–100th
+   800
+   Inferno Wolf Coin x7,800
+     T3 Enchantment Pouch x3
+  
+     101st–200th
+   600
+   Inferno Wolf Coin x7,600
+     T3 Enchantment Pouch x2
+  
+     201st–300th
+   500
+   Inferno Wolf Coin x7,400
+     T4 Enchantment Pouch x2
+  
+     301st–400th
+   500
+   Inferno Wolf Coin x7,200
+     T4 Enchantment Pouch x1
+  
+     401st–500th
+   300
+   Inferno Wolf Coin x7,000
+  
+     501st–1,000th
+   100
+   Inferno Wolf Coin x6,800
+  
+     1,001st and below
+   1
+   Inferno Wolf Coin x6,600
+  
+       Overall Server Ranking   Min. Guild Hunting Performance   Time-Limited Effect (Until Next Weekly Settlement)  
+     1st
+   20,000
+   Guild Bounties Overall 1st Place Benefit (EXP Gain +25%)
+     Inferno Wolf mount
+     Hologram Inferno Wolf Mount
+  
+     2nd
+   20,000
+   Guild Bounties Overall 2nd Place Benefit (EXP Gain +20%)
+     Inferno Wolf mount
+  
+     3rd
+   20,000
+   Guild Bounties Overall 3rd Place Benefit (EXP Gain +15%)
+  
+     4th–10th
+   10,000
+   Guild Bounties Overall Top 10 Benefit (EXP Gain +12%)
+  
+     11th–50th
+   5,000
+   Guild Bounties Overall Top 50 Benefit (EXP Gain +10%)
+  
+     51st–100th
+   3,000
+   Guild Bounties Overall Top 100 Benefit (EXP Gain +8%)
+  
+     101st–500th
+   1,000
+   Guild Bounties Overall Top 500 Benefit (EXP Gain +6%)
+  
+     501st–1,000th
+   500
+   Guild Bounties Overall Top 1,000 Benefit (EXP Gain +4%)
+  
+     1,001st–10,000th
+   500
+   Guild Bounties Overall Top 10,000 Benefit (EXP Gain +2%)
+  
+  Mounts granted to overall 1st and 2nd place Guilds are time-limited; usable until the next weekly settlement.
+ Detailed rates can be found in [Rate Info] in the game.
+🔸Equipment Enchantment (Reconfigure Sub Option and Enchant) Added
+   
+    
+ “Reconfigure Sub Option,” which replaces equipment sub options, and “Enchant,” which grants additional stats to sub options, have been added.
+ Available in the “Equipment Enchantment” menu upon clearing the Chapter 14 boss.
+ Equipment Sub Option Reconfigurators can be obtained from Guild Bounties rewards, the Guild Shop, and more. Enchantment Scrolls can be obtained from Enchantment Pouches.
+ 
+◼ Reconfigure Sub Option
+ Using Equipment Sub Option Reconfigurators and Meso, select one sub option and reroll the option type and value based on set probabilities.      Fixed sub options cannot be rerolled.
+   The reroll result is applied immediately and may result in the same type or a lower value.
+   Options present in other sub option lines of the same equipment will not appear as reroll results.
+  
+ The first rerolled sub option line is marked; only that marked line can be rerolled thereafter.
+ If a sub option with enchantment applied is rerolled, the enchantment effect on that line is removed.
+ Designating preferred options enables automatic consecutive rerolling until one appears.
+ Required Equipment Sub Option Reconfigurators and Meso increase based on equipment grade, tier, and cumulative reroll count; no longer increase from the 9th reroll onward.
+ Equipment with a reconfigured Sub Option or Enchant is excluded from bulk/auto-disassembly; a confirmation prompt appears when disassembling equipment with Enchant.
+ Detailed rates can be found in [Rate Info] in the game.
+      Equipment Grade   Tier   1st Reroll   9th Reroll and Beyond  
+     Epic
+   T4
+   Equipment Sub Option Reconfigurator x30, Meso 5,000
+   Equipment Sub Option Reconfigurator x150, Meso 13,000
+  
+     Epic
+   T3
+   Equipment Sub Option Reconfigurator x40, Meso 10,000
+   Equipment Sub Option Reconfigurator x200, Meso 26,000
+  
+     Epic
+   T2
+   Equipment Sub Option Reconfigurator x50, Meso 15,000
+   Equipment Sub Option Reconfigurator x250, Meso 39,000
+  
+     Epic
+   T1
+   Equipment Sub Option Reconfigurator x60, Meso 20,000
+   Equipment Sub Option Reconfigurator x300, Meso 52,000
+  
+     Unique
+   T4
+   Equipment Sub Option Reconfigurator x70, Meso 25,000
+   Equipment Sub Option Reconfigurator x350, Meso 65,000
+  
+     Unique
+   T3
+   Equipment Sub Option Reconfigurator x80, Meso 30,000
+   Equipment Sub Option Reconfigurator x400, Meso 78,000
+  
+     Unique
+   T2
+   Equipment Sub Option Reconfigurator x90, Meso 35,000
+   Equipment Sub Option Reconfigurator x450, Meso 91,000
+  
+     Unique
+   T1
+   Equipment Sub Option Reconfigurator x100, Meso 40,000
+   Equipment Sub Option Reconfigurator x500, Meso 104,000
+  
+     Legendary
+   T4
+   Equipment Sub Option Reconfigurator x110, Meso 45,000
+   Equipment Sub Option Reconfigurator x550, Meso 117,000
+  
+     Legendary
+   T3
+   Equipment Sub Option Reconfigurator x120, Meso 50,000
+   Equipment Sub Option Reconfigurator x600, Meso 130,000
+  
+     Legendary
+   T2
+   Equipment Sub Option Reconfigurator x130, Meso 55,000
+   Equipment Sub Option Reconfigurator x650, Meso 143,000
+  
+     Legendary
+   T1
+   Equipment Sub Option Reconfigurator x140, Meso 60,000
+   Equipment Sub Option Reconfigurator x700, Meso 156,000
+  
+     Legendary+
+   T4
+   Equipment Sub Option Reconfigurator x150, Meso 65,000
+   Equipment Sub Option Reconfigurator x750, Meso 169,000
+  
+     Legendary+
+   T3
+   Equipment Sub Option Reconfigurator x160, Meso 70,000
+   Equipment Sub Option Reconfigurator x800, Meso 182,000
+  
+     Legendary+
+   T2
+   Equipment Sub Option Reconfigurator x170, Meso 75,000
+   Equipment Sub Option Reconfigurator x850, Meso 195,000
+  
+     Legendary+
+   T1
+   Equipment Sub Option Reconfigurator x190, Meso 80,000
+   Equipment Sub Option Reconfigurator x950, Meso 208,000
+  
+     Mystic
+   T4
+   Equipment Sub Option Reconfigurator x220, Meso 85,000
+   Equipment Sub Option Reconfigurator x1,100, Meso 221,000
+  
+     Mystic
+   T3
+   Equipment Sub Option Reconfigurator x250, Meso 90,000
+   Equipment Sub Option Reconfigurator x1,250, Meso 234,000
+  
+ ※ Between the 1st and 9th reroll, costs increase by equal amounts each time.
+ 
+◼ Enchant
+ Use an Enchantment Scroll to grant additional stats to an equipment sub option.      Only scrolls with the same stat type as the sub option can be used; enchanting can be applied separately to each sub option.
+  
+ Enchant succeeds at the probability stated on the scroll. Upon success, the additional stat is determined within the range stated.      Stat range and grantable stat types vary by scroll grade.
+   Upon failure, the scroll and Meso are consumed but the existing enchantment effect is retained.
+  
+ If enchant succeeds again on an already enchanted sub option, the existing effect is replaced with the new one.      Effects do not stack; a lower value may be applied.
+   If the current enchantment value is equal to or above the scroll's maximum, that scroll cannot be used.
+  
+ Enchantment values are added separately from Star Force enhancement effects.
+ Enchantment Scrolls exist for each stat type; the stat is displayed after the item name. (Example: [50%] Enchantment Scroll (Rare): Attack)
+ Detailed success rates can be found in [Rate Info] in the game.
+      Enchantment Scroll   Success Rate   Grantable Stat Types   Usage Requirement  
+     [50%] Enchantment Scroll (Rare)
+   50%
+   8 types
+   Sub option with same stat, Meso 20,000
+  
+     [50%] Enchantment Scroll (Epic)
+   50%
+   13 types
+   Sub option with same stat, Meso 50,000
+  
+     [50%] Enchantment Scroll (Unique)
+   50%
+   14 types
+   Sub option with same stat, Meso 70,000
+  
+     [50%] Enchantment Scroll (Legendary)
+   50%
+   23 types
+   Sub option with same stat, Meso 100,000
+  
+     [50%] Enchantment Scroll (Mystic)
+   50%
+   23 types
+   Sub option with same stat, Unique+ equipment, Meso 150,000
+  
+     [100%] Enchantment Scroll (Legendary)
+   100%
+   23 types
+   Sub option with same stat, Meso 100,000
+  
+     [100%] Enchantment Scroll (Mystic)
+   100%
+   23 types
+   Sub option with same stat, Unique+ equipment, Meso 150,000
+  
+  
+◼ Enchantment Pouches
+ Enchantment Pouches open immediately upon acquisition; 1 Enchantment Scroll per pouch based on set probabilities.      Higher-grade pouches have a higher chance of providing higher-grade scrolls.
+   Stat type is determined by probability from grantable stat types at that grade.
+   Legendary and Mystic grade scrolls can be either [50%] or [100%] Enchantment Scrolls.
+  
+ Enchantment Pouches can be obtained through:      Purchasing with Inferno Wolf Coins from [Bounties Shop] (5 times per week per grade; available upon clearing Guild Bounties stages 10, 20, 30, 40)
+   Exchanging Enchantment Pouch Coupons from Guild Bounties first clear rewards for same-grade pouches in the Guild Shop
+   Guild Bounties weekly Guild ranking rewards
+  
+🔸New Mapler Growth Challenge Added
+
+The “Mapler Growth Challenge,” where newly arrived Maplers can grow and compete together, has been added.
+ Characters created after maintenance on Thursday, November 5, 2026 can register for the Growth Challenge upon reaching level 30.      Registration is available until Wednesday, December 16, 2026, 11:59 PM.
+   Characters created before maintenance on Thursday, November 5, 2026 cannot participate.
+  
+ Only 1 character per account can be registered; only the registered character can participate.      Even if the registered character is deleted, another character cannot be re-registered.
+   Characters currently in a Growth Challenge cannot be deleted.
+  
+ Upon registration, up to 30 participants form a group; the challenge runs for 60 days from when the group is formed.
+ The Growth Challenge consists of “Challenge Missions,” “Challenge Rankings,” and “Challenge Boss.”
+ 
+◼ Challenge Missions
+ Complete level missions, challenge missions, and repeat missions to earn Challenge Points.      From level 75, Weapon Summoning Tickets, Star Force Enhancement Scrolls, Spell Traces, Bonus Potential Cubes, and Artifact Chests can be obtained from level missions.
+  
+ Accumulating Challenge Points increases your challenge grade, and grade buffs are applied based on the grade.      Buffs from previous grades are retained; grade buffs apply until the group ends.
+   EXP Gain buffs are removed upon reaching level 100. (Excluding Champion 1 grade buff)
+  
+      Grade   Required Challenge Points   Grade Buff  
+     Bronze
+   1,000 – 2,999
+   Growth Dungeon Entry Ticket: Weapon free charge count +1
+  
+     Silver
+   3,000 – 4,999
+   EXP Gain +10% (removed at level 100)
+  
+     Gold
+   5,000 – 7,499
+   Elite Monster Summoning Points max capacity +100%
+  
+     Platinum
+   7,500 – 9,999
+   EXP Gain +10% (removed at level 100)
+  
+     Diamond
+   10,000 – 12,999
+   Required time for various upgrades reduced by 5%
+  
+     Master 5
+   13,000 – 15,999
+   Daily Quick Hunt free count +1
+  
+     Master 4
+   16,000 – 19,499
+   EXP Gain +20% (removed at level 100)
+  
+     Master 3
+   19,500 – 22,999
+   Simultaneous Elite Monster summon count +1
+  
+     Master 2
+   23,000 – 26,999
+   EXP Gain +20% (removed at level 100)
+  
+     Master 1
+   27,000 – 30,999
+   Growth Dungeon Entry Ticket: EXP free charge count +1
+  
+     Grandmaster 5
+   31,000 – 35,499
+   EXP Gain +20% (removed at level 100)
+  
+     Grandmaster 4
+   35,500 – 39,999
+   Growth Dungeon Entry Ticket: Equipment free charge count +1
+  
+     Grandmaster 3
+   40,000 – 44,999
+   EXP Gain +20% (removed at level 100)
+  
+     Grandmaster 2
+   45,000 – 49,999
+   Growth Dungeon Entry Ticket: Enhancement free charge count +1
+  
+     Grandmaster 1
+   50,000 – 55,499
+   EXP Gain +20% (removed at level 100)
+  
+     Challenger 5
+   55,500 – 60,999
+   Growth Dungeon Entry Ticket: Hero Power free charge count +1
+  
+     Challenger 4
+   61,000 – 66,999
+   Required time for various upgrades reduced by 5%
+  
+     Challenger 3
+   67,000 – 72,999
+   EXP Gain +30% (removed at level 100)
+  
+     Challenger 2
+   73,000 – 79,499
+   Level of equipment from Elite Summons +1
+  
+     Challenger 1
+   79,500 – 85,999
+   Journey Chest key weekly free charge count +5
+  
+     Champion 3
+   86,000 – 92,999
+   EXP Gain +50% (removed at level 100)
+  
+     Champion 2
+   93,000 – 99,999
+   Journey's Treasure weekly acceleration count +1
+  
+     Champion 1
+   100,000 or above
+   EXP Gain +100% (no level limit)
+  
+  
+◼ Challenge Rankings
+ Rankings by Challenge Points within the group are settled every day at midnight; daily ranking boosters are granted based on rankings.      Challenge Points must be 1,000 or above to receive a daily ranking booster.
+   Daily ranking boosters are delivered via mail upon first login of the day and applied immediately upon claiming.
+   Booster effects and unclaimed mail expire at the next daily reset, or when the Growth Challenge ends.
+  
+      Ranking within Group   Daily Ranking Booster  
+     1st
+   EXP Gain +50%
+  
+     2nd
+   EXP Gain +30%
+  
+     3rd
+   EXP Gain +20%
+  
+     4th–5th
+   EXP Gain +18%
+  
+     6th–7th
+   EXP Gain +16%
+  
+     8th–10th
+   EXP Gain +14%
+  
+     11th–15th
+   EXP Gain +12%
+  
+     16th–20th
+   EXP Gain +10%
+  
+     21st–25th
+   EXP Gain +8%
+  
+     26th–30th
+   EXP Gain +6%
+  
+  
+🔸Growth Challenge Boss “Lord Balrog” Added
+
+
+Join forces with your group members from the Mapler Growth Challenge to challenge “Lord Balrog.”
+ All group members share Lord Balrog's HP, and stages range from Stage 1 to Stage 20.      Stage 20 Lord Balrog cannot be defeated.
+  
+ “Lord Balrog Entry Tickets” recharge 1 ticket per day at midnight, up to a maximum of 3.      Only damage dealt in battles where entry tickets are used is reflected in Lord Balrog's HP and rankings.
+  
+ Once all entry tickets are used, you can participate in Challenge Mode without consuming tickets.      Damage in Challenge Mode is not reflected in Lord Balrog's HP or rankings, but personal best damage can still be updated.
+  
+ All of Lord Balrog's attacks deal fixed damage proportional to the character's Max HP.
+ 
+◼ Stage Clear Rewards
+ When Lord Balrog is defeated to clear a stage, all group members can receive stage clear rewards.      The character that defeats Lord Balrog receives their used entry tickets back.
+     
+
+◼ Damage Milestone Rewards
+ Challenge Points can be earned each time the personal best damage reaches a set milestone. (30 total milestones, 500–1,500 Challenge Points per milestone)
+ 
+◼ Weekly Ranking Rewards
+ Weekly rewards can be earned based on the within-group ranking for cumulative damage dealt to Lord Balrog using entry tickets.      Weekly rewards are delivered via mail every Monday at midnight, with a mail storage period of 3 days.
+   Cumulative damage is retained after weekly settlement.
+  
+      Ranking within Group   Weekly Rewards  
+     1st
+   Challenge Points x3,000
+     Elite Monster Summoning Points x15,000
+  
+     2nd
+   Challenge Points x2,500
+     Elite Monster Summoning Points x13,500
+  
+     3rd
+   Challenge Points x2,000
+     Elite Monster Summoning Points x12,000
+  
+     4th–5th
+   Challenge Points x1,800
+     Elite Monster Summoning Points x10,500
+  
+     6th–7th
+   Challenge Points x1,600
+     Elite Monster Summoning Points x9,000
+  
+     8th–10th
+   Challenge Points x1,400
+     Elite Monster Summoning Points x7,500
+  
+     11th–15th
+   Challenge Points x1,200
+     Elite Monster Summoning Points x6,000
+  
+     16th–20th
+   Challenge Points x1,000
+     Elite Monster Summoning Points x4,500
+  
+     21st–25th
+   Challenge Points x800
+     Elite Monster Summoning Points x3,000
+  
+     26th–30th
+   Challenge Points x600
+     Elite Monster Summoning Points x1,500
+  
+  
+🔸New Events
+⭐ New Character Growth Event 1 & 2
+
+📌 Event Period: After maintenance on Thursday, November 5, 2026 ~ Wednesday, January 6, 2027, 11:59 PM (Server Time)
+ Participation Requirements: Characters created after maintenance on Thursday, November 5, 2026.      New Character Growth Event 1: Begins upon reaching level 30; runs for 30 days after starting.
+   New Character Growth Event 2: Begins upon reaching level 70; runs for 60 days after starting.
+   Events started by Wednesday, January 6, 2027, 11:59 PM will continue for the set duration even after that time.
+  
+ Level up your character to receive level-based rewards.      New Character Growth Event 1 covers levels 30–70; New Character Growth Event 2 covers levels 70–100.
+  
+ Rewards cannot be claimed after the event ends; please collect them within the period.
+※ For new accounts with no MapleStory : Idle RPG login history, a character is automatically created upon first login.
+ 
+⭐ Daily Mission Boost
+
+📌 Event Period: Friday, November 6, 2026, 12:00 AM ~ Thursday, November 19, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Available upon clearing Chapter 1-4.
+ Runs for 10 days from first participation; even if you first participate on the last day, it runs for 10 days.
+ During the event period, the final reward for “Clear Daily Missions” is increased by 100%.
+ Cumulative rewards can be earned based on the number of daily missions cleared (10, 30, 50, 70).      “Clear Daily Missions” (clearing all daily missions) is not counted.
+     
+
+⭐ Friendship Point Boost
+
+📌 Event Period: Thursday, November 12, 2026, 12:00 AM ~ Wednesday, November 25, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Available upon clearing Chapter 2-8.
+ During the event period, Elite Monster Summoning Points rewards exchanged with friends are tripled.
+ 
+🔸New Costumes
+ Chief Knight’s costumes for the new Dawn Warrior and Blaze Wizard jobs will be added to the regular costumes.
+ 
+🔸Other Improvements and Bug Fixes
+ When the Whisper conversation list is at max capacity (50) and a Whisper is received from a new contact, non-bookmarked contacts are removed first, starting with the contact you spoke to least recently.
+ When saving equipment scroll options, if the applied scroll composition differs but the total of the scroll options matches the saved options, it will show “This is the same scroll enhancement state.” and will not be saved.
+ Fixed an issue where some contacts were not displayed in the Whisper list.
+ Fixed an issue where a red dot was displayed on the Quick Menu button while the mailbox had not been opened yet.
+ Fixed an issue where stat values in the stat details screen for each content preset were displayed based on chapter hunting instead of the respective preset.
+ Fixed an issue where some terrain and background resources in some towns and Chapter 5 Kerning City - Chapters 4–6 challenges appeared broken or awkwardly overlapping.
+ Fixed an issue where the Noblesse Skill's damage increase effect was also being applied in Guild Boss Battle content.
+ Fixed an issue where the Arch Mage (Ice/Lightning) Companion's (2nd/3rd/4th) skill that increases the Companion's and player's attack was increasing the Companion's own attack by 25%.
+ Fixed an issue where the companion's own ATK in the "Increase Companion's and Player's ATK" skill of the Arch Mage (Thunder, Cold) companions (2nd·3rd·4th stage) was incorrectly increasing by 25%, differing from the skill description, will be fixed.
+ Fixed an issue where status messages were visible when applying debuff effects constantly applied to enemies via area effects of some Companion skills.
+ Fixed an issue where some descriptions in certain languages were translated differently from their actual in-game effects.

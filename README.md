@@ -1,0 +1,105 @@
+# Molly Bot
+
+Guild deadline reminders for MapleStory Idle RPG, posted to Discord. It runs on GitHub Actions and
+Discord webhooks, so there's no server to keep running and normal use costs nothing.
+
+**What it does**
+
+- On the **morning of the last day** of each guild content, it posts a reminder to the guild channel with
+  an @role ping, "Ends today", and a link to the guide.
+- **Every 3 hours** it reads new posts from the official forum (patch notes, notices, events) and picks up
+  Guild War seasons, Guild Boss Battle rounds and Guild Training Ground rounds automatically.
+- Anything it isn't sure about goes to a **private leadership channel** for an officer to approve or reject.
+  It never guesses, and it doesn't treat a season's end date as a round deadline.
+- Any time it mentions, such as in officer posts or Nexon's "(Server Time)" periods, is converted to
+  **Pacific and Eastern time** (`show_times_in` in `config.yaml`).
+- It warns leadership when a published schedule is about to run out, for example the last of the 12
+  announced Guild War seasons.
+
+| Content | Where the dates come from |
+| --- | --- |
+| Guild War | Patch notes (Thu 12:00 PM → Mon 9:59 PM, 12 seasons at a time) |
+| Guild Boss Battle | Patch notes (3 rounds, Fri 12:00 PM → Wed 9:59 PM) |
+| Guild Training Ground | Patch notes (3 rounds, alternates with Boss Battle) |
+| Guild Conquest | Weekly, Sunday (end time not yet confirmed) |
+| Guild Bounties | Weekly, settles Sunday 00:00, so the last day is Saturday |
+
+## Setup (about 10 minutes)
+
+1. **Create a GitHub repo** from this folder and push it. Private is fine.
+2. **Create two Discord webhooks:**
+   - In the guild's reminder channel: *Edit Channel → Integrations → Webhooks → New Webhook*.
+     Name it "Molly Bot" and copy the URL.
+   - Do the same in a private officer channel.
+3. **Add them as repo secrets** (*Settings → Secrets and variables → Actions → New repository secret*):
+   - `DISCORD_WEBHOOK_URL`: the guild channel webhook
+   - `DISCORD_LEADERSHIP_WEBHOOK_URL`: the officer channel webhook
+4. **Edit `config.yaml`:**
+   - `ping_role_id`: the role to @mention. Turn on Developer Mode in Discord, then right-click the role
+     and choose *Copy Role ID*.
+   - `server`: your guild's server (Skania, Aria, Aquila, Luna or Bera). Nexon's "Server Time" depends
+     on it, and the bot won't run until it's set.
+   - `guide`: for each content, the guide message link (right-click the message → *Copy Message Link*).
+   - Optional: messages, emoji, `reminder_time`.
+5. Open the **Actions** tab and enable workflows if GitHub asks. Then run **Manage Molly Bot → check**
+   to confirm everything is valid.
+
+## Officer controls
+
+These run from the repo's **Actions → Manage Molly Bot → Run workflow**. They stand in for slash
+commands until there's a real Discord app.
+
+| Command | Argument | Does |
+| --- | --- | --- |
+| `upcoming` | | Posts the next 7 days of deadlines to the guild channel |
+| `remind-now` | `guild_conquest` | Posts a reminder right away |
+| `skip` | `guild_bounties` or `guild_bounties 2026-12-12` | Skips the next reminder (or the one on that date) |
+| `approve` | `e9d93937` or `e9d93937 guild_war` | Accepts dates flagged in the leadership channel |
+| `reject` | `e9d93937` | Dismisses a flagged item |
+| `check` | | Validates `config.yaml` and lists the next 2 weeks |
+
+To **change a date** or **add a one-off deadline**, add it under `extra_events` in `config.yaml`. An
+entry for the same content and date replaces the detected one. Permanent skips go under `skip`.
+
+## How it works
+
+```
+mollybot/
+  parse.py     reads patch-note tables (3 date formats Nexon has used so far)
+  forum.py     the forum's public JSON API (same one the website uses)
+  schedule.py  merges weekly content, detected seasons and officer overrides
+  jobs.py      remind / monitor / approve logic
+  discord.py   webhook messages
+data/state.json  what the bot has seen, detected and sent (committed back by the workflows)
+```
+
+Local use:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt pytest
+.venv/bin/python -m mollybot upcoming --days 14
+.venv/bin/python -m mollybot --dry-run --now 2026-12-07T10:15:00+00:00 remind
+.venv/bin/python -m pytest -q
+```
+
+## What's confirmed, and what isn't
+
+Confirmed from Nexon's own posts:
+
+- **Server time zones** (official FAQ): Skania UTC+9, Aria and Aquila UTC+8, Luna UTC+1, Bera UTC−8.
+- **Resets** (official FAQ): daily at 00:00, weekly on Monday at 00:00, server time.
+- **Guild War, Boss Battle, Training Ground** end at 9:59 PM server time, not at reset (patch notes).
+- **Guild Bounties**: "Settlement takes place every Sunday at midnight" (Nov 5, 2026 patch notes).
+
+Still to check in game:
+
+- **Guild Conquest's last day.** Nexon hasn't published Conquest's schedule. Sunday comes from the guild's
+  own experience.
+- **Bounties "Sunday at midnight"** could mean the start of Sunday or the end of it. The config reads it
+  as the end of Saturday, which matches the guild's experience. If the in-game timer says otherwise,
+  change `ends_on` to `sunday`.
+- **"Snake Boss"** is set up as *Guild Boss Battle*, the name patch notes use. Rename it in `config.yaml`
+  if that's wrong.
+
+GitHub pauses scheduled workflows in a repo with no activity for 60 days. The bot's own state commits
+normally keep the repo active.

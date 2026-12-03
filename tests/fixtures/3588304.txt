@@ -1,0 +1,564 @@
+
+Here are the MapleStory : Idle RPG patch notes for November 26.
+🔸Artifact Expansion and Improvements
+
+◼ Artifact Slot Expansion
+ The number of Artifact equip slots has been expanded from 4 to 5.
+ The 5th slot unlocks when total Artifact Awakening Stage reaches 80.      If your total Artifact Awakening Stage is already 80 or above at the time of the update, the slot can be used immediately.
+  
+ 
+◼ Legendary Artifact Awakening Stage 7
+ The maximum Awakening for Legendary Artifacts has been expanded from Awakening Stage 5 to Awakening Stage 7.      6 of the same Artifacts are required for Awakening Stage 6, and 7 for Awakening Stage 7.
+  
+ Inventory effect and on-equip effects also increase at Awakening Stage 6 and 7.
+ 
+◼ Artifact Dismantling
+
+ Once a Legendary Artifact reaches Awakening Stage 7, any remaining copies can be dismantled.      Through [Artifact Dismantling], all remaining copies of Legendary Artifacts that have reached Awakening Stage 7 can be dismantled at once.
+   Dismantling 1 Legendary Artifact yields 10 "Mysterious Artifacts."
+  
+ "Mysterious Artifacts" are used to lock Artifact Potential option slots.
+ ※ Dismantled Artifacts cannot be restored.
+ 
+◼ Artifact Potential Option Slot Lock
+
+ When reconfiguring a Legendary Artifact's Potential options, you can lock desired slots and reconfigure only the remaining slots.      Once any one Legendary Artifact reaches Awakening Stage 7, this feature becomes available for all Legendary Artifacts.
+   Up to 2 Potential option slots can be locked, and the feature is also available during Auto-Reconfigure.
+  
+ Reconfiguring with locked slots will consume additional Mysterious Artifacts based on the number of locked slots, and will increase Meso and Artifact Enhancer consumption.
+      Locked Slots   Reconfigure Cost   When Using "Remember Current Option"  
+     No Lock (same as before)
+   Meso 20,000 / Artifact Enhancer 2,000
+   Meso 30,000 / Artifact Enhancer 3,000
+  
+     1 Line
+   Mysterious Artifact x1 / Meso 100,000 / Artifact Enhancer 10,000
+   Mysterious Artifact x1 / Meso 150,000 / Artifact Enhancer 15,000
+  
+     2 Lines
+   Mysterious Artifact x5 / Meso 500,000 / Artifact Enhancer 50,000
+   Mysterious Artifact x5 / Meso 750,000 / Artifact Enhancer 75,000
+  
+  
+🔸3 New Legendary Artifacts Added
+
+3 new Artifacts have been added.
+      Artifact Name   Inventory Effect   On-Equip Effect  
+     Sealed Bottle
+   Normal Monster Damage 15%
+   Increases Final Damage by 6%. Each time you or your Companion defeats an enemy, your Normal Monster Damage increases by 1% and Boss Monster Damage by 2%. Stacks up to 10 times; up to 30 times during [Chapter Breakthrough] battles.
+  
+     Shiny Watch
+   Final Damage 2%
+   Increases Attack by 10%. After a Companion is summoned, that Companion's Final Damage increases by 4% every 3 sec. Stacks up to 10 times and applies individually per Companion.
+  
+     Mummydog's Bandages
+   Defense 10%
+   Increases Attack by 12%. When HP falls below 50%, recovers 15% of Max HP; this Artifact's Attack bonus disappears, but Damage Taken is reduced by 40% for 15 sec instead. This effect is reapplied upon appearance.
+  
+  New Legendary Artifacts can be obtained from existing Artifact Chests and "Rate-Up Artifact Chests."
+ Rate-Up Artifact Chests have a higher chance of obtaining new Legendary Artifacts.      When a Legendary Artifact appears from a Rate-Up Artifact Chest, the new Artifact has a 60% chance and existing Artifacts a 40% chance.
+   Detailed rates can be found in [Rate Info] in the game.
+  
+ Rate-Up Artifact Chest products are available until Wednesday, December 16, 2026, 11:59 PM (Server Time).
+ The guaranteed summoning gauge for Rate-Up Artifact summons is tracked separately from regular Artifact summons.
+ ※ The 3 new Legendary Artifacts cannot be selected with the 1st Anniversary Legendary Artifact Selector Coupon.
+ 
+🔸Job Balance
+Performance of each job has been reviewed and some skills will be adjusted.
+◾Hero
+      Skill   Changes  
+     Magic Crash
+   Damage 4800% → 6500%
+  
+     Power Stance
+   Increased Final Damage 15% → 18%
+  
+     Combat Mastery
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Advanced Final Attack - Enhance
+     (Level 113)
+   Advanced Final Attack’s Final Damage boost +50% → +100%
+  
+ ◾Paladin
+      Skill   Changes  
+     Magic Crash
+   Damage 4800% → 6500%
+  
+     Divine Judgment
+   Holy Brand Damage 850% → 1000%
+  
+     Mighty Paladin
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Divine Mark - Weaken
+     (Level 138)
+   Damage Taken Increase 20% → 12%
+  
+ ◾Dark Knight
+      Skill   Changes  
+     Magic Crash
+   Damage 4800% → 6500%
+  
+     Power Stance
+   Final Damage increase 15% → 18%
+  
+     Dark Impale
+   Slightly increased frontal attack range
+     Slightly increased front/back auto-use range
+     Up/down auto-use range increased to match the attack range
+  
+     Final Pact
+   Effect changed
+     • Before: Increases Final Damage by 10%. When HP falls below 1%, the Final Damage increase effect disappears, and you become immune to damage for 2 sec. This effect activates only once per battle and can prevent death upon activation.
+     • After: Upon appearing and at the start of battle, enters the Death Avoidance state and increases Final Damage by 1% every 1 sec. The Final Damage increase effect stacks up to 12 times. [Death Avoidance] When HP falls below 1%, the Final Damage increase effect disappears, and you become immune to damage for 1 sec. Can prevent death upon activation.
+  
+     Barricade Mastery
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Advanced Final Attack - Enhance
+     (Level 113)
+   Advanced Final Attack’s Final Damage boost +50% → +100%
+  
+ ◾Arch Mage (Ice/Lightning)
+      Skill   Changes  
+     Elemental Adaptation
+   Effect changed
+     • Before: At the start of battle, activates a shroud to increase Defense by 25% for 15 sec and becomes immune to debuffs for 2 sec. Activates every 20 sec thereafter.
+     • After: Increases Defense by 25%. Upon appearing, activates a shroud and becomes immune to debuffs for 2 sec. Activates every 20 sec thereafter.
+  
+ ◾Arch Mage (Fire/Poison)
+      Skill   Changes  
+     Poison Breath
+   Added a 1.5 sec Stun effect
+  
+     Elemental Adaptation
+   Effect changed
+     • Before: At the start of battle, activates a shroud to increase Defense by 25% for 15 sec and become immune to debuffs for 2 sec. Activates every 20 sec thereafter.
+     • After: Increases Defense by 25%. Upon appearing, activates a shroud and becomes immune to debuffs for 2 sec. Activates every 20 sec thereafter.
+  
+ ◾Bishop
+      Skill   Changes  
+     Divine Protection
+   Effect changed
+     • Before: At the start of battle, activates a holy barrier to increase Defense by 25% for 15 sec and become immune to debuffs for 2 sec. Activates every 20 sec thereafter.
+     • After: Increases Defense by 25%. Upon appearing, activates a holy barrier and becomes immune to debuffs for 2 sec. Activates every 20 sec thereafter.
+  
+ ◾Bowmaster
+      Skill   Changes  
+     Illusion Step
+   Increased Attack 14% → 15%
+  
+     Bow Expert
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Advanced Final Attack - Enhance
+     (Level 113)
+   Advanced Final Attack’s Final Damage boost +50% → +100%
+  
+ ◾Marksman
+      Skill   Changes  
+     Arrow Illusion
+   Damage 1200% → 1400%
+  
+     Bolt Surplus ⁠
+   Damage 650% → 750%
+  
+     Illusion Step
+   Increased Attack 14% → 15%
+  
+     Crossbow Expert
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Advanced Final Attack - Enhance
+     (Level 113)
+   Advanced Final Attack’s Final Damage boost +50% → +100%
+  
+ ◾Night Lord
+      Skill   Changes  
+     Frailty Curse
+   The Final Damage increase effect is now a standalone 20 sec buff, independent of barrier duration
+     Buff duration increase effects now apply
+     Can be removed by buff removal effects
+     • Before: Your Final Damage is additionally increased by 13% for the barrier duration.
+     • After: Your Final Damage is increased by 13% for 20 sec.
+  
+     Toxic Venom
+   Additional damage 600% → 800%
+  
+     Claw Expert
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Frailty Curse - Critical
+     (Level 113)
+   Name changed to "Frailty Curse - Weaken"
+     Effect changed
+     • Before: Decreases Critical Resistance of targets in Frailty Curse range by 10% and increases their Critical Damage taken by 30%.
+     • After: Decreases Critical Resistance of targets in Frailty Curse range by 10% and increases their damage taken boost by 8%p.
+  
+     [Mastery] Sudden Raid - Damage
+     (Level 126)
+   Damage Increase +50% → +80%
+  
+ ◾Shadower
+      Skill   Changes  
+     Smokescreen
+   The Final Damage increase effect is now a standalone 20 sec buff, independent of smoke duration
+     Buff duration increase effects now apply
+     Can be removed by buff removal effects
+     • Before: Your Final Damage additionally increases by 13% for the smoke duration.
+     • After: Your Final Damage increases by 13% for 20 sec.
+  
+     Toxic Venom
+   Additional damage 600% → 800%
+  
+     Dagger Expert
+   Increased Max Damage Multiplier 20% → 30%
+  
+     [Mastery] Smokescreen - Critical
+     (Level 113)
+   Ally players’ Critical Damage increase 30% → 40%
+  
+     [Mastery] Sudden Raid - Damage
+     (Level 126)
+   Damage Increase +50% → +80%
+  
+ ◾Corsair
+      Skill   Changes  
+     Majestic Presence
+   Adds an effect that increases your Final Damage by 8% for 5 sec when the additional damage effect activates.
+  
+ ◾Night Walker
+      Skill   Changes  
+     Throwing Expert
+   Increased Max Damage Multiplier 20% → 30%
+  
+ ◾Wind Archer
+      Skill   Changes  
+     Emerald Dust
+   The Final Damage increase effect is now a standalone 20 sec buff, independent of Emerald Flower duration
+     Buff duration increase effects now apply
+     Can be removed by buff removal effects
+     • Before: Your Final Damage is increased by 3% for the Emerald Flower duration.
+     • After: Your Final Damage is increased by 3% for 20 sec.
+  
+     Bow Expert
+   Increased Max Damage Multiplier 20% → 30%
+  
+ ◾Blaze Wizard
+      Skill   Changes  
+     Flame Barrier
+   Barrier absorption amount: 6% → 10% of Max HP
+  
+     Phoenix Run
+   Effect changed
+     • Before: Increases Final Damage by 10%. When HP falls below 1%, the Final Damage increase effect disappears, and you become immune to damage for 2 sec. This effect activates only once per battle and can prevent death upon activation.
+     • After: Upon appearing and at the start of battle, enters the Death Avoidance state and increases Final Damage by 1% every 1 sec. The Final Damage increase effect stacks up to 12 times. [Death Avoidance] When HP falls below 1%, the Final Damage increase effect disappears, and you become immune to damage for 1 sec. Can prevent death upon activation.
+  
+     Pure Magic
+   Increased Max Damage Multiplier 20% → 30%
+  
+ ◾Dawn Warrior
+      Skill   Changes  
+     Student of the Blade
+   Increased Max Damage Multiplier 20% → 30%
+  
+ ◾Companion
+ The amount of damage absorbed by barriers granted by Companions will now be calculated based on the Max HP of the target receiving the shield.
+ Applies to: Hero (1st–4th) and Night Walker (1st–4th) Companion summoning effects, Paladin (3rd–4th) and Marksman (2nd–4th) Companion passive skills
+ 
+🔸Party Play Skill Effect Application Method Changes
+The application method of some skill effects used by multiple characters on the same target in party play will be changed.
+◾Common
+ When an effect applied per character has stack counts, the status icon displays the combined total of stacks applied by each character. The actual effect is applied per character.
+ 
+◾Arch Mage (Ice/Lightning), Arch Mage (Fire/Poison)
+ The Damage Taken increase effect of Elemental Decrease applies only once regardless of job.
+ 
+◾Arch Mage (Fire/Poison)
+ Elemental Drain's poison no longer merges with other characters' poison; instead, it stacks up to 5 times per character.      Poison granted by [Mastery] Creeping Toxin - Poison (Level 73) also applies in the same way.
+  
+ Flame Haze's burn also applies up to 5 stacks per character, the same as poison.
+ Effects influenced by poison and burn stack counts apply based on the stacks of poison and burn applied by yourself.
+ Creeping Toxin's explosions and chain explosions only occur on enemies affected by your own poison, and the 2-sec cooldown after one explosion is also tracked per character.
+ Poison applied by Arch Mage (Fire/Poison) 2nd and 3rd Tier Companions no longer overwrites each other and is applied separately.
+ 
+◾Bishop
+ Triumph Feather's 1-sec cooldown for the same target now applies per character.
+ 
+◾Night Lord
+ The mark from Assassin's Mark no longer overwrites other characters' marks; it now applies per character, and mark damage triggers only when attacking enemies marked by yourself.
+ 
+◾Night Lord, Shadower
+ Venom's poison continuous damage no longer overwrites other characters' Venom; it now applies per character.
+ The Damage Taken increase effect of [Mastery] Venom - Weaken (Level 82) applies only once regardless of Night Lord or Shadower.
+ Toxic Venom activates only when attacking enemies affected by your own Venom.
+ 
+🔸New Town: Forest of Endurance
+
+A new town, "Forest of Endurance," where you climb to the top past countless platforms and traps, is now open.
+ "Forest of Endurance" can be accessed from the town movement menu.
+ "Forest of Endurance" consists of 3 stages; use the portal at the top of Stages 1 and 2 to advance to the next stage.      Once a stage has been cleared, a signpost at the starting point can be used to move directly to the next stage.
+  
+ Touching the spear traps placed on platforms will launch your character away.
+ Mounts cannot be used in "Forest of Endurance."
+ Find the "Flower Pile" at the top of Stage 3 to receive the chair "Forest Sanctuary Chair."
+ Fulfilling NPC "Louis's" requests will earn you Fame.
+ 
+🔸New Town Mini-Games "Alkkagi" and "Curling" Added
+   
+    
+ "Alkkagi" and "Curling" have been added to town mini-games.
+ Both mini-games are played by 2 players alternating turns, with a 20-sec time limit per turn.      Alkkagi: Flick Alkkagi to push the opponent's Alkkagi off the board or knock them out by depleting their HP; the side with more Alkkagi remaining wins.
+   Curling: Throw stones to score points with the stone closest to the center of the house; after 4 ends, the side with the higher total score wins.
+  
+ As with existing mini-games, tap the room speech bubble to join or spectate.
+ Creating a mini-game room requires a set item for each game; joining and spectating require no items.      Alkkagi Set, Curling Set: Obtained by watching an ad in the Normal Shop.
+  
+ "View All Mini-Games" has been added to the create mini-game room screen; turning it off shows only mini-games for which rooms can be created.
+ 
+🔸Chapter and Growth Content Expansion
+
+ New Chapters 48–50 have been added.      Guide Quests and the Hero's Journey have been expanded to Chapter 50, and the Journey Trail chapters have also been expanded.
+  
+ The Growth Dungeon has been expanded to Stages 151–160.
+ Stage 11 has been added to the limited-time content "Monster Park Extreme."      Stage 11 unlocks upon clearing the Chapter 47 boss; the recommended Star Force is 390.
+   Monster Park Extreme operation period: Until Sunday, January 3, 2027, 11:59 PM (Server Time)
+  
+ 
+🔸Equipment Management Improvements
+   
+    
+  Selected equipment can now be dismantled directly from the [Manage Equipment Dismantling] and [Equipment Preset] screens.      Locked equipment cannot be dismantled.
+   Equipment currently equipped in a preset cannot be dismantled from [Equipment Preset].
+   Equipment equipped in the default preset cannot be dismantled from [Manage Equipment Dismantling]; dismantling equipment equipped in other presets will remove it from all presets at once.
+  
+ An upward arrow is also displayed in [Manage Equipment Dismantling] for equipment that increases combat power in the chapter hunting preset when equipped.
+ "Sort by Equipment Slot" has been added to [Manage Equipment Dismantling] and [Equipment Preset].
+ In the [Equipment] screen and equipment info in [Equipment Preset], the enchant button will now only appear after Equipment Enchantment is unlocked.
+ 
+🔸Salon Ring Workshop Improvements
+ The 1-per-character purchase limit for "Chaos Ring Exchange Tickets" has been removed.      If you don't have a Chaos Ring Exchange Ticket, you can purchase 1 at a time.
+  
+ The limit on the number of times you can receive a Chaos Ring (up to 2 times) has been removed.      Chaos Rings enhanced to Legendary grade can be claimed for free the first time; afterward, 1 Chaos Ring Exchange Ticket is required per claim.
+   After claiming a ring, you can craft a new ring with reset grade and sub options and claim it again.
+   Maplers who have already claimed 2 times can use Enhance Equipment Rank and Reconfigure Sub Option again during the event period.
+   Chaos Ring Exchange Tickets can be used until Wednesday, December 16, 2026, 11:59 PM (Server Time).
+   ※ They cannot be used after the event ends, so please use them within the period.
+  
+ When entering the [Missions] tab, the list automatically scrolls to missions with claimable rewards.
+ The [Take Ring] button in [Missions] and [Enhance Equipment Rank] tabs has been changed to [Reconfigure Sub Option], which now takes you to the [Reconfigure Sub Option] tab.      [Take Ring] is available from the [Reconfigure Sub Option] tab.
+  
+ 
+🔸Guild Bounties "Inferno Wolf" Balance Improvements
+Combat balance has been adjusted for the Inferno Wolf in Guild Bounties to allow for more comfortable hunting.
+ If the Inferno Wolf is stunned while using a skill, the skill in use will be canceled.
+ Stun Orbs and Companion Boost Orbs will last longer.
+ The Inferno Wolf's stun duration from Stun Orbs will increase.
+ Meteors that fall periodically during combat will always land at ground level, and the interval between them will increase.
+ Fixed an issue where the Inferno Wolf's evasion rate was the same across all stages.
+ 
+🔸Guild Convenience Improvements
+ A [Guild Participation Info] tab has been added to the Guild Bounties rankings, where the clear stage and hunting performance rankings of each Guild Member can be checked.
+ Each Guild's server is now displayed alongside its entry in [All Servers] in the Guild Bounties rankings.
+ [Guild Member Info] has been improved to show more records per Guild content on a single screen.
+ [Guild Member Info] has been improved so that content currently in progress appears at the front when checking records per Guild content.
+ In the Guild content list, content with seasons in preparation or unavailable content now appears at the back.
+ The color of Inferno Wolf Coins has been changed to make them easier to distinguish from Guild Coins.
+ An Inferno Wolf mark has been added to the icons for Guild Member Skills and Guild Mastery Skills in Guild Bounties requirements.
+ A confirmation pop-up now appears when starting Guild Member Skill research using Red Diamonds.
+ When Guild Member Skill research time can be reduced by watching an ad, a red dot appears on the Guild button and Guild Skill button.
+ 
+🔸Guild War Seasons Added
+12 new seasons have been added to Guild War.
+      Season   Period  
+     Season 53
+   November 26, 2026 (Thu) 12:00 PM ~ November 30, 2026 (Mon) 9:59 PM (Server Time)
+  
+     Season 54
+   December 3, 2026 (Thu) 12:00 PM ~ December 7, 2026 (Mon) 9:59 PM (Server Time)
+  
+     Season 55
+   December 10, 2026 (Thu) 12:00 PM ~ December 14, 2026 (Mon) 9:59 PM (Server Time)
+  
+     Season 56
+   December 17, 2026 (Thu) 12:00 PM ~ December 21, 2026 (Mon) 9:59 PM (Server Time)
+  
+     Season 57
+   December 24, 2026 (Thu) 12:00 PM ~ December 28, 2026 (Mon) 9:59 PM (Server Time)
+  
+     Season 58
+   December 31, 2026 (Thu) 12:00 PM ~ January 4, 2027 (Mon) 9:59 PM (Server Time)
+  
+     Season 59
+   January 7, 2027 (Thu) 12:00 PM ~ January 11, 2027 (Mon) 9:59 PM (Server Time)
+  
+     Season 60
+   January 14, 2027 (Thu) 12:00 PM ~ January 18, 2027 (Mon) 9:59 PM (Server Time)
+  
+     Season 61
+   January 21, 2027 (Thu) 12:00 PM ~ January 25, 2027 (Mon) 9:59 PM (Server Time)
+  
+     Season 62
+   January 28, 2027 (Thu) 12:00 PM ~ February 1, 2027 (Mon) 9:59 PM (Server Time)
+  
+     Season 63
+   February 4, 2027 (Thu) 12:00 PM ~ February 8, 2027 (Mon) 9:59 PM (Server Time)
+  
+     Season 64
+   February 11, 2027 (Thu) 12:00 PM ~ February 15, 2027 (Mon) 9:59 PM (Server Time)
+  
+  
+🔸Guild Training Ground Seasons Added
+New seasons have been added to the Guild Training Ground.
+      Round   Period  
+     Round 1
+   November 27, 2026 (Fri) 12:00 PM ~ December 2, 2026 (Wed) 9:59 PM (Server Time)
+  
+     Round 2
+   December 4, 2026 (Fri) 12:00 PM ~ December 9, 2026 (Wed) 9:59 PM (Server Time)
+  
+     Round 3
+   December 11, 2026 (Fri) 12:00 PM ~ December 16, 2026 (Wed) 9:59 PM (Server Time)
+  
+  
+🔸System Improvements
+◼ Server Selection
+ NEW servers now appear at the top of the list on the server selection screen.
+ "Only show servers with character" has been renamed to "View All Servers."      Turning off "View All Servers" will display only NEW servers and servers with your characters.
+  
+ 
+◼ Battle Display Settings
+ A border that distinguishes buffs from debuffs is now displayed on status icons.      This can be turned off via "Display Borders for Buff/Debuff Status Icons" in [Settings → Battle Display].
+  
+ 
+◼ Skill and Artifact Description Improvements
+
+
+ Tapping certain trigger condition text in skill and Artifact descriptions will show a description of that condition.
+ Skill and Artifact descriptions were reviewed overall, and some descriptions have been revised to make their trigger conditions clearer.      Only skill and Artifact descriptions have been revised; their trigger conditions and functions remain unchanged.
+  
+ For more details on skill trigger conditions, please refer to the Battle System guide.      MapleStory : Idle RPG Additional Info
+  
+ 
+🔸1st Anniversary Guild Co-op Mission Event
+
+ 
+The "1st Anniversary Guild Co-op Mission Event," where you achieve goals together with Guild Members, has been added to the 1st Anniversary Salon.
+📌 Event Period: Friday, November 27, 2026, 12:00 AM ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ "Guild Co-op Missions" will be revealed in the last slot (Coming Soon) of the 1st Anniversary Salon and can also be accessed from the event list.
+ Complete daily, weekly, and repeat missions to earn "Guild Co-op Points."
+ Guild Co-op Points earned by Guild Members are totaled, and all Guild Members can receive cumulative rewards based on the total points.      Once all cumulative rewards are claimed, repeat rewards become available.
+  
+ Mission rewards can be claimed after joining a Guild.
+ Players who join or rejoin a Guild after the event starts will be unable to claim cumulative and repeat rewards for 5 days.      Even after leaving a guild, your mission progress and reward claim history are retained, and any cumulative rewards and repeat rewards earned before leaving can still be claimed without being in a guild.
+  
+ ※ Rewards cannot be claimed after the event ends; please collect them within the period.
+ 
+◼ 1st Anniversary Salon Changes
+ The maximum amount of 1st Anniversary Points has been changed to 35,000 points.      When the number of 1st Anniversary Points you hold exceeds 35,000, the excess will be converted to Meso. (1 point = 100 Meso)
+   If you hold more than 35,000 points before the update, the excess and any newly earned points will also be replaced with Meso upon earning 1st Anniversary Points after the update.
+   Example: If you hold 40,000 points at the time of the update, the excess 5,000 points and newly earned points will be paid as Meso.
+  
+ 
+🔸New Events
+⭐ 1st Anniversary Stamp Mission
+
+📌 Event Period: After maintenance on Thursday, November 26, 2026 ~ Wednesday, December 16, 2026, 11:59 PM (Server Time)
+ Participation Requirements: Clear Chapter 3-4
+ Use "1st Anniversary Stamp Keys" collected from daily missions to stamp.
+ Upon stamping, 1 of the remaining unclaimed rewards will be granted at an equal probability.
+ Additional cumulative rewards can be earned based on the number of stamps collected.
+ "1st Anniversary Points" and "1st Anniversary Pocket Watches" can also be obtained from daily missions.      When 1st Anniversary Points reach 35,000, 1st Anniversary Points from daily missions will be replaced with Meso.
+  
+ 
+⭐ Artifact Excavation Team!
+
+📌 Event Period: From Thursday, November 26, 2026 (after maintenance) - until 11:59 PM on Wednesday, December 16, 2026 (Server Time)
+ Participation Requirements: Artifact content unlocked (Clear Guide Quest 347)
+ Complete 3 daily missions and 2 repeat missions refreshed daily to obtain "Artifact Excavation Certificates."
+ Step-Up Missions: Earn stage-based rewards based on the number of Artifact Chests and Rate-Up Artifact Chests used (combined total).      Only chests used during the event period are counted.
+  
+ Exchange: Exchange collected Artifact Excavation Certificates for rewards of your choice, including "Summon New Legendary Artifact."      Use the “Summon New Legendary Artifact” item to obtain 1 of the 3 new Legendary Artifacts based on set probabilities.          New Legendary Artifact types: Sealed Bottle, Shiny Watch, Mummydog's Bandages
+    
+   Detailed rates can be found in [Rate Info] in the game.
+  
+ 
+⭐ Growth Dungeon 15-Day Attendance Event
+
+📌 Event Period: From Thursday, November 26, 2026 (after maintenance) - until 11:59 PM on Wednesday, December 16, 2026 (Server Time) (Up to 20 days of participation per player)
+ Participation Requirements: Growth Dungeon unlocked (Clear Guide Quest 34)
+ Check in every day for 15 days to receive Growth Dungeon Entry Tickets (Weapon, EXP, Equipment, Hero Power, Enhancement).
+ Ticket quantities: Days 1–5: 3 tickets, Days 6–10: 4 tickets, Days 11–15: 5 tickets.
+ Attendance is counted once per day; there is no feature to make up for missed days.
+ 
+⭐ Battle Pass Boost
+
+📌 Event Period: November 27, 2026 (Fri) 12:00 AM ~ December 10, 2026 (Thu) 11:59 PM (Server Time)
+ During the event period, all rewards earned from the Battle Pass are doubled.
+ 
+⭐ Guild Building Growth Boost
+
+📌 Event Period: November 30, 2026 (Mon) at 12:00 AM ~December 13, 2026 (Sun) at 11:59 PM (Server Time)
+ Participation Requirements: Join a Guild
+ During the event period, progress accumulated when upgrading Guild Buildings is doubled.
+ 
+⭐ Boss Raid Burning Time!
+
+📌 Event Period: December 7, 2026 (Mon) at 12:00 AM ~ December 20, 2026 (Sun) at 11:59 PM (Server Time)
+ During the event period, the equipment drop rate increases when clearing Zakum, Horntail, and Pink Bean Boss Raids.
+ 
+🔸Client Optimization
+ Optimization work to reduce memory usage has been applied, alleviating app crashes caused by insufficient memory on some devices.
+ Optimization work to reduce overall game frame drops has been applied.
+ Game resource configuration has been reorganized and compression methods improved, reducing the total game download size.
+ ※ Due to changes in resource configuration, the amount of additional data to download during this update may be larger than usual, even for existing installations.
+ 
+🔸Other Improvements and Bug Fixes
+ Chapter boss Attack will be reduced. This will be gradually applied from Chapter 39 onward; the reduction increases for higher chapters.
+ The difficulty of the Chapter 41 and 42 bosses will be reduced.
+ The response speed when tapping the Jump button will be faster.
+ In the PC version, the game window comes to the front even when using other programs when a raid matching acceptance notification arrives.
+ A red dot now appears on the 1st Anniversary Salon Special Shop when there are items exchangeable with "1st Anniversary Special Coins."
+ The purchase requirements for "1st Anniversary Special Coin Packages" in the 1st Anniversary Salon Special Shop have been relaxed.      1st Anniversary Special Coin Package: Obtainable after acquiring 2 → 1 "1st Anniversary Special Coin"
+   1st Anniversary Special Coin Package 2: Obtainable after acquiring 4 → 3 "1st Anniversary Special Coins"
+  
+ Opening 1st Anniversary Salon Point Rewards now automatically scrolls to the position of claimable rewards.      If there are no claimable rewards, it scrolls to the in-progress reward position.
+  
+ [Friend Ranking] now shows rankings among friends instead of the entire server ranking.
+ The purchase requirement for Meso products purchased with Red Diamonds in the Normal Shop has been relaxed from clearing Chapter 8-10 to clearing Chapter 5-10.
+ If a battle in the Colosseum ends without results being reflected due to the game closing or disconnecting, reconnecting before the settlement of the same season begins will result in that battle being processed as a loss.      The loss only applies to the challenging Mapler; the opponent's record is not affected.
+  
+ Opening the grade buff list in "Growth Challenge for New Maplers" now automatically scrolls to the active buff; opening the Challenge Boss reward list scrolls to unclaimed rewards.
+ During the grade achievement animation in "Growth Challenge for New Maplers," the screen no longer closes.
+ In "Growth Challenge for New Maplers," "Growth Challenge Boss" and "Growth Challenge Rank Up" in the Growth Guide are now only displayed for the registered character.
+ The detailed description of the Buff Duration Increase stat will be revised for clarity.
+ When Artifacts can be fused or dismantled, a red dot appears on the Artifact button in the Quick Menu, and red dots appear on buttons for available actions in the Artifact screen.
+ The on-equip effect of the Legendary Artifact "Candle" has been changed so it can no longer be removed by buff removal effects.
+ Some effects of the Legendary Artifacts "Cursed Doll" and "Peach Tree Herb Pouch" have been changed so they no longer trigger on additional damage and continuous damage.      Cursed Doll: Even if the target evades additional damage or continuous damage, the Final Damage increase effect will not disappear.
+   Peach Tree Herb Pouch: Buff removal effects will no longer trigger from additional damage or continuous damage.
+  
+ Fixed an issue where Bowmaster's [Mastery] Covering Fire - Stun and Marksman's Frostprey Frozen were applied regardless of whether the attack hit.
+ Fixed an issue where the game start animation was delayed for non-host participants and spectators when starting an Omok game.
+ Fixed an issue where it was not possible to increase the 4th party member's Fame during auto-matched repeated Party Quests.
+ Fixed an issue where the Companion acquisition animation was not displayed when first obtaining a Companion from a Legendary Companion Summoning Ticket or similar.
+ Fixed an issue where some friends on the friend list were not displayed in [Friend Ranking].
+ Fixed an issue where the mailbox red dot and growth guide were displayed even when only mail with uncollectable conditions was present.
+ Fixed an issue where the "Claim x1.7 Rewards" button displayed as "Claim x1.5 Rewards" on the offline reward screen.
+ Fixed an issue where existing contacts were removed from the list when a new whisper was received while loading chat history immediately after login with the whisper contact list at max capacity (50).
+ Fixed an issue where Maplers whose scores changed via Quick Battle in the Arena appeared in other Maplers' opponent lists with pre-change scores.
+ Fixed an issue where "HP Prop. Damage Reward" was not granted in Guild Raid: Zakum.
+ Fixed an issue where clearing Boss Raid: Zakum and Guild Raid: Zakum while Zakum's arms remained caused the battle to end with the arms still present.
+ Fixed an issue where the Guild's combat power ranking in Guild Info was displayed one rank higher than actual.
+ Fixed an issue where Guild Mastery research effects were intermittently not applied immediately upon completion.
+ Fixed an issue where Guild Mastery and Noblesse Skill effects from the previous Guild intermittently remained after leaving or switching Guilds.
+ Fixed an issue where Guild rankings for Guild War, Guild Boss Battle, and Guild Training Ground seasons in which the player did not directly participate were not displayed in the Guild content list.
+ Fixed an issue where the Guild Bounties red dot was displayed even during Guild Bounties settlement.
+ Fixed an issue where the character intermittently became invisible when using Dawn Warrior's Soul Elemental and some other skills.
+ Fixed an issue where character positions were misaligned with other party members' screens after a double jump in party play such as Monster Park Extreme.
+ Fixed an issue where characters moved to an empty location after the Extreme Bigfoot escaped but before monsters appeared in Monster Park Extreme.
+ Fixed an issue where other characters sitting in chairs and riding mounts overlapped in towns.
+ Fixed an issue where the red dot on the 1st Anniversary Salon banner did not disappear even after using all "1000% Special Power Hour Booster Tickets."
+ 

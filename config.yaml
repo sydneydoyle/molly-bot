@@ -1,0 +1,113 @@
+# Molly Bot configuration. Officers edit this file in GitHub; changes apply on the next run.
+# Times in this file are Nexon "Server Time" unless noted. Times the bot posts are converted to
+# show_times_in below.
+
+bot:
+  name: Molly Bot
+  avatar_url: ""
+  # Role to @mention on reminders. In Discord: Server Settings → Roles → right-click role → Copy Role ID
+  # (needs Developer Mode on). Leave empty to post without a ping.
+  ping_role_id: ""
+  # Your guild's server. Nexon's "(Server Time)" depends on it (official FAQ):
+  #   Skania UTC+9 · Aria, Aquila UTC+8 · Luna UTC+1 · Bera UTC−8
+  server: Bera
+  # Every time the bot mentions is shown in these zones (daylight saving handled automatically).
+  show_times_in:
+    PT: America/Los_Angeles
+    ET: America/New_York
+  # Optional override with an IANA zone name; normally leave this out and set server above.
+  # server_timezone: Etc/GMT+8
+  # Default reminder: the morning of the last day, at this server time.
+  reminder_time: "10:00"
+  # If GitHub runs the hourly job late, still send a reminder up to this many hours after its time.
+  late_grace_hours: 6
+
+forum:
+  community: maplestoryidle
+  boards:
+    patch_notes: 6675
+    notices: 6653
+    events: 6676
+
+# Each guild content needs a schedule:
+#   announced: dates come from Nexon patch notes (the bot reads them automatically)
+#   weekly:    always ends on the same weekday (ends_on). Reminders just say "Ends today", so the
+#              end time (ends_at) is optional; it's only used for hours_before_end reminders.
+# match: words that identify this content in patch-note headings.
+# reminders (optional): list of {last_day: "HH:MM"} and/or {hours_before_end: N}.
+#   hours_before_end needs a known end time.
+content:
+  guild_war:
+    name: Guild War
+    emoji: "⚔️"
+    schedule: announced          # Nexon posts 12 seasons at a time: Thu 12:00 PM → Mon 9:59 PM
+    match: ["Guild War"]
+    warn_when_schedule_runs_out_days: 10
+    message: Please use all of your Guild War attempts before the season ends.
+    guide: ""                    # link to the Discord guide message (right-click message → Copy Message Link)
+
+  guild_conquest:
+    name: Guild Conquest
+    emoji: "🏰"
+    schedule: weekly
+    ends_on: sunday              # from guild experience; Nexon hasn't published Conquest's schedule
+    ends_at: null                # optional, e.g. "23:59"
+    match: ["Conquest"]
+    message: Please complete both attempts before reset. Check the guide to maximize your score!
+    guide: ""
+
+  guild_bounties:
+    name: Guild Bounties
+    emoji: "🐺"
+    schedule: weekly
+    # Nov 5 2026 patch notes: "Settlement takes place every Sunday at midnight". That's read here as
+    # the start of Sunday (end of Saturday), which matches the guild's experience. If the in-game timer
+    # shows it closes Sunday night instead, change to ends_on: sunday.
+    ends_on: saturday
+    ends_at: "23:59"
+    match: ["Bounties"]
+    message: Get your Guild Bounties clears in before reset.
+    guide: ""
+
+  # Guild Boss Battle and Guild Training Ground take turns in 3-round blocks
+  # (each round Fri 12:00 PM → Wed 9:59 PM). The bot picks them up from patch notes.
+  guild_boss_battle:
+    name: Guild Boss Battle
+    emoji: "🐍"
+    schedule: announced
+    match: ["Boss Battle"]
+    message: Last chance to hit the guild boss this round!
+    guide: ""
+
+  guild_training_ground:
+    name: Guild Training Ground
+    emoji: "🎯"
+    schedule: announced
+    match: ["Training Ground"]
+    message: Finish your Training Ground runs before the round closes.
+    guide: ""
+
+  # Weekly reset is Monday 00:00 server time (official FAQ), so the last day is Sunday.
+  # Set enabled: true to remind about weekly missions.
+  weekly_guild_reset:
+    enabled: false
+    name: Weekly guild reset
+    emoji: "🌸"
+    schedule: weekly
+    ends_on: sunday
+    ends_at: "23:59"
+    match: []
+    title: Weekly guild reset is approaching!
+    message: Please make sure you've reached 28 weekly activity points before reset.
+    guide: ""
+
+# One-off deadlines, or corrections to a detected one. To correct a detected deadline, use the same
+# content and the same end date: your entry replaces it.
+extra_events: []
+#  - content: guild_war
+#    label: Season 54 (extended)
+#    end: "2026-12-08 21:59"
+
+# Reminders not to send, as content:YYYY-MM-DD (the date of the last day).
+skip: []
+#  - guild_conquest:2026-12-06

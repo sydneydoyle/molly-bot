@@ -1,0 +1,951 @@
+
+ 
+Here are the MapleStory: Idle RPG patch notes for September 3.
+ 
+🔸New Boss Raid: Pink Bean
+A new Boss Raid, 'Pink Bean', has been added.
+
+▲ Pink Bean Illustration
+
+▲ Pink Bean Battle Cutscene
+ Boss Raid: Pink Bean is available in 3 difficulty levels—Easy, Hard, and Very Hard—and players can challenge either Party Mode or Solo Mode in each difficulty.          Boss Raid: Pink Bean's Easy, Hard, and Very Hard difficulties unlock upon clearing the Chapter 32, 37, and 42 Bosses, respectively.
+
+  
+   In Boss Raid: Pink Bean, you can obtain the new Pocket slot equipment [Pink Holy Grail], Pink Bean's Scrolls, and more. Higher difficulties drop Pocket equipment of higher ranks and levels.
+
+   In the Very Hard difficulty, you can obtain new Eye Accessory equipment [Black Bean Mark] and [Chaos Pink Bean Mark].
+
+ 
+◼ New Equipment Details
+
+      Equipment Name   Slot   Fixed Sub Options   Features  
+     Pink Holy Grail
+   Pocket
+   -
+   [Damage] can appear as sub option
+  
+     Black Bean Mark
+   Eye Accessory
+   Main Stat 9%
+   [Defense Penetration] can appear as sub option
+  
+     Chaos Pink Bean Mark
+   Eye Accessory
+   Final Damage 3.5%
+   [Defense Penetration] can appear as sub option
+  
+    The Pocket slot unlocks upon clearing Chapter 32 Boss.
+
+ Pocket slot option details are as follows:          Main options: Attack, Max HP, Accuracy
+
+       Sub options: Attack / Max HP / Defense / Max MP % / Avoid / Accuracy / Critical Rate / Critical Damage / Boss Monster Damage / Normal Monster Damage / 1st · 2nd · 3rd · 4th Job Skill Levels / Damage
+
+  
+   The exclusive stat obtainable from the Pocket slot's potential options is [Main Stat % Per 4 Levels], and it can be obtained by reconfiguring potential options of Epic grade or higher.
+
+ 
+◼ New Unique Artifact Added
+A new Unique grade Artifact has been added.
+
+   'Pink Bean's Giant Rib' Details
+
+      Artifact Name   Inventory Effect   Equipment Effect  
+     Pink Bean's Giant Rib
+   Final Damage 1%
+   [Raid - Pink Bean] Increases Final Damage by 20% and decreases HP Potion cooldown by 20% in battle. Increases the duration of the special effects obtained by defeating statues by 25%.
+  
+  
+🔸Boss Raid Improvement: Changes to Solo Mode & Entry Ticket
+◼ Solo Mode Added
+
+▲ Boss Raid Solo Mode UI
+   A 1-player exclusive Solo Mode has been added to each difficulty of Zakum, Horntail, and Pink Bean Boss Raids.
+
+   In Solo Mode, you battle alone with the boss's HP set lower. However, the difficulty is higher than a 4-player party since you're fighting solo.
+
+   In Zakum, Horntail, and Pink Bean Solo Mode, the number of available revives is 8.
+
+   In Solo Mode, equipment with more sub options has a higher chance of appearing.
+
+   Even when cleared in Solo Mode, individual events and Medal progress are reflected the same as in Party Mode.
+
+ 
+◼ Entry Ticket System Changes
+ The entry ticket system is being changed so each boss has its own separate tickets, allowing you to continuously challenge various bosses.          Before: 4 shared entry tickets recharged weekly, used by all bosses together
+
+   After: Each boss now receives 2 default weekly entries individually, and you can add more entries for the boss of your choice using the shared Boss Raid Entry Ticket (2 per week).                Default entries and shared Boss Raid Entry Tickets are replenished every Monday at midnight (server time) and will not accumulate beyond the maximum.
+
+    
+  
+   Weekly recharge only fills up to each ticket's maximum capacity.
+
+   Boss Raid Entry Tickets held before the update will be retained and can be used as shared Boss Raid Entry Tickets.
+
+ 
+🔸Boss Raid Clear Reward Increase
+Growth rewards obtained when no equipment drops from a Boss Raid are doubled.
+      Reward   Before   After  
+     Spell Trace
+   200
+   400
+  
+     Meso
+   50,000
+   100,000
+  
+     Elite Monster Summoning Point
+   200
+   400
+  
+     Weapon Enhancer
+   10,000
+   20,000
+  
+     Time Acceleration Ticket (1 min)
+   100
+   200
+  
+    Applies equally to all difficulties and Solo Mode of Zakum, Horntail, and Pink Bean.
+
+ 
+🔸Star Force Enhancement Changes
+To add more granularity to progression at higher Star Force stages, the maximum Star Force stage is being expanded from 25 to 30.
+During this process, probabilities and required materials have been restructured so that the expected enhancement costs of existing Star Force stages are comparable to those of the newly added stages.
+ 
+◼ Star Force Stage Subdivision
+   Success, maintain, decrease, and destruction probabilities for each stage have been newly configured.
+
+   The enhancement decrease that previously occurred from stage 13 onwards is removed, and will now occur starting from the 21 → 22 Star Force enhancement.
+
+   Destruction still occurs from the 20 → 21 Star Force enhancement as before, and the destruction and restoration method remains unchanged.
+
+   The required Star Force Enhancement Scroll and Meso for individual enhancements will change.
+
+   Enhancement probabilities and required materials below stage 12 remain unchanged.
+
+ 
+Changed Enhancement Probabilities, Maximum Enhancement Points, and Required Materials for Stage 12 and Above
+      Enhancement Range   Success   Maintain   Decrease   Destruction   Max Enhancement Points   Enhancement Scroll   Meso  
+     12★ → 13★
+   33%
+   67%
+   -
+   -
+   8
+   12
+   210,000
+  
+     13★ → 14★
+   32.5%
+   67.5%
+   -
+   -
+   8
+   18
+   325,000
+  
+     14★ → 15★
+   31.5%
+   68.5%
+   -
+   -
+   8
+   21
+   370,000
+  
+     15★ → 16★
+   31%
+   69%
+   -
+   -
+   9
+   18
+   320,000
+  
+     16★ → 17★
+   29%
+   71%
+   -
+   -
+   9
+   28
+   520,000
+  
+     17★ → 18★
+   26%
+   74%
+   -
+   -
+   10
+   37
+   700,000
+  
+     18★ → 19★
+   23%
+   77%
+   -
+   -
+   11
+   38
+   770,000
+  
+     19★ → 20★
+   21%
+   79%
+   -
+   -
+   12
+   42
+   850,000
+  
+     20★ → 21★
+   12.8%
+   76.2%
+   -
+   11%
+   20
+   21
+   420,000
+  
+     21★ → 22★
+   11.5%
+   70.5%
+   8%
+   10%
+   22
+   38
+   750,000
+  
+     22★ → 23★
+   11.3%
+   77.7%
+   4%
+   7%
+   23
+   40
+   790,000
+  
+     23★ → 24★
+   9%
+   82%
+   4%
+   5%
+   28
+   44
+   820,000
+  
+     24★ → 25★
+   7.5%
+   81%
+   4%
+   7.5%
+   34
+   50
+   950,000
+  
+     25★ → 26★
+   7%
+   81.5%
+   4%
+   7.5%
+   36
+   54
+   1,000,000
+  
+     26★ → 27★
+   4.5%
+   85%
+   3%
+   7.5%
+   56
+   68
+   1,300,000
+  
+     27★ → 28★
+   4%
+   86.5%
+   3%
+   6.5%
+   63
+   71
+   1,400,000
+  
+     28★ → 29★
+   2%
+   92%
+   4%
+   2%
+   125
+   75
+   1,750,000
+  
+     29★ → 30★
+   2%
+   92%
+   4%
+   2%
+   125
+   80
+   1,800,000
+  
+ Probabilities with Decrease Mitigation & Destruction Mitigation Applied
+      Enhancement Range   Decrease (Base)   Decrease (Mitigation Applied)   Destruction (Base)   Destruction (Mitigation Applied)  
+     20★ → 21★
+   -
+   -
+   11%
+   5.5%
+  
+     21★ → 22★
+   8%
+   0%
+   10%
+   5%
+  
+     22★ → 23★
+   4%
+   0%
+   7%
+   3.5%
+  
+     23★ → 24★
+   4%
+   0%
+   5%
+   2.5%
+  
+     24★ → 25★
+   4%
+   0%
+   7.5%
+   3.75%
+  
+     25★ → 26★
+   4%
+   0%
+   7.5%
+   3.75%
+  
+     26★ → 27★
+   3%
+   0%
+   7.5%
+   3.75%
+  
+     27★ → 28★
+   3%
+   0%
+   6.5%
+   3.25%
+  
+     28★ → 29★
+   4%
+   2%
+   2%
+   1%
+  
+     29★ → 30★
+   4%
+   2%
+   2%
+   1%
+  
+    Probability reduced by mitigation converts to failure probability, and success probability remains unchanged.
+
+   Choosing mitigation consumes the same amount as the default required materials for that enhancement. (If both Decrease Mitigation and Destruction Mitigation are selected, the required amount is tripled.)
+
+   For players who currently have equipment enhanced to stages 23–25, they will be moved to the new stage closest in expected growth value.
+
+      Previous Stage   New Stage  
+     23★ Equipment Slot
+   24★ Equipment Slot
+  
+     24★ Equipment Slot
+   26★ Equipment Slot
+  
+     25★ Equipment Slot
+   28★ Equipment Slot
+  
+    The unlock conditions for the 23/24/25 Star Force achievement Medals will change to 24/26/28 Star Force achievement Medals respectively.
+
+◼ Main Options, Sub Options Amplification and Final Damage Per Stage
+   Main option and sub option amplification values for stages 1–22 remain the same as before, and the amplification values for the existing stages 23, 24, and 25 match the new stages 24, 26, and 28 respectively. No amplification values will decrease as a result of this change.
+
+   For higher stages of 20 and above, a Final Damage effect is added separately from existing main option and sub option amplification.
+
+      Stage   Main Option Amplification   Sub Option Amplification   Final Damage  
+     12★
+   200%
+   25%
+   -
+  
+     13★
+   225%
+   25%
+   -
+  
+     14★
+   250%
+   25%
+   -
+  
+     15★
+   300%
+   50%
+   -
+  
+     16★
+   350%
+   60%
+   -
+  
+     17★
+   400%
+   70%
+   -
+  
+     18★
+   450%
+   80%
+   -
+  
+     19★
+   500%
+   90%
+   -
+  
+     20★
+   600%
+   100%
+   0.2%
+  
+     21★
+   700%
+   110%
+   0.4%
+  
+     22★
+   900%
+   130%
+   0.7%
+  
+     23★
+   1050%
+   145%
+   1%
+  
+     24★
+   1200%
+   160%
+   1.4%
+  
+     25★
+   1350%
+   180%
+   2%
+  
+     26★
+   1500%
+   200%
+   2.8%
+  
+     27★
+   1750%
+   225%
+   4%
+  
+     28★
+   2000%
+   250%
+   6%
+  
+     29★
+   2250%
+   275%
+   10%
+  
+     30★
+   2500%
+   300%
+   15%
+  
+ ◼ Star Force Enhancement Point (Pity) System Added
+To ease the buildup of failed Star Force enhancement attempts, Enhancement Points will be added.
+   Enhancement Points are bound to the equipment slot and enhancement stage.
+
+   Enhancement Points apply starting from the 12 → 13 Star Force enhancement.
+
+ Failing an enhancement accumulates 1 point, a decrease accumulates 2 points, and destruction accumulates 4 points. When points reach the maximum, the next enhancement is guaranteed to succeed.          Please refer to the table above for maximum Enhancement Points per stage.
+
+  
+   Enhancement Points are managed separately per equipment slot and enhancement stage. Even if the stage drops due to decrease or destruction, the points for the attempted stage are retained.
+
+   When an enhancement is successful, Enhancement Points for that equipment slot and stage are reset. Points are not reset when succeeding through Chance Time or a Special Enhancement Ticket.
+
+   Past enhancement failure records will also be retroactively reflected as Enhancement Points at the time of the update. For details, see the retroactive application notes below.
+
+ 
+◼ Star Force Auto-Enhancement and High-Stage Visual Effects Added
+
+▲ High-Stage Star Force Enhancement Visual
+ Set a target stage, choose whether to apply Decrease/Destruction mitigation, and proceed. The system will automatically enhance until reaching that stage.          Decrease mitigation and Destruction mitigation activate automatically only for stages where those probabilities exist.
+
+  
+   You can cancel the next enhancement at any time during auto-progression.
+
+   Visual effects have been added for high-stage enhancements, and you can tap to confirm the result.
+
+ 
+🔸Guaranteed Summon Added for Weapons, Companions, and Artifacts
+
+▲ Guaranteed Summon Information Screen
+To alleviate situations where higher-rank items go unobtained for a long time, a "Guaranteed Summon" system will be added, granting guaranteed rewards after a set number of consecutive failures.
+   Applies to weapon summons (Summoning Level 18 and above), companion summons (Summoning Level 13 and above), and artifact chests respectively.
+
+   For companions and artifacts, the guaranteed summon gauge for regular summons and rate-up summons are managed separately. The rate-up guaranteed summon gauge is retained even after a rate-up period ends and a new one begins.
+
+ Items provided by guaranteed summon are determined by the individual appearance probabilities within that grade.          For example, if guaranteed summon is triggered in a rate-up Summon, the individual probabilities of that rate-up Summon apply.
+
+  
+   When a higher-grade item corresponding to guaranteed summon is obtained through that content's summon, the guaranteed summon gauge resets.
+
+   Past summon history will also be retroactively reflected and provided as guaranteed summon gauge at the time of the update. For details, see the retroactive application notes below.
+
+   The remaining count until guaranteed summon and reward information can be checked in [Probability Info > Guaranteed Summoning Rate Info] on each summon page.
+
+ Guaranteed summon for weapon and companion summons will only be provided at the highest summon level.          If summon level expansion occurs in the future, guaranteed summon at the existing level will be removed, and only a portion of the acquired gauge will be transferred to guaranteed summon at the highest summon level.
+
+  
+ 
+🔸Battle Speed System
+
+▲ Battle Speed Application Screen
+   A battle speed feature has been added to Arena, Guild War, and Guild Training Ground battles.
+
+   During battle, tap the speed button to change combat speed in the order ×1 → ×1.5 → ×2.
+
+   The speed setting is saved and will start at the same value in the next battle.
+
+ 
+🔸Arena Quick Battle System
+
+▲ Arena Quick Battle Screen
+   When your combat power is 5 times or more that of your opponent's, you can use 'Quick Battle' to immediately check the result without entering the battle screen.
+
+   Even against opponents with a large CP difference, you can still initiate a regular battle by selecting 'View Details' from the opponent's info.
+
+   Quick Battle proceeds instantly using the currently set attacker and defender presets with the same auto-battle logic as an actual battle, and does not guarantee victory.
+
+   Entry ticket consumption, rewards for participation, and ranking processing are the same as actual battles, and battle records and replays are recorded in the same manner.
+
+ 
+🔸Potential Option Auto-Reconfigure
+
+▲ Potential Option Auto-Reconfiguration Screen
+   An 'Auto-Reconfiguration' function has been added to Equipment Potential Options, Artifact Potential Options, and Journey Trail.
+
+   The existing ×3 reconfiguration function has been replaced by Auto-Reconfiguration and has been removed.
+
+   For Equipment and Artifact Potential Options, up to 3 preferred option sets can be designated, and reconfiguration will continue until a preferred option appears.
+
+   When a preferred option appears, the reconfiguration stops and a confirmation screen for the option is displayed.
+
+   For Equipment Potential Options, Grade-Up Mode is available where preferred options do not apply and reconfigure continues until the grade is upgraded.
+
+   A speed-up option is available to increase reconfiguration speed.
+
+   You can cancel the next progression at any time during auto-progression.
+
+ 
+🔸Journey Trail Improvement
+ The currency consumed when reconfiguring after locking options will be changed from Regular Potential Cubes to the new item ‘Journey's Energy'.          Journey's Energy can be purchased 5 times per week at the Normal Shop with Red Diamonds, and 5 times per week at the Arena Shop with Arena Coins.
+
+       It can also be purchased with Blue Diamonds at the Package Shop and Normal Shop.
+
+  
+   During Consecutive Reconfiguration, if the activation conditions for a special option are met, the reconfiguration will now stop immediately, regardless of the preferred grade settings.
+
+   In Journey Trail preferred options, the Mystic grade can now be registered with two distinct separate values.
+
+ Chapter-specific unlock rewards in Journey Trail from Chapter 30 onwards are being increased.          For chapters already unlocked before the update, the increased amount will be provided retroactively.
+
+  
+ 
+🔸Chapter and Growth Dungeon Expansion
+
+▲ New Chapters 45–47
+ New Chapters 45–47 are being added.          Guide Quests and Hero's Journey are extended to Chapter 47, and Journey Trail chapters are expanded as well.
+
+  
+   Growth Dungeon is expanded to stages 141–150.
+
+ 
+🔸Guild War Improvement and New Seasons Added
+◼ Ranking Points Improvement
+   The points earned for higher-ranked placements (ranks 1–29) within the Guild War group are being increased. Rank 30 and below remain the same as before.
+
+      Rank   Before   After  
+     1st
+   1,000,000
+   1,500,000
+  
+     2nd
+   900,000
+   1,200,000
+  
+     3rd
+   800,000
+   950,000
+  
+     4th
+   730,000
+   850,000
+  
+     5th
+   660,000
+   780,000
+  
+     6th
+   610,000
+   720,000
+  
+     7th
+   560,000
+   670,000
+  
+     8th
+   510,000
+   630,000
+  
+     9th
+   460,000
+   590,000
+  
+     10th
+   410,000
+   560,000
+  
+     11th
+   380,000
+   530,000
+  
+     12th
+   350,000
+   500,000
+  
+     13th
+   320,000
+   470,000
+  
+     14th
+   290,000
+   440,000
+  
+     15th
+   260,000
+   410,000
+  
+     16th
+   250,000
+   380,000
+  
+     17th
+   240,000
+   350,000
+  
+     18th
+   230,000
+   320,000
+  
+     19th
+   220,000
+   290,000
+  
+     20th
+   210,000
+   260,000
+  
+     21st
+   205,000
+   250,000
+  
+     22nd
+   200,000
+   240,000
+  
+     23rd
+   195,000
+   230,000
+  
+     24th
+   190,000
+   220,000
+  
+     25th
+   185,000
+   210,000
+  
+     26th
+   180,000
+   200,000
+  
+     27th
+   175,000
+   190,000
+  
+     28th
+   170,000
+   180,000
+  
+     29th
+   165,000
+   170,000
+  
+  
+◼ New Seasons Added
+12 new Guild War seasons have been added.
+      Season   Duration (Server Time)  
+     Season 41
+   Thu, Sep 3, 2026, 12:00 PM ~ Mon, Sep 7, 2026, 9:59 PM
+  
+     Season 42
+   Thu, Sep 10, 2026, 12:00 PM ~ Mon, Sep 14, 2026, 9:59 PM
+  
+     Season 43
+   Thu, Sep 17, 2026, 12:00 PM ~ Mon, Sep 21, 2026, 9:59 PM
+  
+     Season 44
+   Thu, Sep 24, 2026, 12:00 PM ~ Mon, Sep 28, 2026, 9:59 PM
+  
+     Season 45
+   Thu, Oct 1, 2026, 12:00 PM ~ Mon, Oct 5, 2026, 9:59 PM
+  
+     Season 46
+   Thu, Oct 8, 2026, 12:00 PM ~ Mon, Oct 12, 2026, 9:59 PM
+  
+     Season 47
+   Thu, Oct 15, 2026, 12:00 PM ~ Mon, Oct 19, 2026, 9:59 PM
+  
+     Season 48
+   Thu, Oct 22, 2026, 12:00 PM ~ Mon, Oct 26, 2026, 9:59 PM
+  
+     Season 49
+   Thu, Oct 29, 2026, 12:00 PM ~ Mon, Nov 2, 2026, 9:59 PM
+  
+     Season 50
+   Thu, Nov 5, 2026, 12:00 PM ~ Mon, Nov 9, 2026, 9:59 PM
+  
+     Season 51
+   Thu, Nov 12, 2026, 12:00 PM ~ Mon, Nov 16, 2026, 9:59 PM
+  
+     Season 52
+   Thu, Nov 19, 2026, 12:00 PM ~ Mon, Nov 23, 2026, 9:59 PM
+  
+  
+🔸Guild Training Ground Season Added
+New Guild Training Ground seasons have been added.
+      Round   Duration (Server Time)  
+     Round 1
+   Fri, Sep 4, 2026, 12:00 PM ~ Wed, Sep 9, 2026, 9:59 PM
+  
+     Round 2
+   Fri, Sep 11, 2026, 12:00 PM ~ Wed, Sep 16, 2026, 9:59 PM
+  
+     Round 3
+   Fri, Sep 18, 2026, 12:00 PM ~ Wed, Sep 23, 2026, 9:59 PM
+  
+  
+🔸Potential Option Value Improvement
+ The value of the [Main Stat Per 1 Level] option obtainable from the Eye Accessory slot's Potential Options and Bonus Potential Options will be increased.          The increased value will be automatically applied to Potential Options already granted before the update.
+
+  
+      Potential Grade   Before   After  
+     Epic
+   3
+   10
+  
+     Unique
+   3 / 5
+   10 / 20
+  
+     Legendary
+   5 / 8
+   20 / 35
+  
+     Mystic
+   8 / 12
+   35 / 50
+  
+  
+🔸New Medals Added
+New Medals have been added to match the Star Force Enhancement Changes and new Boss Raids.
+      Medal   Unlock Condition   Inventory Effect  
+     Miracle
+   Reach Star Force Stage 27
+   Main Stat 30
+  
+     Supreme
+   Reach Star Force Stage 29
+   Main Stat 30
+  
+     ★★★
+   Reach Star Force Stage 30
+   Main Stat 30
+  
+     Pink Bean Hunter
+   Clear Boss Raid Pink Bean (Very Hard) 5 times
+   Boss Monster Damage 10%
+  
+  
+🔸Retroactive Application Details for Guaranteed Enhancement and Summons
+Along with the introduction of Guaranteed Enhancement and Guaranteed Summon, your past enhancement and summoning records will also be retroactively counted toward your Pity Points.
+The retroactive application will proceed according to the following rules.
+ Weapon Summoning         Based on summoning history at Weapon Summon Level 18.
+
+       The number of summons performed after your most recent record of obtaining an Ancient T1 weapon through summoning will be calculated and reflected in the Guaranteed Summon gauge.
+
+   If summons have already been performed beyond the Guaranteed Summon gauge, an Ancient T1 weapon will be provided through mail. The remaining additional summon count will then be reflected in the Guaranteed Summon gauge.                If a guaranteed item is provided through mail, please claim it within the mail's expiration period.
+
+    
+  
+ Companion Summon / Rate-Up Companion Summon     Based on records of Companion Summoning / Rate-Up Companion Summoning at Level 13 from March 1, 2026 (UTC+9).                The gauges for Companion Summoning and Rate-Up Companion Summoning are applied separately to each gauge.
+
+    
+       The number of summons performed after your most recent record of obtaining a Legendary companion through summoning will be counted and reflected in the Guaranteed Summon gauge.
+
+   If summons have already been performed beyond the Guaranteed Summon gauge, the guaranteed reward will be provided through mail. The remaining additional summon count will then be reflected in the Guaranteed Summon gauge.                If a guaranteed item is provided through mail, please claim it within the mail's expiration period.
+
+    
+  
+ Artifact Summon / Rate-Up Artifact Summon     Based on records from Artifact / Rate-Up Artifact Chests from March 1, 2026 (UTC+9).                The gauges for Artifact Summon and Rate-Up Artifact Summon are applied separately to each gauge.
+
+    
+       The number of summons performed after your most recent record of obtaining a Legendary artifact from a chest will be counted and reflected in the Guaranteed Summon gauge.
+
+   If summons have already been performed beyond the Guaranteed Summon gauge, the guaranteed reward will be provided through mail. The remaining additional summon count will then be reflected in the Guaranteed Summon gauge.                If a guaranteed item is provided through mail, please claim it within the mail's expiration period.
+
+    
+  
+ Star Force Enhancement         Based on enhancement attempt records at Stage 12 or higher for each individual equipment slot after March 1, 2026 (UTC+9).
+
+       The number of failure/decrease/destruction after your most recent record of a successful enhancement attempt at each individual stage will be counted and reflected in the Guaranteed Enhancement gauge.
+
+   If the Guaranteed Enhancement gauge has already been reached, the calculated enhancement points will be reflected up to the maximum of each stage, and Guaranteed Enhancement will be applied on your next attempt.
+  
+ 
+🔸New Events
+⭐ Challenge! Pink Bean Raid
+
+📌 Duration: Thursday, September 3, 2026, after maintenance - Until further notice
+   Participation conditions: Unlocked when Boss Raid Pink Bean (Easy) is available.
+
+   Clear Boss Raid: Pink Bean and obtain special rewards.
+
+ 
+⭐ Pink Bean Daily Mission
+
+📌 Duration: Thursday, September 3, 2026, after maintenance - Wednesday, October 14, 2026, 11:59 PM (Server Time)
+   Participation conditions: Can participate after clearing Stage 3-4.
+
+   Complete daily missions each day to obtain 'Pink Bean Diary'.
+
+   Cumulative collection of 'Pink Bean Diary' also earns various rewards including Pink Bean Booster, Pink Bean Costume, and more.
+
+ 
+⭐ Pink Bean Daily Mission Boost
+
+📌 Duration: Monday, September 7, 2026, 00:00 AM - Sunday, September 20, 2026, 11:59 PM (Server Time, 10-day participation available per person)
+   A Daily Mission Boost event where rewards are earned based on the number of daily missions cleared during the event period.
+
+ 
+⭐ Pink Bean Relay Stamp!
+
+📌 Duration: Thursday, September 3, 2026, after maintenance - Wednesday, October 14, 2026, 11:59 PM (Server Time)
+   Participation conditions: Can participate after clearing Stage 3-4.
+
+ Use the 'Pink Bean Diary' collected from daily missions to stamp and obtain one of the current round's rewards according to the set probability.          Detailed drop rates can be found in [Probability Info] in the game.
+
+  
+   Once all special rewards for a round are obtained, you can challenge the next round with various rewards including Pink Bean Tail and Pink Bean Costume.
+
+ 
+⭐ Pink Bean Exchange
+
+📌 Duration: Thursday, September 3, 2026, after maintenance - Wednesday, October 14, 2026, 11:59 PM (Server Time)
+   Participation conditions: Can participate after clearing Stage 3-4.
+
+   Use 'Pink Bean Coins' collected through events to exchange for desired rewards such as Pink Bean House Chair, Weapon Summoning Ticket, Companion Summoning Ticket, Burning Field Booster, and more.
+
+ 
+⭐ Pink Bean Power Hour
+
+📌 Duration: Thursday, September 3, 2026, after maintenance - Wednesday, September 23, 2026, 11:59 PM (Server Time, 10-day participation available per person)
+ During the event period, a Hot Time Booster that lasts 2 hours each day is provided.          While the Hot Time Booster is active, EXP and Meso gained increase by 100%.
+
+  
+ 
+⭐ Potential Boosting Festival!
+
+📌 Duration: Thursday, September 3, 2026, after maintenance - Wednesday, October 14, 2026, 11:59 PM (Server Time)
+   Participation conditions: Can participate when Equipment Potential Options are unlocked.
+
+   Complete weekly missions that reset each week and earn cumulative rewards based on the number of Regular Potential Cubes used.
+
+ 
+🔸New Companion Event Skill Ended
+   The event-exclusive passive skill [Final Damage Increase] (Increases the Companion’s Final Damage by 25%) provided to Wind Archer and Night Walker 3rd and 4th (Unique/Legendary) companions has been removed.
+
+ 
+🔸Other Improvements and Bug Fixes
+   Chapter monsters' Attack will be reduced. This will be applied gradually starting from Chapter 24, with a reduction of up to approx. 54% in higher chapters.
+
+   Fixed an issue where the CP increase from learning Lv. 90 and Lv. 94 Skill Mastery was applied approx. 0.4% higher than intended.
+
+ Fixed an issue where the secondary effects of certain skills did not follow the extended duration while the Buff Duration Increase stat was held.          Hero [Combo Synergy]'s Final Damage increase effect based on combo stacks
+
+       Paladin [Greater Vessel of Light]'s Final Damage increase effect
+
+       Paladin [Guardian]'s Damage Taken Decrease effect
+
+  
+   Fixed an issue where the banner images for [Dimensional Crack] and [Remnant of the Goddess] were displayed swapped on the Party Quest exploration progress screen.
+
+   Fixed an issue where a Party Quest would start with 3 members if a party member was disconnected immediately after accepting the match.
+
+   Improved so that a dedicated icon is displayed on the Hero's Journey quick menu when Journey's Treasure can be obtained.
+
+   Improved so that the scroll list is sorted from highest level.
+
+   Fixed an issue where the background music stopped when changing the audio output device on the login screen.
+
+   Fixed an issue where the game froze under certain conditions after adjusting the option to display other users as semi-transparent in multiplayer battles.
+
+   Mitigated an issue where character movement was displayed abnormally during manual control while Charmed.
+
+   Fixed an issue where the effects of [Main Stat Per Level]-type options were not applied properly at Lv. 121 or above.
+
+   Fixed a display error where the Main Stat increase from [Main Stat Per Level] was not shown in the '+' section of 'Current Stats' in the Stat Info.
+
+   Fixed an issue where Guild Members' scores were displayed as 'Did Not Participate' after the Guild War season ended.
+
+   Fixed an issue where the red dot was not displayed on the Monthly Attendance help button.
+
+ The tooltip of the Legendary Bishop companion's Blood of the Divine skill will be changed to indicate the correct target, and an issue where the effect was not updated based on the player's HP will be fixed.          Updated skill tooltip: For every 10% of the player's current HP, the Critical Damage of the companion and the player increases by 4%, and Attack Speed increases by 2%.
+
+  
+   Fixed an issue where the 4-second stack prevention effect of Wind Archer's 'Second Wind' skill was not applied if the character was under a status effect when the skill's effect expired.
+
+   Fixed an issue where the Immune to Debuffs effect among the Marksman companion's summoning effects could only block status effects.
+
+   Fixed an issue where the shortcut button of the new user Lv. 70 Pass was not linked.
+
+   Red dot indicators will be refined so that context-appropriate indicators (ad acceleration available / in progress) appear on the main menu while Hero Power level-up is in progress.
+
+   Added a notification to the left-side entry button when not participating in Guild content.
+
+   Fixed an issue where a red dot was displayed on Monthly Attendance when there were no rewards to claim.
+
+   Memory usage optimization for in-game resources has been applied.
+
+ 
+ 
