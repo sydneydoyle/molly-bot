@@ -2,7 +2,9 @@ name: Send reminders
 
 on:
   schedule:
-    - cron: "7 * * * *"   # hourly; GitHub may run it a little late, the bot allows for that
+    - cron: "7 18,21 * * *"   # 10:07 AM and 1:07 PM Bera time (UTC−8). The second run is a backup:
+                              # GitHub sometimes starts scheduled jobs late or skips them. Reminders are
+                              # never sent twice. If you change bot.reminder_time, change these hours too.
   workflow_dispatch:
 
 concurrency:
