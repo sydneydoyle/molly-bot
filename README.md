@@ -7,7 +7,7 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 
 - On the **morning of the last day** of each guild content, it posts a reminder to the guild channel with
   an @role ping, "Ends today", and a link to the guides channel.
-- **Every 3 hours** it reads new posts from the official forum (patch notes, notices, events) and picks up
+- **Twice a day** it reads new posts from the official forum (patch notes, notices, events) and picks up
   Guild War seasons, Guild Boss Battle rounds and Guild Training Ground rounds automatically.
 - Anything it isn't sure about is held for an officer to approve or reject (see *Officer digest* below).
   It never guesses, and it doesn't treat a season's end date as a round deadline.
@@ -81,7 +81,7 @@ Officers get one message a week, Sunday at 10:00 AM server time, in the channel 
 - what the bot picked up from the forum during the week: schedule updates, items it wasn't sure about
   (with Nexon's times converted to PT and ET), and "schedule running out" warnings
 
-The forum is still checked every 3 hours, so reminders stay up to date between digests. Only the officer
+The forum is still checked twice a day, so reminders stay up to date between digests. Only the officer
 messages wait for Sunday. Uncertain items get no reminders until approved, so an item flagged on Monday
 waits until an officer acts after Sunday's digest. To post a digest right away, run the **Weekly officer
 digest** workflow by hand. If the secret is missing, the digest run fails and keeps the notes for the next

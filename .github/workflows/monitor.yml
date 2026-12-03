@@ -2,7 +2,7 @@ name: Check Nexon announcements
 
 on:
   schedule:
-    - cron: "23 */3 * * *"   # every 3 hours
+    - cron: "23 6,17 * * *"   # twice a day: 10:23 PM and 9:23 AM Bera time (patch notes post ~00:00–04:00 UTC)
   workflow_dispatch:
 
 concurrency:
