@@ -21,6 +21,12 @@ def load_with(tmp_path, **bot):
     return config_mod.load(path)
 
 
+@pytest.fixture(autouse=True)
+def not_in_actions(monkeypatch):
+    """Tests run the same locally and on GitHub (where GITHUB_ACTIONS=true enables secret checks)."""
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+
+
 @pytest.fixture
 def cfg(tmp_path):
     return load_with(tmp_path, server_timezone="UTC")
