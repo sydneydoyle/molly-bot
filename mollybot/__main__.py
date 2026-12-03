@@ -2,6 +2,7 @@
 
   python -m mollybot remind              send reminders that are due (run hourly)
   python -m mollybot monitor             read new forum posts and update the schedule (run every few hours)
+  python -m mollybot digest              post the weekly officer digest (Sundays)
   python -m mollybot upcoming [--post]   list deadlines for the next week
   python -m mollybot remind-now CONTENT  post a reminder for CONTENT's next deadline right away
   python -m mollybot skip CONTENT [DATE] don't remind for CONTENT's next (or given) last day
@@ -27,6 +28,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("remind")
     sub.add_parser("monitor")
+    sub.add_parser("digest")
     up = sub.add_parser("upcoming")
     up.add_argument("--days", type=int, default=7)
     up.add_argument("--post", action="store_true", help="post the list to the announcements channel")
@@ -65,6 +67,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Sent {jobs.remind(cfg, st, now, args.dry_run)} reminder(s).")
     elif args.cmd == "monitor":
         print(jobs.monitor(cfg, st, now, args.dry_run))
+    elif args.cmd == "digest":
+        print(f"Posted the officer digest with {jobs.digest(cfg, st, now, args.dry_run)} saved note(s).")
     elif args.cmd == "upcoming":
         jobs.upcoming(cfg, st, now, args.days, args.post, args.dry_run)
     elif args.cmd == "remind-now":

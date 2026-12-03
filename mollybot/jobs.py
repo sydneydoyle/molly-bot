@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import os
 from datetime import datetime, timedelta, timezone
 
 from . import discord, forum
@@ -99,8 +100,14 @@ def _with_local_times(cfg: Config, lines: list[str]) -> str:
     return "\n".join(out)
 
 
+def _queue(state: dict, now: datetime, title: str, body: str, kind: str = "info") -> None:
+    """Save a note for the weekly officer digest."""
+    state["officer_notes"].append({"title": title, "body": body, "kind": kind, "at": now.isoformat()})
+
+
 def monitor(cfg: Config, state: dict, now: datetime, dry_run: bool = False, fetch=forum) -> dict:
-    """Check the forum for new posts, update the schedule, and flag anything uncertain."""
+    """Check the forum for new posts, update the schedule, and flag anything uncertain.
+    Officer notes are saved for the weekly digest rather than posted right away."""
     community = cfg.raw["forum"]["community"]
     seen = set(state["seen_threads"])
     contents = cfg.contents
@@ -127,8 +134,8 @@ def monitor(cfg: Config, state: dict, now: datetime, dry_run: bool = False, fetc
                     fresh.append(e)
             if fresh:
                 report["added"] += len(fresh)
-                discord.post(cfg, "leadership", discord.note(
-                    "📅 Schedule updated from the forum", f"{_summarize(cfg, fresh)}\n\nSource: [{t['title']}]({url})"), dry_run)
+                _queue(state, now, "📅 Schedule updated from the forum",
+                       f"{_summarize(cfg, fresh)}\n\nSource: [{t['title']}]({url})")
 
             for r in reviews:
                 if r.proposed and r.latest_end and r.latest_end <= now:
@@ -146,9 +153,8 @@ def monitor(cfg: Config, state: dict, now: datetime, dry_run: bool = False, fetc
                     action = "\n\nNo dates were changed. If the schedule moved, add a correction under `extra_events` in config.yaml."
                 else:
                     action = "\n\nNo dates were added. To get reminders for this, add it to config.yaml."
-                discord.post(cfg, "leadership", discord.note(
-                    f"🔎 Needs a look: {r.reason}",
-                    f"**{r.heading}**\n```\n{excerpt[:1500]}\n```Source: [{t['title']}]({url}){action}", "warn"), dry_run)
+                _queue(state, now, f"🔎 Needs a look: {r.reason}",
+                       f"**{r.heading}**\n```\n{excerpt[:900]}\n```Source: [{t['title']}]({url}){action}", "warn")
             state["seen_threads"].append(tid)
             seen.add(tid)
 
@@ -162,13 +168,42 @@ def monitor(cfg: Config, state: dict, now: datetime, dry_run: bool = False, fetc
         if latest and latest < now + timedelta(days=days):
             key = f"runout:{cid}:{latest.date()}"
             if key not in state["warned"]:
-                discord.post(cfg, "leadership", discord.note(
-                    f"⏳ {c['name']} schedule is running out",
-                    f"The last known {c['name']} deadline ends {discord.times(cfg, latest)} and Nexon hasn't posted new dates yet. "
-                    f"Reminders stop after that unless new dates appear in patch notes or you add them under `extra_events`.",
-                    "warn"), dry_run)
+                _queue(state, now, f"⏳ {c['name']} schedule is running out",
+                       f"The last known {c['name']} deadline ends {discord.times(cfg, latest)} and Nexon hasn't posted new dates yet. "
+                       f"Reminders stop after that unless new dates appear in patch notes or you add them under `extra_events`.",
+                       "warn")
                 state["warned"][key] = now.isoformat()
     return report
+
+
+def digest(cfg: Config, state: dict, now: datetime, dry_run: bool = False) -> int:
+    """Post the weekly officer digest: the week ahead, items waiting for review, and saved notes."""
+    if (not dry_run and os.environ.get("GITHUB_ACTIONS") == "true"
+            and not os.environ.get("DISCORD_LEADERSHIP_WEBHOOK_URL", "").strip()):
+        raise SystemExit("DISCORD_LEADERSHIP_WEBHOOK_URL secret is not set; notes are kept for next week.")
+    week = [d for d in deadlines(cfg, state, now, now + timedelta(days=6)) if not d.end_known or d.end > now]
+    rows = [f"{cfg.contents[d.content].get('emoji', '')} **{cfg.contents[d.content]['name']}**"
+            + (f" · {d.label}" if d.label else "") + f": last day {discord.day(cfg, d.end)}" for d in week]
+    body = "**This week's deadlines**\n" + ("\n".join(rows) or "None")
+    if state["pending"]:
+        body += "\n\n**Waiting for review** (Actions → Manage Molly Bot → approve / reject)\n" + "\n".join(
+            f"`{rid}` {item['heading']}" for rid, item in state["pending"].items())
+    notes = state["officer_notes"]
+    body += f"\n\n{len(notes)} update{'s' if len(notes) != 1 else ''} from the forum this week" + (":" if notes else ".")
+    embeds = [discord.note("🗓️ Weekly officer digest", body)["embeds"][0]]
+    embeds += [discord.note(n["title"], n["body"], n["kind"])["embeds"][0] for n in notes]
+
+    batch, size = [], 0
+    for e in embeds:  # Discord: at most 10 embeds and ~6000 characters per message
+        n = len(e["title"]) + len(e["description"])
+        if batch and (len(batch) == 10 or size + n > 5500):
+            discord.post(cfg, "leadership", {"embeds": batch, "allowed_mentions": {"parse": []}}, dry_run)
+            batch, size = [], 0
+        batch.append(e)
+        size += n
+    discord.post(cfg, "leadership", {"embeds": batch, "allowed_mentions": {"parse": []}}, dry_run)
+    state["officer_notes"] = []
+    return len(notes)
 
 
 def approve(cfg: Config, state: dict, rid: str, content: str | None = None) -> list[str]:

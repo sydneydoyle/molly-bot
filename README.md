@@ -9,11 +9,11 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
   an @role ping, "Ends today", and a link to the guides channel.
 - **Every 3 hours** it reads new posts from the official forum (patch notes, notices, events) and picks up
   Guild War seasons, Guild Boss Battle rounds and Guild Training Ground rounds automatically.
-- Anything it isn't sure about is held for an officer to approve or reject (see *Without an officer
-  channel* below). It never guesses, and it doesn't treat a season's end date as a round deadline.
+- Anything it isn't sure about is held for an officer to approve or reject (see *Officer digest* below).
+  It never guesses, and it doesn't treat a season's end date as a round deadline.
 - Any time it mentions, such as in officer posts or Nexon's "(Server Time)" periods, is converted to
   **Pacific and Eastern time** (`show_times_in` in `config.yaml`).
-- It warns officers when a published schedule is about to run out, for example the last of the 12
+- It warns officers (in the Sunday digest) when a published schedule is about to run out, for example the last of the 12
   announced Guild War seasons.
 
 | Content | Where the dates come from |
@@ -30,7 +30,7 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 2. **Create a Discord webhook** in the guild's reminder channel: *Edit Channel → Integrations → Webhooks →
    New Webhook*. Name it "Molly Bot" and copy the URL.
 3. **Add it as a repo secret** named `DISCORD_WEBHOOK_URL` (*Settings → Secrets and variables → Actions*).
-   Optional: `DISCORD_LEADERSHIP_WEBHOOK_URL` for a private officer channel.
+   For the Sunday officer digest, also add `DISCORD_LEADERSHIP_WEBHOOK_URL` (a private officer channel).
 4. **Edit `config.yaml`:**
    - `ping_role_id`: the role to @mention. Turn on Developer Mode in Discord, then right-click the role
      and choose *Copy Role ID*.
@@ -60,18 +60,21 @@ commands until there's a real Discord app.
 To **change a date** or **add a one-off deadline**, add it under `extra_events` in `config.yaml`. An
 entry for the same content and date replaces the detected one. Permanent skips go under `skip`.
 
-## Without an officer channel
+## Officer digest (Sundays)
 
-The officer channel is optional. Without `DISCORD_LEADERSHIP_WEBHOOK_URL`, the bot still:
+Officers get one message a week, Sunday at 10:00 AM server time, in the channel behind the
+`DISCORD_LEADERSHIP_WEBHOOK_URL` secret. It lists:
 
-- adds dates it reads with confidence from patch notes, and sends reminders for them
-- holds anything uncertain, such as a new guild event, and sends no reminders for it until an officer
-  approves it
+- this week's deadlines
+- anything waiting for review, with its id for **Manage Molly Bot → approve / reject**
+- what the bot picked up from the forum during the week: schedule updates, items it wasn't sure about
+  (with Nexon's times converted to PT and ET), and "schedule running out" warnings
 
-To see what it's holding, run **Manage Molly Bot → check**. The run log lists flagged items with their ids,
-and `approve` / `reject` handle them. Officer notes (schedule updates, "schedule running out" warnings) also
-appear in the log of each *Check Nexon announcements* run. To get them in Discord later, add the secret;
-nothing else changes.
+The forum is still checked every 3 hours, so reminders stay up to date between digests. Only the officer
+messages wait for Sunday. Uncertain items get no reminders until approved, so an item flagged on Monday
+waits until an officer acts after Sunday's digest. To post a digest right away, run the **Weekly officer
+digest** workflow by hand. If the secret is missing, the digest run fails and keeps the notes for the next
+run.
 
 ## How it works
 

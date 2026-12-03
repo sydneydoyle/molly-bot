@@ -136,7 +136,7 @@ def test_monitor_and_approve(cfg, st, monkeypatch):
     monkeypatch.setattr("mollybot.discord.post", lambda c, ch, p, d=False: posted.append(ch))
     report = jobs.monitor(cfg, st, datetime(2026, 12, 3, tzinfo=UTC), fetch=FakeForum())
     assert report["added"] == 13 and report["pending"] == 1
-    assert set(posted) == {"leadership"}
+    assert posted == [] and len(st["officer_notes"]) == 2  # saved for the Sunday digest
     rid = next(iter(st["pending"]))
     with pytest.raises(SystemExit):
         jobs.approve(cfg, st, rid)  # unknown content needs a name
@@ -158,9 +158,8 @@ def test_times_shown_in_pt_and_et(tmp_path):
 def test_officer_posts_convert_nexon_times(tmp_path, monkeypatch):
     bera = load_with(tmp_path, server="Bera")
     st = state_mod.load(tmp_path / "none.json")
-    posts = []
-    monkeypatch.setattr("mollybot.discord.post", lambda c, ch, p, d=False: posts.append(p["embeds"][0]["description"]))
     jobs.monitor(bera, st, datetime(2026, 12, 3, tzinfo=UTC), fetch=FakeForum())
+    posts = [n["body"] for n in st["officer_notes"]]
     assert "Guild War** Season 54 – Season 64: next ends Mon Dec 7, 9:59 PM PT · Tue Dec 8, 12:59 AM ET" in posts[0]
     coop = next(p for p in posts if "Co-op" in p)
     assert "→ Fri Nov 27, 12:00 AM PT · 3:00 AM ET  to  Wed Dec 16, 11:59 PM PT · Thu Dec 17, 2:59 AM ET" in coop
@@ -177,3 +176,30 @@ def test_guide_links_to_channel_unless_message_set(cfg):
     assert field == {"name": "Guide", "value": "See <#123456789>"}
     cfg.raw["content"]["guild_war"]["guide"] = "https://discord.com/channels/1/2/3"
     assert "discord.com/channels/1/2/3" in discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]["fields"][0]["value"]
+
+
+def test_weekly_digest(cfg, st, monkeypatch):
+    monkeypatch.setattr("mollybot.discord.post", lambda *a, **k: None)
+    jobs.monitor(cfg, st, datetime(2026, 12, 3, tzinfo=UTC), fetch=FakeForum())
+    posted = []
+    monkeypatch.setattr("mollybot.discord.post", lambda c, ch, p, d=False: posted.append((ch, p)))
+    assert jobs.digest(cfg, st, datetime(2026, 12, 6, 10, tzinfo=UTC)) == 2
+    channels = {ch for ch, _ in posted}
+    embeds = [e for _, p in posted for e in p["embeds"]]
+    assert channels == {"leadership"} and len(embeds) == 3
+    head = embeds[0]["description"]
+    assert "Guild War** · Season 54: last day Mon Dec 7" in head
+    assert "Waiting for review" in head and "Co-op Mission Event" in head
+    assert st["officer_notes"] == []
+    posted.clear()
+    jobs.digest(cfg, st, datetime(2026, 12, 13, 10, tzinfo=UTC))  # quiet week: still posts the week ahead
+    assert len(posted) == 1 and "0 updates" in posted[0][1]["embeds"][0]["description"]
+
+
+def test_digest_keeps_notes_when_secret_missing(cfg, st, monkeypatch):
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    monkeypatch.delenv("DISCORD_LEADERSHIP_WEBHOOK_URL", raising=False)
+    st["officer_notes"] = [{"title": "t", "body": "b", "kind": "info", "at": "x"}]
+    with pytest.raises(SystemExit):
+        jobs.digest(cfg, st, datetime(2026, 12, 6, tzinfo=UTC))
+    assert len(st["officer_notes"]) == 1

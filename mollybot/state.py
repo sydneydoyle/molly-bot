@@ -14,6 +14,7 @@ EMPTY = {
     "sent": {},           # reminder key -> time sent
     "skips": [],          # content:YYYY-MM-DD skipped via the Manage workflow
     "warned": {},         # one-off leadership warnings already posted
+    "officer_notes": [],  # notes saved for the weekly officer digest
 }
 
 
