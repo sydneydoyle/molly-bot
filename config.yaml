@@ -8,6 +8,9 @@ bot:
   # Role to @mention on reminders. In Discord: Server Settings → Roles → right-click role → Copy Role ID
   # (needs Developer Mode on). Leave empty to post without a ping.
   ping_role_id: ""
+  # Guides channel to link in every reminder. Linking the channel (not a message) keeps working when
+  # guides are re-posted. Right-click the channel → Copy Channel ID (needs Developer Mode on).
+  guides_channel_id: ""
   # Your guild's server. Nexon's "(Server Time)" depends on it (official FAQ):
   #   Skania UTC+9 · Aria, Aquila UTC+8 · Luna UTC+1 · Bera UTC−8
   server: Bera
@@ -44,7 +47,7 @@ content:
     match: ["Guild War"]
     warn_when_schedule_runs_out_days: 10
     message: Please use all of your Guild War attempts before the season ends.
-    guide: ""                    # link to the Discord guide message (right-click message → Copy Message Link)
+    guide: ""                    # optional: a specific message link instead of the guides channel
 
   guild_conquest:
     name: Guild Conquest

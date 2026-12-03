@@ -70,8 +70,11 @@ def reminder_payload(cfg: Config, d: Deadline, tag: str, now: datetime | None = 
     embed = {"title": title.strip(), "description": "\n".join(lines).strip(), "color": COLORS["reminder"]}
     if d.label:
         embed["footer"] = {"text": d.label}
-    if c.get("guide"):
+    guides_channel = str(cfg.bot.get("guides_channel_id") or "").strip()
+    if c.get("guide"):  # a specific message link, if an officer set one for this content
         embed["fields"] = [{"name": "Guide", "value": f"[{c['name']} Guide]({c['guide']})"}]
+    elif guides_channel:  # channel mention: still works when guide posts are replaced
+        embed["fields"] = [{"name": "Guide", "value": f"See <#{guides_channel}>"}]
     return with_ping(cfg, {"embeds": [embed]})
 
 

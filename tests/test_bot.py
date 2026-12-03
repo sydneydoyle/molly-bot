@@ -164,3 +164,16 @@ def test_officer_posts_convert_nexon_times(tmp_path, monkeypatch):
     assert "Guild War** Season 54 – Season 64: next ends Mon Dec 7, 9:59 PM PT · Tue Dec 8, 12:59 AM ET" in posts[0]
     coop = next(p for p in posts if "Co-op" in p)
     assert "→ Fri Nov 27, 12:00 AM PT · 3:00 AM ET  to  Wed Dec 16, 11:59 PM PT · Thu Dec 17, 2:59 AM ET" in coop
+
+
+def test_guide_links_to_channel_unless_message_set(cfg):
+    from mollybot import discord
+    from mollybot.schedule import Deadline
+    d = Deadline("guild_war", datetime(2026, 12, 7, 21, 59, tzinfo=UTC), True, "Season 54")
+    now = datetime(2026, 12, 7, 10, tzinfo=UTC)
+    assert "fields" not in discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]
+    cfg.raw["bot"]["guides_channel_id"] = "123456789"
+    field = discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]["fields"][0]
+    assert field == {"name": "Guide", "value": "See <#123456789>"}
+    cfg.raw["content"]["guild_war"]["guide"] = "https://discord.com/channels/1/2/3"
+    assert "discord.com/channels/1/2/3" in discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]["fields"][0]["value"]

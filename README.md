@@ -6,7 +6,7 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 **What it does**
 
 - On the **morning of the last day** of each guild content, it posts a reminder to the guild channel with
-  an @role ping, "Ends today", and a link to the guide.
+  an @role ping, "Ends today", and a link to the guides channel.
 - **Every 3 hours** it reads new posts from the official forum (patch notes, notices, events) and picks up
   Guild War seasons, Guild Boss Battle rounds and Guild Training Ground rounds automatically.
 - Anything it isn't sure about is held for an officer to approve or reject (see *Without an officer
@@ -36,7 +36,9 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
      and choose *Copy Role ID*.
    - `server`: your guild's server (Skania, Aria, Aquila, Luna or Bera). Nexon's "Server Time" depends
      on it, and the bot won't run until it's set.
-   - `guide`: for each content, the guide message link (right-click the message → *Copy Message Link*).
+   - `guides_channel_id`: the guides channel to link in reminders (right-click the channel → *Copy Channel ID*).
+     Linking the channel keeps working when guides are re-posted. A content's `guide` can point at one
+     message instead, but that link breaks if the message is deleted.
    - Optional: messages, emoji, `reminder_time`.
 5. Open the **Actions** tab and enable workflows if GitHub asks. Then run **Manage Molly Bot → check**
    to confirm everything is valid.
