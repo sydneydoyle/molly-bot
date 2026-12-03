@@ -158,20 +158,23 @@ def monitor(cfg: Config, state: dict, now: datetime, dry_run: bool = False, fetc
             state["seen_threads"].append(tid)
             seen.add(tid)
 
-    # Warn officers before an announced schedule runs out (e.g. the 12 Guild War seasons).
+    # Warn officers when an announced schedule runs out: the 12 Guild War seasons, or the Boss Battle /
+    # Training Ground rotation (checked as one group, since only one of them runs at a time).
     for cid, c in contents.items():
         days = c.get("warn_when_schedule_runs_out_days")
-        if c["schedule"] != "announced" or not days:
+        if c["schedule"] != "announced" or days is None:
             continue
-        ends = [datetime.fromisoformat(e["end"]) for e in state["events"].values() if e["content"] == cid]
+        group = [cid] + [g for g in c.get("shares_schedule_with", []) if g in contents]
+        names = " / ".join(contents[g]["name"] for g in group)
+        ends = [datetime.fromisoformat(e["end"]) for e in state["events"].values() if e["content"] in group]
         latest = max(ends, default=None)
         if latest and latest < now + timedelta(days=days):
-            key = f"runout:{cid}:{latest.date()}"
+            key = f"runout:{'+'.join(sorted(group))}:{latest.date()}"
             if key not in state["warned"]:
-                _queue(state, now, f"⏳ {c['name']} schedule is running out",
-                       f"The last known {c['name']} deadline ends {discord.times(cfg, latest)} and Nexon hasn't posted new dates yet. "
-                       f"Reminders stop after that unless new dates appear in patch notes or you add them under `extra_events`.",
-                       "warn")
+                _queue(state, now, f"⏳ No new {names} dates yet",
+                       f"The last known {names} deadline ended or ends {discord.times(cfg, latest)}, and Nexon hasn't posted "
+                       f"new dates. Reminders for it are paused until new dates appear in patch notes. If it's running in game, "
+                       f"add the dates under `extra_events` in config.yaml.", "warn")
                 state["warned"][key] = now.isoformat()
     return report
 

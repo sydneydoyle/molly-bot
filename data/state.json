@@ -105,23 +105,8 @@
       "start": "2027-02-11T12:00:00-08:00"
     }
   },
-  "pending": {
-    "e9d93937": {
-      "events": [
-        {
-          "content": "unknown",
-          "end": "2026-12-16T23:59:00-08:00",
-          "id": "unknown:2026-12-16",
-          "label": "",
-          "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>",
-          "start": "2026-11-27T00:00:00-08:00"
-        }
-      ],
-      "heading": "🔸1st Anniversary Guild Co-op Mission Event",
-      "reason": "Guild schedule for content Molly Bot doesn't know yet",
-      "source": "November 26 Patch Notes <https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3588304>"
-    }
-  },
+  "officer_notes": [],
+  "pending": {},
   "seen_threads": [
     "3490508",
     "3501940",

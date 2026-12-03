@@ -19,7 +19,7 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 | Content | Where the dates come from |
 | --- | --- |
 | Guild War | Patch notes (Thu 12:00 PM → Mon 9:59 PM, 12 seasons at a time) |
-| Guild Boss Battle | Patch notes (3 rounds, Fri 12:00 PM → Wed 9:59 PM) |
+| Guild Boss Battle (Evil Snake Brothers) | Patch notes (3 rounds, Fri 12:00 PM → Wed 9:59 PM) |
 | Guild Training Ground | Patch notes (3 rounds, alternates with Boss Battle) |
 | Guild Conquest | Weekly, Sunday (end time not yet confirmed) |
 | Guild Bounties | Weekly, settles Sunday 00:00, so the last day is Saturday |
@@ -59,6 +59,17 @@ commands until there's a real Discord app.
 
 To **change a date** or **add a one-off deadline**, add it under `extra_events` in `config.yaml`. An
 entry for the same content and date replaces the detected one. Permanent skips go under `skip`.
+
+## Boss Battle and Training Ground rotation
+
+The two take turns in 3-round blocks, and Nexon announces each block in the patch notes the day before
+it starts. The bot reads that and switches over automatically. It doesn't predict the next block, because
+there have been breaks with neither running (Sep 24 – Nov 5, 2026). If no new rounds are announced within
+2 days of the last one ending, the Sunday digest says so.
+
+Nexon has changed its date format several times. Posts since August 2026 are read automatically. If a post
+names a guild content near dates the bot can't read, for example an older or new layout, it's flagged in
+the digest instead of being skipped.
 
 ## Officer digest (Sundays)
 
@@ -113,8 +124,6 @@ Still to check in game:
 - **Bounties "Sunday at midnight"** could mean the start of Sunday or the end of it. The config reads it
   as the end of Saturday, which matches the guild's experience. If the in-game timer says otherwise,
   change `ends_on` to `sunday`.
-- **"Snake Boss"** is set up as *Guild Boss Battle*, the name patch notes use. Rename it in `config.yaml`
-  if that's wrong.
 
 GitHub pauses scheduled workflows in a repo with no activity for 60 days. The bot's own state commits
 normally keep the repo active.

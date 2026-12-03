@@ -203,3 +203,24 @@ def test_digest_keeps_notes_when_secret_missing(cfg, st, monkeypatch):
     with pytest.raises(SystemExit):
         jobs.digest(cfg, st, datetime(2026, 12, 6, tzinfo=UTC))
     assert len(st["officer_notes"]) == 1
+
+
+@pytest.mark.parametrize("fixture,content", [
+    ("3449161.txt", "guild_boss_battle"),       # May 2026: "Round 1: 5/22 (Fri) 12:00 PM ~ ..." (no year)
+    ("3474001.txt", "guild_training_ground"),   # June 2026: start and end on separate lines
+])
+def test_old_formats_are_flagged_not_skipped(cfg, fixture, content):
+    events, reviews = parse_patch_note(lines(fixture), cfg.contents, UTC, fixture)
+    assert not events
+    assert any(r.content == content or r.content is None for r in reviews)
+
+
+def test_rotation_warning_after_last_round(cfg, st, monkeypatch):
+    events, _ = parse_patch_note(lines("3588304.txt"), cfg.contents, UTC, "x")
+    st["events"] = {e.id: e.to_json() for e in events}
+    quiet = type("F", (), {"threads": lambda s, c, b: []})()
+    jobs.monitor(cfg, st, datetime(2026, 12, 17, 12, tzinfo=UTC), fetch=quiet)  # 1 day after Round 3: no warning yet
+    assert not any("Boss Battle" in n["title"] for n in st["officer_notes"])
+    jobs.monitor(cfg, st, datetime(2026, 12, 19, 12, tzinfo=UTC), fetch=quiet)  # 2+ days, nothing new
+    titles = [n["title"] for n in st["officer_notes"]]
+    assert titles.count("⏳ No new Guild Boss Battle / Guild Training Ground dates yet") == 1

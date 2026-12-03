@@ -45,7 +45,7 @@ content:
     emoji: "⚔️"
     schedule: announced          # Nexon posts 12 seasons at a time: Thu 12:00 PM → Mon 9:59 PM
     match: ["Guild War"]
-    warn_when_schedule_runs_out_days: 10
+    warn_when_schedule_runs_out_days: 10   # warn 10 days before the last announced season
     message: Please use all of your Guild War attempts before the season ends.
     guide: ""                    # optional: a specific message link instead of the guides channel
 
@@ -72,13 +72,17 @@ content:
     message: Get your Guild Bounties clears in before reset.
     guide: ""
 
-  # Guild Boss Battle and Guild Training Ground take turns in 3-round blocks
-  # (each round Fri 12:00 PM → Wed 9:59 PM). The bot picks them up from patch notes.
+  # Guild Boss Battle (the "Evil Snake Brothers" boss) and Guild Training Ground take turns in 3-round
+  # blocks (each round Fri 12:00 PM → Wed 9:59 PM). Each block is announced in the patch notes the day
+  # before it starts, and the bot picks it up from there. There have also been breaks with neither running
+  # (Sep 24 – Nov 5, 2026).
   guild_boss_battle:
     name: Guild Boss Battle
     emoji: "🐍"
     schedule: announced
     match: ["Boss Battle"]
+    shares_schedule_with: [guild_training_ground]
+    warn_when_schedule_runs_out_days: -2   # negative = days AFTER the last known round, if nothing new
     message: Last chance to hit the guild boss this round!
     guide: ""
 
