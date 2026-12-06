@@ -6,7 +6,7 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 **What it does**
 
 - On the **morning of the last day** of each guild content, it posts a reminder to the guild channel with
-  an @role ping, "Ends today", and a link to the guides channel.
+  an @Content ping: "Last day for Guild War! Please run and check #guides to maximize your score."
 - **Twice a day** it reads new posts from the official forum (patch notes, notices, events) and picks up
   Guild War seasons, Guild Boss Battle rounds and Guild Training Ground rounds automatically.
 - Anything it isn't sure about is held for an officer to approve or reject (see *Officer digest* below).

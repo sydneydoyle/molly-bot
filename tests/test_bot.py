@@ -94,8 +94,8 @@ def test_last_day_reminder_sent_once(cfg, st, monkeypatch):
     assert jobs.remind(cfg, st, datetime(2026, 12, 7, 10, 40, tzinfo=UTC)) == 1
     assert jobs.remind(cfg, st, datetime(2026, 12, 7, 11, 5, tzinfo=UTC)) == 0
     embed = posted[0][1]["embeds"][0]
-    assert embed["title"] == "⚔️ Last day for Guild War!" and embed["footer"]["text"] == "Season 54"
-    assert "**Ends today**" in embed["description"] and "<t:" not in embed["description"]  # no clock times
+    assert embed["title"] == "⚔️ Last day for Guild War!"
+    assert embed["description"] == "Please run and check #guides to maximize your score."
 
 
 def test_weekly_content_and_skip(cfg, st, monkeypatch):
@@ -104,7 +104,7 @@ def test_weekly_content_and_skip(cfg, st, monkeypatch):
     sunday = datetime(2026, 12, 6, 10, 5, tzinfo=UTC)
     assert jobs.remind(cfg, st, sunday) == 1  # Guild Conquest
     assert "Conquest" in posted[0]["embeds"][0]["title"]
-    assert "**Ends today**" in posted[0]["embeds"][0]["description"]
+    assert posted[0]["embeds"][0]["description"].startswith("Please run and check")
 
     jobs.skip(cfg, st, "guild_bounties", None, datetime(2026, 12, 10, tzinfo=UTC))
     assert jobs.remind(cfg, st, datetime(2026, 12, 12, 10, 5, tzinfo=UTC)) == 0
@@ -176,12 +176,12 @@ def test_guide_links_to_channel_unless_message_set(cfg):
     from mollybot.schedule import Deadline
     d = Deadline("guild_war", datetime(2026, 12, 7, 21, 59, tzinfo=UTC), True, "Season 54")
     now = datetime(2026, 12, 7, 10, tzinfo=UTC)
-    assert "fields" not in discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]
+    text = lambda: discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]["description"]
+    assert text() == "Please run and check #guides to maximize your score."  # no channel ID yet: plain text
     cfg.raw["bot"]["guides_channel_id"] = "123456789"
-    field = discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]["fields"][0]
-    assert field == {"name": "Guide", "value": "See <#123456789>"}
+    assert text() == "Please run and check <#123456789> to maximize your score."  # clickable channel
     cfg.raw["content"]["guild_war"]["guide"] = "https://discord.com/channels/1/2/3"
-    assert "discord.com/channels/1/2/3" in discord.reminder_payload(cfg, d, "day1000", now)["embeds"][0]["fields"][0]["value"]
+    assert "(https://discord.com/channels/1/2/3)" in text()
 
 
 def test_weekly_digest(cfg, st, monkeypatch):

@@ -62,19 +62,18 @@ def reminder_payload(cfg: Config, d: Deadline, tag: str, now: datetime | None = 
         title = f"{emoji} {c.get('title') or 'Last day for ' + c['name'] + '!'}"
     else:
         title = f"{emoji} {c['name']} ends {when}"
-    lines = [c.get("message", "").strip()]
+    # {guides} becomes a clickable #guides channel mention (it keeps working when guide posts are
+    # replaced), or a link to one guide message if an officer set `guide` for this content.
+    guides_channel = str(cfg.bot.get("guides_channel_id") or "").strip()
+    if c.get("guide"):
+        guides = f"[the {c['name']} guide]({c['guide']})"
+    else:
+        guides = f"<#{guides_channel}>" if guides_channel else "#guides"
+    message = c.get("message") or cfg.bot.get("message") or ""
+    lines = [message.replace("{guides}", guides).strip()]
     if tag.startswith("h"):
         lines.append(f"\n**Ends** {times(cfg, d.end)}")
-    elif when == "today":
-        lines.append("\n**Ends today**")
     embed = {"title": title.strip(), "description": "\n".join(lines).strip(), "color": COLORS["reminder"]}
-    if d.label:
-        embed["footer"] = {"text": d.label}
-    guides_channel = str(cfg.bot.get("guides_channel_id") or "").strip()
-    if c.get("guide"):  # a specific message link, if an officer set one for this content
-        embed["fields"] = [{"name": "Guide", "value": f"[{c['name']} Guide]({c['guide']})"}]
-    elif guides_channel:  # channel mention: still works when guide posts are replaced
-        embed["fields"] = [{"name": "Guide", "value": f"See <#{guides_channel}>"}]
     return with_ping(cfg, {"embeds": [embed]})
 
 

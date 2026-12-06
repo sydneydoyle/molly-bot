@@ -11,6 +11,9 @@ bot:
   # Guides channel to link in every reminder. Linking the channel (not a message) keeps working when
   # guides are re-posted. Right-click the channel → Copy Channel ID (needs Developer Mode on).
   guides_channel_id: ""
+  # Text of every reminder. {guides} becomes a link to the guides channel. A content can set its own
+  # `message` to override this.
+  message: "Please run and check {guides} to maximize your score."
   # Your guild's server. Nexon's "(Server Time)" depends on it (official FAQ):
   #   Skania UTC+9 · Aria, Aquila UTC+8 · Luna UTC+1 · Bera UTC−8
   server: Bera
@@ -49,8 +52,7 @@ content:
     schedule: announced          # Nexon posts 12 seasons at a time: Thu 12:00 PM → Mon 9:59 PM
     match: ["Guild War"]
     warn_when_schedule_runs_out_days: 10   # warn 10 days before the last announced season
-    message: Please use all of your Guild War attempts before the season ends.
-    guide: ""                    # optional: a specific message link instead of the guides channel
+    guide: ""                    # optional: link {guides} to one message instead of the channel
 
   guild_conquest:
     name: Guild Conquest
@@ -59,7 +61,6 @@ content:
     ends_on: sunday              # from guild experience; Nexon hasn't published Conquest's schedule
     ends_at: null                # optional, e.g. "23:59"
     match: ["Conquest"]
-    message: Please complete both attempts before reset. Check the guide to maximize your score!
     guide: ""
 
   guild_bounties:
@@ -72,7 +73,6 @@ content:
     ends_on: saturday
     ends_at: "23:59"
     match: ["Bounties"]
-    message: Get your Guild Bounties clears in before reset.
     guide: ""
 
   # Guild Boss Battle (the "Evil Snake Brothers" boss) and Guild Training Ground take turns in 3-round
@@ -86,7 +86,6 @@ content:
     match: ["Boss Battle"]
     shares_schedule_with: [guild_training_ground]
     warn_when_schedule_runs_out_days: -2   # negative = days AFTER the last known round, if nothing new
-    message: Last chance to hit the guild boss this round!
     guide: ""
 
   guild_training_ground:
@@ -94,7 +93,6 @@ content:
     emoji: "🎯"
     schedule: announced
     match: ["Training Ground"]
-    message: Finish your Training Ground runs before the round closes.
     guide: ""
 
   # Weekly reset is Monday 00:00 server time (official FAQ), so the last day is Sunday.
