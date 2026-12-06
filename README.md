@@ -43,6 +43,51 @@ Discord webhooks, so there's no server to keep running and normal use costs noth
 5. Open the **Actions** tab and enable workflows if GitHub asks. Then run **Manage Molly Bot → check**
    to confirm everything is valid.
 
+## Outside timer (makes reminders run on time)
+
+GitHub's own scheduler often starts runs hours late or skips them on quiet repos. A free outside timer
+at [cron-job.org](https://cron-job.org) asks GitHub to start the workflows at set times instead, and
+GitHub runs those requests right away. GitHub's own schedule stays on as a backup. Reminders are
+never sent twice, whichever run comes first.
+
+**1. Create a GitHub key that can only start this repo's workflows**
+
+1. GitHub → your picture → **Settings → Developer settings → Personal access tokens → Fine-grained tokens
+   → Generate new token**.
+2. Name: `molly-bot timer`. Expiration: the longest offered. Note the date: when it expires, the timer
+   stops working, and reminders fall back to GitHub's own schedule.
+3. **Repository access: Only select repositories → molly-bot.**
+4. **Permissions → Repository permissions → Actions: Read and write.** Leave everything else as is.
+5. Generate and copy the key. GitHub shows it only once. Treat it like a password and don't paste it
+   anywhere except the timer site.
+
+**2. Create the timers at cron-job.org** (free account). Make one job per row:
+
+| Title | URL (POST) | Schedule (UTC) | Bera time |
+| --- | --- | --- | --- |
+| Molly reminders | `https://api.github.com/repos/sydneydoyle/molly-bot/actions/workflows/reminders.yml/dispatches` | Every day 14:07 | 6:07 AM |
+| Molly reminders backup | same as above | Every day 17:07 | 9:07 AM |
+| Molly digest | `https://api.github.com/repos/sydneydoyle/molly-bot/actions/workflows/digest.yml/dispatches` | Sundays 18:17 | 10:17 AM |
+
+For each job:
+
+- **Common** tab: paste the URL, choose **Custom** schedule, set the time zone to **UTC** and enter the time.
+  Turn on failure notifications.
+- **Advanced** tab:
+  - Request method: **POST**
+  - Headers (one per line):
+    - `Authorization`: `Bearer <your key>`
+    - `Accept`: `application/vnd.github+json`
+    - `X-GitHub-Api-Version`: `2022-11-28`
+    - `User-Agent`: `molly-bot-timer`
+  - Request body: `{"ref":"main"}`
+- Save, then use **Test run**. A working job answers **204**, and a new run appears in the repo's
+  Actions tab marked *workflow_dispatch*. A 401 means the key is wrong or expired. A 403 or 404 means
+  the key is missing *Actions: Read and write* or access to molly-bot.
+
+The times are in UTC on purpose. Bera time doesn't change for daylight saving, so neither does UTC.
+If you change `reminder_time`, move these times too.
+
 ## Officer controls
 
 These run from the repo's **Actions → Manage Molly Bot → Run workflow**. They stand in for slash
