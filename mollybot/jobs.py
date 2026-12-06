@@ -181,6 +181,9 @@ def monitor(cfg: Config, state: dict, now: datetime, dry_run: bool = False, fetc
 
 def digest(cfg: Config, state: dict, now: datetime, dry_run: bool = False) -> int:
     """Post the weekly officer digest: the week ahead, items waiting for review, and saved notes."""
+    today = now.astimezone(cfg.tz).date().isoformat()
+    if state.get("last_digest") == today:
+        return -1  # already posted today: the outside timer and GitHub's schedule can both start it
     if (not dry_run and os.environ.get("GITHUB_ACTIONS") == "true"
             and not os.environ.get("DISCORD_LEADERSHIP_WEBHOOK_URL", "").strip()):
         raise SystemExit("DISCORD_LEADERSHIP_WEBHOOK_URL secret is not set; notes are kept for next week.")
@@ -206,6 +209,8 @@ def digest(cfg: Config, state: dict, now: datetime, dry_run: bool = False) -> in
         size += n
     discord.post(cfg, "leadership", {"embeds": batch, "allowed_mentions": {"parse": []}}, dry_run)
     state["officer_notes"] = []
+    if not dry_run:
+        state["last_digest"] = today
     return len(notes)
 
 

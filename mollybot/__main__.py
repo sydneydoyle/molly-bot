@@ -68,7 +68,8 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "monitor":
         print(jobs.monitor(cfg, st, now, args.dry_run))
     elif args.cmd == "digest":
-        print(f"Posted the officer digest with {jobs.digest(cfg, st, now, args.dry_run)} saved note(s).")
+        n = jobs.digest(cfg, st, now, args.dry_run)
+        print("Digest already posted today; skipped." if n < 0 else f"Posted the officer digest with {n} saved note(s).")
     elif args.cmd == "upcoming":
         jobs.upcoming(cfg, st, now, args.days, args.post, args.dry_run)
     elif args.cmd == "remind-now":

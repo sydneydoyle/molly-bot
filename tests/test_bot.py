@@ -247,3 +247,13 @@ def test_workflow_runs_cover_the_reminder_window(tmp_path):
     assert len(runs) >= 3
     for r in runs:
         assert due <= r < due + timedelta(hours=real.bot["late_grace_hours"]), r
+
+
+def test_digest_posts_once_per_day(cfg, st, monkeypatch):
+    posted = []
+    monkeypatch.setattr("mollybot.discord.post", lambda c, ch, p, d=False: posted.append(ch))
+    assert jobs.digest(cfg, st, datetime(2026, 12, 6, 16, 20, tzinfo=UTC)) == 0   # timer test run
+    assert jobs.digest(cfg, st, datetime(2026, 12, 6, 18, 17, tzinfo=UTC)) == -1  # Sunday timer: skipped
+    assert jobs.digest(cfg, st, datetime(2026, 12, 6, 19, 40, tzinfo=UTC)) == -1  # GitHub schedule: skipped
+    assert jobs.digest(cfg, st, datetime(2026, 12, 13, 18, 17, tzinfo=UTC)) == 0  # next Sunday posts
+    assert len(posted) == 2
