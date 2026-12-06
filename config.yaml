@@ -7,7 +7,7 @@ bot:
   avatar_url: ""
   # Role to @mention on reminders. In Discord: Server Settings → Roles → right-click role → Copy Role ID
   # (needs Developer Mode on). Leave empty to post without a ping.
-  ping_role_id: ""
+  ping_role_id: "1578968757756362803"   # @Content
   # Guides channel to link in every reminder. Linking the channel (not a message) keeps working when
   # guides are re-posted. Right-click the channel → Copy Channel ID (needs Developer Mode on).
   guides_channel_id: ""
