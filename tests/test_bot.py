@@ -29,7 +29,7 @@ def not_in_actions(monkeypatch):
 
 @pytest.fixture
 def cfg(tmp_path):
-    return load_with(tmp_path, server_timezone="UTC")
+    return load_with(tmp_path, server_timezone="UTC", reminder_time="10:00", late_grace_hours=6)
 
 
 def test_server_names_map_to_faq_offsets(tmp_path):
@@ -230,3 +230,20 @@ def test_rotation_warning_after_last_round(cfg, st, monkeypatch):
     jobs.monitor(cfg, st, datetime(2026, 12, 19, 12, tzinfo=UTC), fetch=quiet)  # 2+ days, nothing new
     titles = [n["title"] for n in st["officer_notes"]]
     assert titles.count("⏳ No new Guild Boss Battle / Guild Training Ground dates yet") == 1
+
+
+def test_workflow_runs_cover_the_reminder_window(tmp_path):
+    """Every scheduled reminder run must fall after reminder_time and within late_grace_hours."""
+    import yaml
+    from datetime import timedelta
+    real = config_mod.load()
+    wf = yaml.safe_load(config_mod.ROOT.joinpath(".github/workflows/reminders.yml").read_text())
+    crons = [c["cron"].split() for c in wf[True]["schedule"]]
+    day = datetime(2026, 12, 7, tzinfo=UTC)
+    runs = [day.replace(hour=int(h), minute=int(m)).astimezone(real.tz)
+            for m, hours, *_ in crons for h in hours.split(",")]
+    h, mi = map(int, real.bot["reminder_time"].split(":"))
+    due = runs[0].replace(hour=h, minute=mi)
+    assert len(runs) >= 3
+    for r in runs:
+        assert due <= r < due + timedelta(hours=real.bot["late_grace_hours"]), r

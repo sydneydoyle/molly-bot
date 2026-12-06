@@ -2,7 +2,7 @@ name: Weekly officer digest
 
 on:
   schedule:
-    - cron: "0 18 * * 0"   # Sundays 18:00 UTC = 10:00 AM Bera server time (UTC−8)
+    - cron: "17 18 * * 0"   # Sundays ~10:17 AM Bera server time (UTC−8); GitHub may start it late
   workflow_dispatch:
 
 concurrency:

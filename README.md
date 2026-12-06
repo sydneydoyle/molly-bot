@@ -73,7 +73,7 @@ the digest instead of being skipped.
 
 ## Officer digest (Sundays)
 
-Officers get one message a week, Sunday at 10:00 AM server time, in the channel behind the
+Officers get one message a week, Sunday morning server time, in the channel behind the
 `DISCORD_LEADERSHIP_WEBHOOK_URL` secret. It lists:
 
 - this week's deadlines

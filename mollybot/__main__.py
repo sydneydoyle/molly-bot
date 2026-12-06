@@ -1,6 +1,6 @@
 """Molly Bot command line.
 
-  python -m mollybot remind              send reminders that are due (run twice a day)
+  python -m mollybot remind              send reminders that are due (run several times each morning)
   python -m mollybot monitor             read new forum posts and update the schedule (run every few hours)
   python -m mollybot digest              post the weekly officer digest (Sundays)
   python -m mollybot upcoming [--post]   list deadlines for the next week

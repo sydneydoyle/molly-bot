@@ -20,12 +20,13 @@ bot:
     ET: America/New_York
   # Optional override with an IANA zone name; normally leave this out and set server above.
   # server_timezone: Etc/GMT+8
-  # Default reminder: the morning of the last day, at this server time. The reminders workflow
-  # (.github/workflows/reminders.yml) runs at 10:07 AM and 1:07 PM server time; if you change this, change
-  # its schedule too so it runs within late_grace_hours after the new time.
-  reminder_time: "10:00"
-  # If GitHub runs the hourly job late, still send a reminder up to this many hours after its time.
-  late_grace_hours: 6
+  # Default reminder: the morning of the last day, at this server time. 6:00 AM Bera is 9 AM ET / 6 AM PT
+  # (10 AM ET / 7 AM PT in summer). The reminders workflow (.github/workflows/reminders.yml) runs several
+  # times after this; if you change it, change that schedule too.
+  reminder_time: "06:00"
+  # GitHub sometimes starts scheduled runs hours late. Still send a reminder up to this many hours after
+  # its time, but not later (an evening "last day" post is no use).
+  late_grace_hours: 8
 
 forum:
   community: maplestoryidle
