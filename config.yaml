@@ -10,7 +10,7 @@ bot:
   ping_role_id: "1578968757756362803"   # @Content
   # Guides channel to link in every reminder. Linking the channel (not a message) keeps working when
   # guides are re-posted. Right-click the channel → Copy Channel ID (needs Developer Mode on).
-  guides_channel_id: ""
+  guides_channel_id: "1552373780074991707"   # #guides
   # Text of every reminder. {guides} becomes a link to the guides channel. A content can set its own
   # `message` to override this.
   message: "Please run and check {guides} to maximize your score."
