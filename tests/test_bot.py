@@ -29,7 +29,7 @@ def not_in_actions(monkeypatch):
 
 @pytest.fixture
 def cfg(tmp_path):
-    return load_with(tmp_path, server_timezone="UTC", reminder_time="10:00", late_grace_hours=6)
+    return load_with(tmp_path, server_timezone="UTC", reminder_time="10:00", late_grace_hours=6, guides_channel_id="")
 
 
 def test_server_names_map_to_faq_offsets(tmp_path):
