@@ -106,7 +106,14 @@
     }
   },
   "last_digest": "2026-12-13",
-  "officer_notes": [],
+  "officer_notes": [
+    {
+      "at": "2026-12-17T13:27:04.772460+00:00",
+      "body": "**🔸Other Improvements and Bug Fixes**\n```\nThe Attack of monsters in Chapters 39–50 has been reduced. The reduction is larger for higher chapters.      Chapter Bosses appearing in the last stage of each chapter are not included in this adjustment.\nThe Attack of Growth Dungeon monsters has been reduced. The reduction is larger for higher stages.      Applies to: Growth Dungeon: EXP Stages 70–160, Growth Dungeon: Weapon Stages 91–160, Growth Dungeon: Enhancement Stages 111–160, Hero Training Ground Stages 91–160\nGuide Quest \"Enter Arena\" has been changed to \"Check out the Arena,\" completing upon opening the Arena screen.\nSpecial Requests \"Reach Level 35\" and \"Join a Guild\" have been added.      Only characters that newly meet the conditions for the special requests to appear after the update can proceed.\nIn new servers, the cost to create a guild using Blue Diamonds is reduced by 70% for 7 days from the server opening date (inclusi\n```Source: [December 17 Patch Notes](https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3606802)\n\nNo dates were changed. If the schedule moved, add a correction under `extra_events` in config.yaml.",
+      "kind": "warn",
+      "title": "🔎 Needs a look: Possible schedule change"
+    }
+  ],
   "pending": {},
   "seen_threads": [
     "3490508",
@@ -159,7 +166,20 @@
     "3587711",
     "3600043",
     "3600604",
-    "3605976"
+    "3605976",
+    "3606802",
+    "3606772",
+    "3606774",
+    "3606775",
+    "3606779",
+    "3606783",
+    "3606785",
+    "3606786",
+    "3606790",
+    "3606792",
+    "3606794",
+    "3606796",
+    "3606798"
   ],
   "sent": {
     "guild_bounties:2026-12-05:day1000": "2026-12-05T23:58:40.615505+00:00",
